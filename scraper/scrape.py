@@ -212,10 +212,9 @@ def mv_facts(h1):
     p = h1.find_next_sibling("p") if h1 else None
     if not p:
         return {}
-    for br in p.find_all("br"):
-        br.replace_with("\n")
     facts, notes = {}, []
-    for ln in (re.sub(r"\s+", " ", x).strip() for x in p.get_text().split("\n")):
+    # get_text("\n") puts a line break between text pieces, i.e. at each <br>; works across bs4 versions
+    for ln in (re.sub(r"\s+", " ", x).strip() for x in p.get_text("\n").split("\n")):
         if not ln:
             continue
         if re.fullmatch(r"(?i)male|female", ln):
