@@ -84,7 +84,7 @@ dl.ans dd{margin:0;font-weight:600}
 </head>
 <body>
 <div class="bar">
-  <div class="logo"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1AA7C8"/><path d="M16 24.5c-5.3-3.6-7.6-6.1-7.6-8.9a3.8 3.8 0 0 1 7.6-1.1 3.8 3.8 0 0 1 7.6 1.1c0 2.8-2.3 5.3-7.6 8.9Z" fill="#fff"/><circle cx="9.5" cy="9" r="2" fill="#FFDA34"/><circle cx="14" cy="6.6" r="2" fill="#FFDA34"/><circle cx="18" cy="6.6" r="2" fill="#FFDA34"/><circle cx="22.5" cy="9" r="2" fill="#FFDA34"/></svg>Doggie Date <small>for shelters</small></div>
+  <a class="logo" href="index.html" title="Back to the app" style="color:inherit;text-decoration:none"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1AA7C8"/><path d="M16 24.5c-5.3-3.6-7.6-6.1-7.6-8.9a3.8 3.8 0 0 1 7.6-1.1 3.8 3.8 0 0 1 7.6 1.1c0 2.8-2.3 5.3-7.6 8.9Z" fill="#fff"/><circle cx="9.5" cy="9" r="2" fill="#FFDA34"/><circle cx="14" cy="6.6" r="2" fill="#FFDA34"/><circle cx="18" cy="6.6" r="2" fill="#FFDA34"/><circle cx="22.5" cy="9" r="2" fill="#FFDA34"/></svg>Doggie Date <small>for shelters</small></a>
   <div class="ctl" id="controls" hidden>
     <select id="fShelter" aria-label="Shelter"><option value="">All shelters</option></select>
     <select id="fRange" aria-label="Date range">
@@ -265,16 +265,15 @@ function kpis(ev) {
   return `<div class="kpis">${vals.map(([n, l]) => `<div class="kpi"><b>${n}</b><span>${l}</span></div>`).join('')}</div>`;
 }
 function miniKpis(vals) { return `<div class="kpis">${vals.map(([n, l]) => `<div class="kpi"><b>${n}</b><span>${l}</span></div>`).join('')}</div>`; }
-function banner() {
-  if (Source !== Demo) return `<div class="note"><span><b>Demo data.</b> Activity from everyone using the demo app on this site, stored in Supabase. People marked "sample" are synthetic.</span><a href="index.html">Back to the app</a></div>`;
-  const n = EVENTS.length, sample = EVENTS.some(e => e.data?.sample);
-  return `<div class="note"><span><b>Demo mode.</b> This shows activity recorded in this browser only. ${n ? '' : 'Use the adopter app on this device, or load sample activity, to see data here.'}</span>
-    ${sample ? '<button class="btn ghost" id="clearSample">Remove sample activity</button>' : '<button class="btn ghost" id="loadSample">Load sample activity</button>'}
-    <a href="index.html">Open the adopter app</a></div>`;
+function banner() { return ''; }
+// Browser-only data (the Claude artifact) gets a button to add or remove synthetic activity.
+function sampleBtn() {
+  if (Source !== Demo) return '';
+  return EVENTS.some(e => e.data?.sample) ? '<button class="btn ghost" id="clearSample">Remove sample activity</button>' : '<button class="btn ghost" id="loadSample">Load sample activity</button>';
 }
 function tabs(active) {
   return `<div class="tabs"><button class="tab" data-tab="dogs" aria-selected="${active === 'dogs'}">Dogs</button><button class="tab" data-tab="users" aria-selected="${active === 'users'}">People</button>
-    <span class="grow"></span><input type="search" id="q" placeholder="${active === 'dogs' ? 'Search dogs' : 'Search name or email'}" value="${esc(query[active])}" aria-label="Search"></div>`;
+    <span class="grow"></span>${sampleBtn()}<input type="search" id="q" placeholder="${active === 'dogs' ? 'Search dogs' : 'Search name or email'}" value="${esc(query[active])}" aria-label="Search"></div>`;
 }
 function th(view, key, label, num) {
   const [k, asc] = sorts[view];
