@@ -184,14 +184,15 @@ button{cursor:pointer}a{color:var(--teal-d)}
 .app{height:100dvh;display:flex;flex-direction:column;max-width:480px;margin:0 auto;
   padding:calc(env(safe-area-inset-top) + 10px) 14px calc(env(safe-area-inset-bottom) + 10px);overflow:hidden}
 .bar{display:flex;align-items:center;gap:8px;margin-bottom:10px}
-.bar .logo{flex:1;font-size:18px;white-space:nowrap}
-.bar .logo small{display:none}
-@media (max-width:400px){.bar .logo .wm{display:none}}
+.bar .logo{flex:1;font-size:17px;white-space:nowrap;gap:6px}
+.bar .logo svg{width:26px;height:26px;flex:none}
+@media (max-width:374px){.bar .logo{font-size:15px}.bar .tabs button{padding:6px 7px}}
+@media (max-width:330px){.bar .logo .wm{display:none}}
 .tabs{display:flex;background:#fff;border-radius:var(--rb);padding:3px;box-shadow:0 1px 3px #0001}
-.tabs button{border:0;background:none;border-radius:4px;padding:7px 12px;font-weight:800;font-size:14px;min-height:36px}
+.tabs button{border:0;background:none;border-radius:4px;padding:6px 9px;font-weight:800;font-size:13px;min-height:36px}
 .tabs button[aria-selected=true]{background:var(--teal);color:#fff}
 .tabs b{display:inline-block;min-width:20px;padding:0 6px;margin-left:4px;border-radius:999px;background:var(--orange);color:#fff;font-size:12px;line-height:20px}
-.icon-btn{border:0;background:#fff;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;box-shadow:0 1px 4px #0002;flex:none;font-weight:900;color:var(--teal-d)}
+.icon-btn{border:0;background:#fff;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;box-shadow:0 1px 4px #0002;flex:none;font-weight:900;color:var(--teal-d)}
 .view{flex:1;display:flex;flex-direction:column;min-height:0}
 .deck{position:relative;flex:1;min-height:0;margin-bottom:22px}
 .card{position:absolute;inset:0;border-radius:var(--r);overflow:hidden;background:#24343a;box-shadow:var(--sh);
@@ -350,7 +351,7 @@ const plural = (n, w, p) => `${n} ${n === 1 ? w : (p || w + 's')}`;
 const ICON_EXT = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
 const HEART = (s = 24) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21C6.2 16.9 2.5 13.6 2.5 9.6A4.9 4.9 0 0 1 12 7.4a4.9 4.9 0 0 1 9.5 2.2c0 4-3.7 7.3-9.5 11.4Z"/></svg>`;
 const LOGO = `<svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="var(--teal)"/><path d="M16 24.5c-5.3-3.6-7.6-6.1-7.6-8.9a3.8 3.8 0 0 1 7.6-1.1 3.8 3.8 0 0 1 7.6 1.1c0 2.8-2.3 5.3-7.6 8.9Z" fill="#fff"/><circle cx="9.5" cy="9" r="2" fill="var(--sun)"/><circle cx="14" cy="6.6" r="2" fill="var(--sun)"/><circle cx="18" cy="6.6" r="2" fill="var(--sun)"/><circle cx="22.5" cy="9" r="2" fill="var(--sun)"/></svg>`;
-$$('[data-logo], #logoA').forEach(el => el.innerHTML = `${LOGO}<span class="wm">Doggie Date<small>from Muttville</small></span>`);
+$$('[data-logo], #logoA').forEach(el => el.innerHTML = `${LOGO}<span class="wm">Doggie Date</span>`);
 $$('[data-demo-only]').forEach(el => el.hidden = CONFIG.auth !== 'demo');
 
 /* ---------------------------------------------------------------
@@ -928,7 +929,7 @@ function setPhoto(card, dir) {
   const imgs = card.querySelectorAll('.ph img'), segs = card.querySelectorAll('.segs i');
   if (imgs.length < 2) return;
   let i = [...imgs].findIndex(im => im.classList.contains('on'));
-  i = Math.max(0, Math.min(imgs.length - 1, i + dir));
+  i = (i + dir + imgs.length) % imgs.length; // loops: last photo -> first
   imgs.forEach((im, k) => im.classList.toggle('on', k === i));
   segs.forEach((s, k) => s.classList.toggle('on', k === i));
 }
@@ -972,7 +973,10 @@ function detailHTML(p) {
   const sh = shelterOf(p), ph = p.photos || [];
   const rows = [['Age', p.age_text || ageTxt(p)], ['Sex', p.sex], ['Weight', p.weight_text || (p.weight_lbs != null ? `${p.weight_lbs} lbs` : '')],
     ['Size', SIZE[p.size] || ''], ['Breed', p.breed], ['Good with cats', p.cat_friendly], ['Where', p.location]].filter(r => r[1]);
-  const shown = new Set(['age', 'est. age', 'sex', 'gender', 'weight', 'size', 'breed', 'location', 'cat friendly', 'name', 'program']);
+  const shown = new Set(['age', 'est. age', 'sex', 'gender', 'weight', 'size', 'breed', 'location', 'cat friendly', 'name', 'program',
+    // SF SPCA export bookkeeping and fields already shown elsewhere
+    'first_paragraph_paraphrase', 'additional_profile_notes', 'description_summary', 'retrieved_date', 'availability', 'profile_status',
+    'profile_cache_age', 'har_age', 'har_weight', 'local_thumbnail', 'photo_urls', 'thumbnail_url']);
   const extra = Object.entries(p.details || {}).filter(([k, v]) => !shown.has(k.toLowerCase()) && !/url|_id$|^id$/i.test(k) && !/^https?:/.test(v));
   const fit = fitNotes(p, profile);
   const inQueue = queue()[0]?.uid === p.uid;
@@ -1100,7 +1104,9 @@ function order(list) {
   const named = list.filter(p => p.name);
   const by = {};
   named.forEach(p => (by[p.source] = by[p.source] || []).push(p));
-  const lanes = Object.values(by).map(l => [...l.filter(p => (p.photos || []).length), ...l.filter(p => !(p.photos || []).length)]);
+  // Shuffle each shelter's dogs on every load so the order is fresh each visit.
+  const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const lanes = shuffle(Object.values(by)).map(l => [...shuffle(l.filter(p => (p.photos || []).length)), ...shuffle(l.filter(p => !(p.photos || []).length))]);
   const out = [];
   for (let i = 0; lanes.some(l => i < l.length); i++) lanes.forEach(l => l[i] && out.push(l[i]));
   return [...out.filter(p => (p.photos || []).length), ...out.filter(p => !(p.photos || []).length)];

@@ -376,13 +376,91 @@ def sfspca_rows(path):
         }
 
 
+def humanize_age(text):
+    """'1 y 6 m' -> '1 year 6 months', '3 m' -> '3 months'. Longer forms pass through."""
+    t = (text or "").strip()
+    m = re.fullmatch(r"(?:(\d+)\s*y)?\s*;?\s*(?:(\d+)\s*m)?", t)
+    if not t or not m or not (m.group(1) or m.group(2)):
+        return t or None
+    parts = []
+    for n, unit in ((m.group(1), "year"), (m.group(2), "month")):
+        if n:
+            parts.append(f"{n} {unit}{'' if n == '1' else 's'}")
+    return " ".join(parts)
+
+
+def sfspca_profiles(out):
+    """Richer SF SPCA export (newest data/manual/sfspca_dogs_*.csv), plus extra photo URLs from
+    sfspca_photos_*.csv. Returns {dog_id: {"row": {...}, "photo_urls": [...], "file": name}}."""
+    import csv
+    d = out / "data" / "manual"
+    dogs = sorted(d.glob("sfspca_dogs_*.csv"))
+    photos = sorted(d.glob("sfspca_photos_*.csv"))
+    prof = {}
+    if dogs:
+        for r in csv.DictReader(dogs[-1].open(newline="", encoding="utf-8-sig")):
+            r = {k.strip(): (v or "").strip() for k, v in r.items() if k and k.strip()}
+            if not r.get("dog_id"):
+                continue
+            try:
+                urls = json.loads(r.get("photo_urls") or "[]")
+            except ValueError:
+                urls = []
+            prof[r["dog_id"]] = {"row": r, "photo_urls": [u for u in urls if isinstance(u, str)], "file": dogs[-1].name}
+    if photos:
+        for r in csv.DictReader(photos[-1].open(newline="", encoding="utf-8-sig")):
+            dog, url = (r.get("dog_id") or "").strip(), (r.get("photo_url") or "").strip()
+            if dog in prof and url and url not in prof[dog]["photo_urls"]:
+                prof[dog]["photo_urls"].append(url)
+    return prof
+
+
+def enrich_sfspca(p, info):
+    """Overlay the richer profile export on a roster record. Every column is kept in details."""
+    r = info["row"]
+    p["name"] = r.get("name") or p.get("name")
+    p["sex"] = r.get("gender") or p.get("sex")
+    p["age_text"] = humanize_age(r.get("har_age") or p.get("age_text") or r.get("age"))
+    p["age_months"] = parse_age_months(r.get("age")) or parse_age_months(p.get("age_text"))
+    p["weight_text"] = r.get("weight") or p.get("weight_text")
+    p["weight_lbs"] = parse_weight_lbs(r.get("weight")) or parse_weight_lbs(p.get("weight_text"))
+    p["size"] = size_from_weight(p["weight_lbs"])
+    p["breed"] = r.get("breed") or p.get("breed")
+    story = [s for s in (r.get("first_paragraph_paraphrase"), r.get("additional_profile_notes")) if s]
+    if not story and r.get("description_summary"):
+        story = [r["description_summary"]]
+    p["story"] = story or p.get("story") or []
+    p["details"] = {**p.get("details", {}), **{k: v for k, v in r.items() if v}}
+    urls = list(p.get("photo_urls") or [])
+    for u in info["photo_urls"] + ([r["thumbnail_url"]] if r.get("thumbnail_url") else []):
+        if u not in urls:
+            urls.append(u)
+    p["photo_urls"] = urls
+    if r.get("profile_url"):
+        p["url"] = r["profile_url"]
+    p.setdefault("capture", {})["profile_file"] = f"data/manual/{info['file']}"
+    return p
+
+
 def load_manual(out):
     pets = []
     files = sorted((out / "data" / "manual").glob("*.json"))
     rosters = sorted((out / "data" / "manual").glob("sfspca_roster_*.csv"))
     batches = [(f.name, (lambda d: d["pets"] if isinstance(d, dict) else d)(json.loads(f.read_text()))) for f in files]
     if rosters:  # newest export wins
-        batches.append((rosters[-1].name, list(sfspca_rows(rosters[-1]))))
+        rows = list(sfspca_rows(rosters[-1]))
+        prof = sfspca_profiles(out)
+        seen = {p["source_id"] for p in rows}
+        for p in rows:
+            if p["source_id"] in prof:
+                enrich_sfspca(p, prof[p["source_id"]])
+        for dog, info in prof.items():  # dogs only in the profile export
+            if dog not in seen:
+                rows.append(enrich_sfspca({"uid": f"sfspca:{dog}", "source": "sfspca", "source_id": dog, "location": None,
+                                           "details": {}, "photo_urls": [], "capture": {"method": "manual export from sfspca.org"}}, info))
+        if prof:
+            log(f"manual: enriched SF SPCA records from {len(prof)} profiles")
+        batches.append((rosters[-1].name, rows))
     for fname, items in batches:
         log(f"manual: {len(items)} pets from {fname}")
         for p in items:
