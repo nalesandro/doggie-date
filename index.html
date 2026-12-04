@@ -1109,16 +1109,16 @@ document.addEventListener('keydown', e => {
    BOOT
 ---------------------------------------------------------------- */
 function order(list) {
-  // Interleave shelters so the deck mixes them; dogs without photos go last.
-  const named = list.filter(p => p.name);
+  // Rule (Nick, Dec 4): only dogs with a name and at least one photo go in the deck. Shelters are interleaved.
+  const ready = list.filter(p => p.name && (p.photos || []).length);
   const by = {};
-  named.forEach(p => (by[p.source] = by[p.source] || []).push(p));
+  ready.forEach(p => (by[p.source] = by[p.source] || []).push(p));
   // Shuffle each shelter's dogs on every load so the order is fresh each visit.
   const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const lanes = shuffle(Object.values(by)).map(l => [...shuffle(l.filter(p => (p.photos || []).length)), ...shuffle(l.filter(p => !(p.photos || []).length))]);
+  const lanes = shuffle(Object.values(by)).map(shuffle);
   const out = [];
   for (let i = 0; lanes.some(l => i < l.length); i++) lanes.forEach(l => l[i] && out.push(l[i]));
-  return [...out.filter(p => (p.photos || []).length), ...out.filter(p => !(p.photos || []).length)];
+  return out;
 }
 // pets.json sits next to the page in the Claude artifact; on GitHub Pages it is data/pets.json.
 const getJSON = u => fetch(u, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
