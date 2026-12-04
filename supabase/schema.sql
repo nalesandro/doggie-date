@@ -67,3 +67,10 @@ drop policy if exists "staff see own row" on public.shelter_staff;
 create policy "staff see own row" on public.shelter_staff for select to authenticated using (email = lower(auth.jwt() ->> 'email'));
 -- Staff rows are added in this SQL editor only, for example:
 --   insert into public.shelter_staff (email, shelter) values ('someone@muttville.org', 'muttville');
+
+-- 5. Table privileges. Supabase projects created after May 2026 don't expose new tables to the
+--    REST API automatically, so grant the signed-in role exactly what the apps use. RLS above still
+--    decides which rows each person can see. The anon role gets nothing.
+grant select, insert, update on public.profiles      to authenticated;
+grant select, insert         on public.events        to authenticated;
+grant select                 on public.shelter_staff to authenticated;
