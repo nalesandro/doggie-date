@@ -1144,7 +1144,6 @@ function openMe() {
     ${CONFIG.auth === 'demo' ? `<div class="demo-tools"><h3>Demo tools</h3><div class="cta">
       <button class="chip" data-inbox>Open demo inbox</button>
       <button class="chip" id="expire">Expire my session</button>
-      <button class="chip" id="wipe">Erase all demo data</button>
       <button class="chip" id="shelterDash">Shelter dashboard</button></div>
       <p style="font-size:13px;color:var(--muted);margin:8px 0 0">"Expire my session" jumps 30 days ahead, so you can see the welcome-back email.</p></div>` : ''}
   </div>`;
@@ -1153,11 +1152,6 @@ function openMe() {
   if (CONFIG.auth === 'demo') {
     $('#expire').addEventListener('click', () => { DemoAuth.expireNow(); resetState(); go('/'); });
     $('#shelterDash').addEventListener('click', () => { try { sessionStorage.setItem('doggiedate.shelter', '1'); } catch (e) {} location.href = 'shelter.html'; });
-    let armed = false;
-    $('#wipe').addEventListener('click', e => {
-      if (!armed) { armed = true; e.target.textContent = 'Tap again to erase'; return; }
-      DemoAuth.wipe(); resetState(); $('#fEmail').value = ''; $('#fName').value = ''; setReturning(false); go('/');
-    });
   }
 }
 function resetState() { S = null; profile = null; sw = {liked: [], passed: [], hist: []}; firstLikeShown = false; closeSheets(); }
