@@ -1112,7 +1112,7 @@ function order(list) {
   return [...out.filter(p => (p.photos || []).length), ...out.filter(p => !(p.photos || []).length)];
 }
 // pets.json sits next to the page in the Claude artifact; on GitHub Pages it is data/pets.json.
-const getJSON = u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+const getJSON = u => fetch(u, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
 getJSON('pets.json').catch(() => getJSON('data/pets.json')).then(d => {
   DATA = d; pets = order(d.pets || []);
   route();
