@@ -526,8 +526,13 @@ const deviceLabel = (() => {
   return `${os} · ${br}`;
 })();
 // Hosted demo (events in Supabase, fake sign-up): the full email never leaves the device. Events carry
-// a masked email (n•••@gmail.com) and a random key per person, so the dashboard can group them.
-const maskEmail = e => { const [u, d] = String(e || '').split('@'); return d ? `${u.slice(0, 1)}•••@${d}` : null; };
+// a masked email (ni...ro@gmail.com) and a random key per person, so the dashboard can group them.
+// nickalesandro@gmail.com -> ni...ro@gmail.com; short names keep less: abcd@x.com -> a...@x.com
+const maskEmail = e => {
+  const [u, d] = String(e || '').split('@');
+  if (!d) return null;
+  return u.length > 4 ? `${u.slice(0, 2)}...${u.slice(-2)}@${d}` : `${u.slice(0, 1)}...@${d}`;
+};
 function personKey(email) {
   const keys = LS.get('doggiedate.person-keys', {});
   if (!keys[email]) { keys[email] = 'p-' + Array.from(crypto.getRandomValues(new Uint8Array(6)), b => b.toString(16).padStart(2, '0')).join(''); LS.set('doggiedate.person-keys', keys); }
