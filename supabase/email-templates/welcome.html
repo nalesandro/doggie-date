@@ -1,0 +1,6 @@
+<!-- Supabase: Authentication > Emails > "Confirm signup". Subject: {{ .Data.first_name }}, your Doggie Date starts here -->
+<p>Hi {{ .Data.first_name }},</p>
+<p>Thanks for signing up! A whole lot of good dogs are waiting to meet you. Tap below to finish your profile. It's three quick questions, all swipeable, and then the fun starts.</p>
+<p><a href="{{ .ConfirmationURL }}" style="display:inline-block;background:#F66C16;color:#fff;padding:12px 20px;border-radius:6px;font-weight:800;text-decoration:none">Finish my profile</a></p>
+<p style="color:#6F7A80;font-size:13px">This link works once and expires in 60 minutes. Didn't ask for it? You can ignore this email.</p>
+<p style="color:#6F7A80;font-size:13px">Doggie Date, from Muttville Senior Dog Rescue</p>

@@ -1,0 +1,6 @@
+<!-- Supabase: Authentication > Emails > "Magic Link". Subject: Welcome back, {{ .Data.first_name }}. Your dates missed you. -->
+<p>Hi {{ .Data.first_name }},</p>
+<p>Looks like you're on a new device, or it's been a while. Tap below and you're back in, right where you left off.</p>
+<p><a href="{{ .ConfirmationURL }}" style="display:inline-block;background:#F66C16;color:#fff;padding:12px 20px;border-radius:6px;font-weight:800;text-decoration:none">Sign me in</a></p>
+<p style="color:#6F7A80;font-size:13px">This link works once and expires in 60 minutes. Didn't ask for it? You can ignore this email.</p>
+<p style="color:#6F7A80;font-size:13px">Doggie Date, from Muttville Senior Dog Rescue</p>
