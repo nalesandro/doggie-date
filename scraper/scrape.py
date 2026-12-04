@@ -407,6 +407,14 @@ def sfspca_profiles(out):
             except ValueError:
                 urls = []
             prof[r["dog_id"]] = {"row": r, "photo_urls": [u for u in urls if isinstance(u, str)], "file": dogs[-1].name}
+    bios = sorted(d.glob("sfspca_bios_*.csv"))
+    if bios:  # hand-edited bios that focus on the dog; override the export's paraphrases
+        for r in csv.DictReader(bios[-1].open(newline="", encoding="utf-8-sig")):
+            dog = (r.get("dog_id") or "").strip()
+            paras = [(r.get(k) or "").strip() for k in sorted(r) if k and k.startswith("bio_")]
+            if dog in prof and any(paras):
+                prof[dog]["bio"] = [x for x in paras if x]
+                prof[dog]["bio_file"] = bios[-1].name
     if photos:
         for r in csv.DictReader(photos[-1].open(newline="", encoding="utf-8-sig")):
             dog, url = (r.get("dog_id") or "").strip(), (r.get("photo_url") or "").strip()
@@ -429,7 +437,7 @@ def enrich_sfspca(p, info):
     story = [s for s in (r.get("first_paragraph_paraphrase"), r.get("additional_profile_notes")) if s]
     if not story and r.get("description_summary"):
         story = [r["description_summary"]]
-    p["story"] = story or p.get("story") or []
+    p["story"] = info.get("bio") or story or p.get("story") or []
     p["details"] = {**p.get("details", {}), **{k: v for k, v in r.items() if v}}
     urls = list(p.get("photo_urls") or [])
     for u in info["photo_urls"] + ([r["thumbnail_url"]] if r.get("thumbnail_url") else []):
@@ -439,6 +447,8 @@ def enrich_sfspca(p, info):
     if r.get("profile_url"):
         p["url"] = r["profile_url"]
     p.setdefault("capture", {})["profile_file"] = f"data/manual/{info['file']}"
+    if info.get("bio_file"):
+        p["capture"]["bio_file"] = f"data/manual/{info['bio_file']}"
     return p
 
 

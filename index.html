@@ -512,7 +512,7 @@ function compat(p) {
   if (/\b(adult[- ]only|adults[- ]only|no (kids|children)\b|not (good|ok|okay) with (kids|children))/.test(txt)) { c.kids = 'no'; c.kidMin = 18; }
   else if (over) { c.kids = 'some'; c.kidMin = +over[1]; }
   else if (/\b(without|no) (small|young|little) (children|kids)\b/.test(txt)) { c.kids = 'some'; c.kidMin = 10; }
-  else if (/\b(great|good|gentle|wonderful|fine|patient) with (kids|children|them)\b/.test(txt) && /\b(kids|children)\b/.test(txt)) c.kids = 'yes';
+  else if (/\b(great|good|gentle|wonderful|fine|patient|friendly) with (kids|children|them|people, kids)\b|\bkids included\b/.test(txt) && /\b(kids|children)\b/.test(txt)) c.kids = 'yes';
   return (p._c = c);
 }
 
