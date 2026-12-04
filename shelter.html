@@ -112,7 +112,7 @@ const EVENTS_KEY = 'doggiedate.events.v1', STAFF_KEY = 'doggiedate.staff.session
 const SIZE = {XS: 'Extra small', S: 'Small', M: 'Medium', L: 'Large', XL: 'Extra large'};
 const LABEL = {link_requested: 'Requested sign-in link', login: 'Signed in', app_open: 'Opened app', session_expired: 'Session expired',
   logout: 'Signed out', profile_completed: 'Completed profile', profile_updated: 'Updated profile', card_view: 'Saw card',
-  profile_view: 'Opened profile', match: 'Matched', pass: 'Passed', undo: 'Undid swipe', unmatch: 'Removed match',
+  profile_view: 'Opened profile', match: 'Matched', pass: 'Passed', skip: 'Skipped', undo: 'Undid swipe', unmatch: 'Removed match',
   show_passed_again: 'Reset passed dogs', link_click: 'Clicked link', copy_matches: 'Copied match list'};
 const LINK = {how_to_adopt: 'How to adopt', next_steps: 'Next steps', shelter_profile: 'Shelter profile'};
 const LOGIN_TYPES = new Set(['login', 'app_open']);
@@ -207,13 +207,14 @@ function matchState(ev) {
 /* ---------- aggregates ---------- */
 function dogStats(ev) {
   const st = matchState(ev), by = {};
-  const row = uid => by[uid] = by[uid] || {uid, cards: 0, profiles: 0, matches: 0, passes: 0, clicks: 0, users: new Set(), last: ''};
+  const row = uid => by[uid] = by[uid] || {uid, cards: 0, profiles: 0, matches: 0, passes: 0, skips: 0, clicks: 0, users: new Set(), last: ''};
   for (const e of ev) {
     if (!e.dog_uid) continue;
     const r = row(e.dog_uid);
     if (e.type === 'card_view') r.cards++;
     if (e.type === 'profile_view') r.profiles++;
     if (e.type === 'link_click') r.clicks++;
+    if (e.type === 'skip') r.skips++;
     if (e.type === 'card_view' || e.type === 'profile_view') r.users.add(e.email);
     if (e.ts > r.last) r.last = e.ts;
   }
@@ -231,11 +232,12 @@ function userStats(ev) {
   const st = matchState(ev), by = {};
   for (const e of ev) {
     if (!e.email) continue;
-    const r = by[e.email] = by[e.email] || {email: e.email, logins: 0, cards: 0, profiles: 0, matches: 0, passes: 0, clicks: 0, devices: new Set(), first: e.ts, last: e.ts, sample: false};
+    const r = by[e.email] = by[e.email] || {email: e.email, logins: 0, cards: 0, profiles: 0, matches: 0, passes: 0, skips: 0, clicks: 0, devices: new Set(), first: e.ts, last: e.ts, sample: false};
     if (LOGIN_TYPES.has(e.type)) r.logins++;
     if (e.type === 'card_view') r.cards++;
     if (e.type === 'profile_view') r.profiles++;
     if (e.type === 'link_click') r.clicks++;
+    if (e.type === 'skip') r.skips++;
     if (e.device) r.devices.add(e.device_id || e.device);
     if (e.data?.sample) r.sample = true;
     if (e.ts < r.first) r.first = e.ts;
@@ -294,21 +296,22 @@ function viewDogs() {
   let rows = dogStats(ev).map(r => Object.assign(r, {name: dogName(r.uid, ev.find(e => e.dog_uid === r.uid)), viewers: r.users.size, rate: r.matches + r.passes ? r.matches / (r.matches + r.passes) : -1}));
   if (q) rows = rows.filter(r => r.name.toLowerCase().includes(q) || (PETS[r.uid]?.breed || '').toLowerCase().includes(q));
   rows = sortRows('dogs', rows, (r, k) => k === 'name' ? r.name.toLowerCase() : r[k]);
-  return kpis(ev) + tabs('dogs') + `<div class="card scroll"><table class="tbl"><thead><tr>${th('dogs', 'name', 'Dog')}${th('dogs', 'viewers', 'People', 1)}${th('dogs', 'cards', 'Card views', 1)}${th('dogs', 'profiles', 'Profile opens', 1)}${th('dogs', 'matches', 'Matches', 1)}${th('dogs', 'passes', 'Passes', 1)}${th('dogs', 'rate', 'Match rate', 1)}${th('dogs', 'clicks', 'Link clicks', 1)}${th('dogs', 'last', 'Last activity')}</tr></thead><tbody>
+  return kpis(ev) + tabs('dogs') + `<div class="card scroll"><table class="tbl"><thead><tr>${th('dogs', 'name', 'Dog')}${th('dogs', 'viewers', 'People', 1)}${th('dogs', 'cards', 'Card views', 1)}${th('dogs', 'profiles', 'Profile opens', 1)}${th('dogs', 'matches', 'Matches', 1)}${th('dogs', 'passes', 'Passes', 1)}${th('dogs', 'skips', 'Skips', 1)}${th('dogs', 'rate', 'Match rate', 1)}${th('dogs', 'clicks', 'Link clicks', 1)}${th('dogs', 'last', 'Last activity')}</tr></thead><tbody>
     ${rows.length ? rows.map(r => { const p = PETS[r.uid]; return `<tr class="row" data-dog="${esc(r.uid)}"><td><div class="who">${thumb(p, r.name)}<div><b>${esc(r.name)}</b><div class="sub">${esc(shelterShort(p?.source || ev.find(e => e.dog_uid === r.uid)?.shelter))}${p ? '' : ' · no longer listed'}${p && !(p.photos || []).length ? ' · no photo, not in deck' : ''}</div></div></div></td>
-      <td class="n">${r.viewers}</td><td class="n">${r.cards}</td><td class="n">${r.profiles}</td><td class="n"><b>${r.matches}</b></td><td class="n">${r.passes}</td><td class="n">${r.rate < 0 ? '–' : Math.round(r.rate * 100) + '%'}</td><td class="n">${r.clicks}</td><td class="sub">${esc(fmt(r.last))}</td></tr>`; }).join('')
-      : '<tr><td colspan="9" class="empty">No dogs match.</td></tr>'}</tbody></table></div>`;
+      <td class="n">${r.viewers}</td><td class="n">${r.cards}</td><td class="n">${r.profiles}</td><td class="n"><b>${r.matches}</b></td><td class="n">${r.passes}</td><td class="n">${r.skips}</td><td class="n">${r.rate < 0 ? '–' : Math.round(r.rate * 100) + '%'}</td><td class="n">${r.clicks}</td><td class="sub">${esc(fmt(r.last))}</td></tr>`; }).join('')
+      : '<tr><td colspan="10" class="empty">No dogs match.</td></tr>'}</tbody></table></div>`;
 }
 function viewUsers() {
   const ev = scoped(), q = query.users.toLowerCase();
   let rows = userStats(ev).map(r => Object.assign(r, {name: userName(r.email)}));
   if (q) rows = rows.filter(r => r.name.toLowerCase().includes(q) || shownEmail(r.email).includes(q));
   rows = sortRows('users', rows, (r, k) => k === 'name' ? r.name.toLowerCase() : k === 'devices' ? r.devices.size : r[k]);
-  return kpis(ev) + tabs('users') + `<div class="card scroll"><table class="tbl"><thead><tr>${th('users', 'name', 'Person')}${th('users', 'logins', 'Sign-ins', 1)}${th('users', 'devices', 'Devices', 1)}${th('users', 'cards', 'Dogs seen', 1)}${th('users', 'profiles', 'Profile opens', 1)}${th('users', 'matches', 'Matches', 1)}${th('users', 'passes', 'Passes', 1)}${th('users', 'clicks', 'Link clicks', 1)}${th('users', 'first', 'First seen')}${th('users', 'last', 'Last active')}</tr></thead><tbody>
+  return kpis(ev) + tabs('users') + `<div class="card scroll"><table class="tbl"><thead><tr>${th('users', 'name', 'Person')}${th('users', 'logins', 'Sign-ins', 1)}${th('users', 'devices', 'Devices', 1)}${th('users', 'cards', 'Dogs seen', 1)}${th('users', 'profiles', 'Profile opens', 1)}${th('users', 'matches', 'Matches', 1)}${th('users', 'passes', 'Passes', 1)}${th('users', 'skips', 'Skips', 1)}${th('users', 'clicks', 'Link clicks', 1)}${th('users', 'first', 'First seen')}${th('users', 'last', 'Last active')}</tr></thead><tbody>
     ${rows.length ? rows.map(r => `<tr class="row" data-user="${esc(r.email)}"><td><div class="who"><div class="av">${esc((r.name || '?')[0].toUpperCase())}</div><div><b>${esc(r.name)}</b>${r.sample ? ' <span class="pill s">sample</span>' : ''}<div class="sub">${esc(shownEmail(r.email))}</div></div></div></td>
-      <td class="n">${r.logins}</td><td class="n">${r.devices.size}</td><td class="n">${r.cards}</td><td class="n">${r.profiles}</td><td class="n"><b>${r.matches}</b></td><td class="n">${r.passes}</td><td class="n">${r.clicks}</td><td class="sub">${esc(fmt(r.first))}</td><td class="sub">${esc(fmt(r.last))}</td></tr>`).join('')
-      : `<tr><td colspan="10" class="empty">${EVENTS.length ? 'No one matches this filter.' : 'No activity yet.'}</td></tr>`}</tbody></table></div>`;
+      <td class="n">${r.logins}</td><td class="n">${r.devices.size}</td><td class="n">${r.cards}</td><td class="n">${r.profiles}</td><td class="n"><b>${r.matches}</b></td><td class="n">${r.passes}</td><td class="n">${r.skips}</td><td class="n">${r.clicks}</td><td class="sub">${esc(fmt(r.first))}</td><td class="sub">${esc(fmt(r.last))}</td></tr>`).join('')
+      : `<tr><td colspan="11" class="empty">${EVENTS.length ? 'No one matches this filter.' : 'No activity yet.'}</td></tr>`}</tbody></table></div>`;
 }
+let SKIPSET = new Set();
 function describe(e, withDog, withUser) {
   const bits = [];
   if (withUser) bits.push(`<a href="#/users/${encodeURIComponent(e.email || '')}">${esc(userName(e.email))}</a>`);
@@ -339,7 +342,7 @@ function viewDog(uid) {
     if (e.ts > r.last) r.last = e.ts;
   }
   const matched = Object.values(people).filter(r => st[r.email + '|' + uid]?.state === 'match');
-  const decision = r => { const s = st[r.email + '|' + uid]?.state; return s === 'match' ? '<span class="pill m">Matched</span>' : s === 'pass' ? '<span class="pill p">Passed</span>' : s ? `<span class="pill">${s === 'removed' ? 'Removed match' : 'Undid swipe'}</span>` : '<span class="pill v">Viewed only</span>'; };
+  const decision = r => { const s = st[r.email + '|' + uid]?.state; return s === 'match' ? '<span class="pill m">Matched</span>' : s === 'pass' ? '<span class="pill p">Passed</span>' : s ? `<span class="pill">${s === 'removed' ? 'Removed match' : 'Undid swipe'}</span>` : SKIPSET.has(r.email + '|' + uid) ? '<span class="pill v">Skipped</span>' : '<span class="pill v">Viewed only</span>'; };
   const facts = p ? [['Shelter', shelterShort(p.source)], ['Age', p.age_text], ['Sex', p.sex], ['Size', SIZE[p.size]], ['Breed', p.breed]].filter(x => x[1]) : [['Shelter', shelterShort(ev[0]?.shelter)], ['Status', 'No longer listed']];
   const ansCell = email => { const d = latestProfile(email); return d ? esc(profileRows(d).map(([k, v]) => `${k}: ${v}`).join(' · ')) : '<span class="sub">No profile</span>'; };
   return `<button class="back" data-back="dogs">‹ All dogs</button>
@@ -373,7 +376,7 @@ function viewUser(email) {
   const logins = ev.filter(e => /^(link_requested|login|app_open|session_expired|logout)$/.test(e.type));
   const devices = [...new Set(ev.map(e => e.device).filter(Boolean))];
   const dogRow = r => { const p = PETS[r.uid], s = st[email + '|' + r.uid]?.state;
-    return `<tr class="row" data-dog="${esc(r.uid)}"><td><div class="who">${thumb(p, dogName(r.uid, r.e))}<div><b>${esc(dogName(r.uid, r.e))}</b><div class="sub">${esc(shelterShort(p?.source || r.e.shelter))}</div></div></div></td><td class="n">${r.cards}</td><td class="n">${r.profiles}</td><td class="n">${r.clicks}</td><td>${s === 'match' ? '<span class="pill m">Matched</span>' : s === 'pass' ? '<span class="pill p">Passed</span>' : s ? `<span class="pill">${s === 'removed' ? 'Removed match' : 'Undid swipe'}</span>` : '<span class="pill v">Viewed only</span>'}</td></tr>`; };
+    return `<tr class="row" data-dog="${esc(r.uid)}"><td><div class="who">${thumb(p, dogName(r.uid, r.e))}<div><b>${esc(dogName(r.uid, r.e))}</b><div class="sub">${esc(shelterShort(p?.source || r.e.shelter))}</div></div></div></td><td class="n">${r.cards}</td><td class="n">${r.profiles}</td><td class="n">${r.clicks}</td><td>${s === 'match' ? '<span class="pill m">Matched</span>' : s === 'pass' ? '<span class="pill p">Passed</span>' : s ? `<span class="pill">${s === 'removed' ? 'Removed match' : 'Undid swipe'}</span>` : SKIPSET.has(email + '|' + r.uid) ? '<span class="pill v">Skipped</span>' : '<span class="pill v">Viewed only</span>'}</td></tr>`; };
   return `<button class="back" data-back="users">‹ All people</button>
     <div class="head"><div class="big round">${esc((name || '?')[0].toUpperCase())}</div><div><h1>${esc(name)}</h1>
       <div class="facts"><span>${esc(shownEmail(email))}</span><span><b>Devices:</b> ${esc(devices.join(', ') || 'unknown')}</span></div></div></div>
@@ -393,6 +396,7 @@ function viewUser(email) {
 }
 
 function render() {
+  SKIPSET = new Set(EVENTS.filter(e => e.type === 'skip').map(e => e.email + '|' + e.dog_uid));
   const h = location.hash.replace(/^#\/?/, '') || 'dogs';
   const [view, id] = h.split('/');
   const main = $('#main');
@@ -482,6 +486,7 @@ function loadSample() {
     pool.forEach((d, k) => {
       if (k && k % Math.ceil(pool.length / sessions) === 0) { t += 864e5 * (1 + rnd(2)); add('app_open', null, prof); }
       add('card_view', d, {photos: (d.photos || []).length});
+      if (Math.random() < .12) { add('skip', d); add('card_view', d, {photos: (d.photos || []).length}); }
       if (Math.random() < .35) add('profile_view', d, {from: 'deck'});
       const like = Math.random() < .3;
       add(like ? 'match' : 'pass', d);
