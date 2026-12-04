@@ -29,3 +29,19 @@ The Claude artifact can't call outside services, so real email needs the app hos
 4. **Hosting**: GitHub Pages serves the repo root (see README).
 
 Status: the Supabase adapter is written against Supabase's documented REST endpoints but has not yet been run against a live project.
+
+## Shelter dashboard (`shelter.html`)
+
+`shelter.html` shows activity from every shelter, with a shelter filter, a date filter, Dog and People views, and a CSV export of every event in the current filter.
+
+- The adopter app records events: `link_requested`, `login`, `app_open`, `session_expired`, `logout`, `profile_completed`, `profile_updated`, `card_view`, `profile_view`, `match`, `pass`, `undo`, `unmatch`, `show_passed_again`, `link_click`, `copy_matches`.
+- **Demo mode:** events stay in this browser's localStorage, and the dashboard reads them from there. It can also load and remove sample activity.
+- **Supabase mode** (when `config.js` is present and Supabase can be reached):
+  - Events go into the `events` table.
+  - Events recorded before sign-in wait in a local queue and are sent after the magic-link sign-in.
+  - Staff sign in to the dashboard with a magic link. Only emails listed in `public.shelter_staff` can read events (`is_staff()` RLS).
+  - To add someone, run this in the SQL editor:
+    ```sql
+    insert into public.shelter_staff (email, shelter) values ('name@shelter.org', 'muttville');
+    ```
+- The Claude artifact build leaves out `config.js`, so the artifact always runs in demo mode.

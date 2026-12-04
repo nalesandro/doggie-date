@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1AA7C8">
+<title>Doggie Date for Shelters</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<style>
+/* Doggie Date for Shelters: who signed in, which dogs they looked at, and who they matched with.
+   Reads the same activity events the adopter app writes (localStorage in demo mode, Supabase "events" table otherwise). */
+:root{--teal:#1AA7C8;--teal-d:#12809a;--orange:#F66C16;--sun:#FFDA34;--sea:#89CBCB;--mist:#EDF2F2;--ink:#111518;--muted:#5f6b71;--line:#d1dede;--sh:0 6px 18px #0b2a3314;--r:12px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--mist);color:var(--ink);font:15px/1.45 Epilogue,"Helvetica Neue",Helvetica,Arial,sans-serif}
+h1,h2,h3{margin:0;line-height:1.1;font-weight:800;letter-spacing:-.01em}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--teal-d)}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding:10px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:18px;margin-right:auto;white-space:nowrap}
+.logo small{font-weight:600;color:var(--muted);font-size:14px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+select,input[type=search],input[type=email]{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:#fff;min-height:38px}
+.btn{border:0;border-radius:8px;padding:9px 14px;min-height:38px;font-weight:800;background:var(--orange);color:#fff;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.btn.ghost{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.teal{background:var(--teal-d)}
+.btn:disabled{opacity:.5;cursor:default}
+main{max-width:1200px;margin:0 auto;padding:18px 20px 60px}
+.note{background:#fff8d6;border:1px solid #f1d77a;border-radius:10px;padding:10px 14px;margin:0 0 14px;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.note b{font-weight:800}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:16px}
+.kpi{background:#fff;border-radius:var(--r);padding:12px 14px;box-shadow:var(--sh)}
+.kpi b{display:block;font-size:26px;font-weight:900;line-height:1.1}
+.kpi span{color:var(--muted);font-size:13px}
+.tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap;align-items:center}
+.tab{border:0;border-radius:999px;padding:8px 16px;font-weight:800;background:#fff;box-shadow:inset 0 0 0 1.5px var(--line)}
+.tab[aria-selected=true]{background:var(--ink);color:#fff;box-shadow:none}
+.tabs .grow{flex:1}
+.card{background:#fff;border-radius:var(--r);box-shadow:var(--sh);overflow:hidden}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:700;padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap;background:#fafcfc}
+.tbl th[data-sort]{cursor:pointer;user-select:none}
+.tbl th[data-sort].on::after{content:" ↓"}
+.tbl th[data-sort].on.asc::after{content:" ↑"}
+.tbl td{padding:9px 12px;border-bottom:1px solid #eef3f3;vertical-align:middle}
+.tbl tr.row{cursor:pointer}
+.tbl tr.row:hover td{background:#f4fafb}
+.tbl td.n,.tbl th.n{text-align:right;font-variant-numeric:tabular-nums}
+.who{display:flex;align-items:center;gap:10px}
+.th{width:40px;height:40px;border-radius:8px;object-fit:cover;background:var(--sea);flex:none;display:grid;place-items:center;font-weight:900;color:#fff}
+.av{width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:900;flex:none}
+.sub{color:var(--muted);font-size:13px}
+.pill{display:inline-block;border-radius:999px;padding:2px 8px;font-size:12px;font-weight:700;background:var(--mist)}
+.pill.m{background:#ffe3d1;color:#9a3a00}
+.pill.p{background:#eef0f1;color:#555}
+.pill.v{background:#dff3f7;color:#0d6176}
+.pill.s{background:#fff3b8;color:#6b5600}
+.scroll{overflow-x:auto}
+.empty{padding:30px;text-align:center;color:var(--muted)}
+.back{border:0;background:none;color:var(--teal-d);font-weight:800;padding:0;margin-bottom:12px}
+.head{display:flex;gap:16px;align-items:center;margin-bottom:14px;flex-wrap:wrap}
+.head img,.head .big{width:96px;height:96px;border-radius:14px;object-fit:cover;background:var(--sea);display:grid;place-items:center;font-size:40px;font-weight:900;color:#fff}
+.head .big.round{border-radius:50%;background:var(--teal)}
+.head h1{font-size:30px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px;margin-top:14px}
+.sec h2{font-size:17px;padding:12px 14px 4px}
+.sec>.sub{padding:0 14px 8px;margin:0}
+.facts{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:#2b3337}
+.facts b{font-weight:700}
+dl.ans{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0;padding:6px 14px 14px;font-size:14px}
+dl.ans dt{color:var(--muted)}
+dl.ans dd{margin:0;font-weight:600}
+.signin{max-width:420px;margin:10vh auto;background:#fff;border-radius:16px;padding:24px;box-shadow:var(--sh);display:grid;gap:12px}
+.err{color:#b42318;font-size:14px;margin:0}
+@media (max-width:640px){.bar{padding:10px 12px}main{padding:12px}.hide-s{display:none}}
+</style>
+</head>
+<body>
+<div class="bar">
+  <div class="logo"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1AA7C8"/><path d="M16 24.5c-5.3-3.6-7.6-6.1-7.6-8.9a3.8 3.8 0 0 1 7.6-1.1 3.8 3.8 0 0 1 7.6 1.1c0 2.8-2.3 5.3-7.6 8.9Z" fill="#fff"/><circle cx="9.5" cy="9" r="2" fill="#FFDA34"/><circle cx="14" cy="6.6" r="2" fill="#FFDA34"/><circle cx="18" cy="6.6" r="2" fill="#FFDA34"/><circle cx="22.5" cy="9" r="2" fill="#FFDA34"/></svg>Doggie Date <small>for shelters</small></div>
+  <div class="ctl" id="controls" hidden>
+    <select id="fShelter" aria-label="Shelter"><option value="">All shelters</option></select>
+    <select id="fRange" aria-label="Date range">
+      <option value="0">All time</option><option value="1">Today</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option>
+    </select>
+    <button class="btn" id="exportBtn" title="Download every event in the current shelter and date filter">Export activity CSV</button>
+    <button class="btn ghost" id="refreshBtn" hidden>Refresh</button>
+    <button class="btn ghost" id="signOutBtn" hidden>Sign out</button>
+  </div>
+</div>
+<main id="main"><div class="empty">Loading…</div></main>
+
+<script src="config.js"></script>
+<script>
+{
+const CONFIG = Object.assign({auth: 'demo', supabaseUrl: '', supabaseAnonKey: ''}, window.DOGGIE_CONFIG || {});
+if (CONFIG.supabaseKey && !CONFIG.supabaseAnonKey) CONFIG.supabaseAnonKey = CONFIG.supabaseKey;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const LS = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+  del(k) { try { localStorage.removeItem(k); } catch (e) {} },
+};
+const EVENTS_KEY = 'doggiedate.events.v1', STAFF_KEY = 'doggiedate.staff.session';
+const SIZE = {XS: 'Extra small', S: 'Small', M: 'Medium', L: 'Large', XL: 'Extra large'};
+const LABEL = {link_requested: 'Requested sign-in link', login: 'Signed in', app_open: 'Opened app', session_expired: 'Session expired',
+  logout: 'Signed out', profile_completed: 'Completed profile', profile_updated: 'Updated profile', card_view: 'Saw card',
+  profile_view: 'Opened profile', match: 'Matched', pass: 'Passed', undo: 'Undid swipe', unmatch: 'Removed match',
+  show_passed_again: 'Reset passed dogs', link_click: 'Clicked link', copy_matches: 'Copied match list'};
+const LINK = {how_to_adopt: 'How to adopt', next_steps: 'Next steps', shelter_profile: 'Shelter profile'};
+const LOGIN_TYPES = new Set(['login', 'app_open']);
+const fmt = iso => iso ? new Date(iso).toLocaleString(undefined, {month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'}) : '';
+const pct = (a, b) => b ? Math.round(100 * a / b) + '%' : '–';
+
+/* ---------- data sources ---------- */
+const Demo = {
+  async events() { return LS.get(EVENTS_KEY, []); },
+  async profiles() {
+    const u = LS.get('doggiedate.demo.users', {}), out = {};
+    for (const [email, v] of Object.entries(u)) out[email] = {first_name: v.name, profile: v.profile};
+    return out;
+  },
+};
+const Supa = {
+  h(x) { return Object.assign({apikey: CONFIG.supabaseAnonKey, 'Content-Type': 'application/json'}, x || {}); },
+  session() { return LS.get(STAFF_KEY, null); },
+  async requestLink(email) {
+    const redirect = location.href.split('#')[0];
+    const r = await fetch(`${CONFIG.supabaseUrl}/auth/v1/otp?redirect_to=${encodeURIComponent(redirect)}`,
+      {method: 'POST', headers: this.h(), body: JSON.stringify({email, create_user: true})});
+    if (!r.ok) throw new Error((await r.json().catch(() => ({}))).msg || 'Could not send the email');
+  },
+  async consume() {
+    const f = new URLSearchParams(location.hash.slice(1));
+    if (!f.get('access_token')) return null;
+    const at = f.get('access_token');
+    const u = await fetch(`${CONFIG.supabaseUrl}/auth/v1/user`, {headers: this.h({Authorization: `Bearer ${at}`})}).then(r => r.json());
+    const s = {email: u.email, at, rt: f.get('refresh_token'), atExp: Date.now() + (+f.get('expires_in') || 3600) * 1000};
+    LS.set(STAFF_KEY, s);
+    history.replaceState(null, '', location.href.split('#')[0] + '#/dogs');
+    return s;
+  },
+  async token() {
+    const s = this.session();
+    if (!s) throw new Error('signin');
+    if (Date.now() < s.atExp - 60e3) return s.at;
+    const r = await fetch(`${CONFIG.supabaseUrl}/auth/v1/token?grant_type=refresh_token`, {method: 'POST', headers: this.h(), body: JSON.stringify({refresh_token: s.rt})});
+    if (!r.ok) { LS.del(STAFF_KEY); throw new Error('signin'); }
+    const j = await r.json();
+    Object.assign(s, {at: j.access_token, rt: j.refresh_token, atExp: Date.now() + j.expires_in * 1000});
+    LS.set(STAFF_KEY, s);
+    return s.at;
+  },
+  async get(path) {
+    const at = await this.token();
+    const r = await fetch(`${CONFIG.supabaseUrl}/rest/v1/${path}`, {headers: this.h({Authorization: `Bearer ${at}`})});
+    if (r.status === 401) { LS.del(STAFF_KEY); throw new Error('signin'); }
+    if (!r.ok) throw new Error('Could not load data (' + r.status + ')');
+    return r.json();
+  },
+  async isStaff() {
+    const at = await this.token();
+    const r = await fetch(`${CONFIG.supabaseUrl}/rest/v1/rpc/is_staff`, {method: 'POST', headers: this.h({Authorization: `Bearer ${at}`}), body: '{}'});
+    return r.ok && (await r.json()) === true;
+  },
+  async events() {
+    const out = [];
+    for (let off = 0; ; off += 1000) {
+      const page = await this.get(`events?select=*&order=ts.asc&limit=1000&offset=${off}`);
+      out.push(...page);
+      if (page.length < 1000) return out;
+    }
+  },
+  async profiles() {
+    const rows = await this.get('profiles?select=id,first_name,profile').catch(() => []);
+    const byId = {};
+    rows.forEach(r => byId[r.id] = r);
+    return byId;
+  },
+  signOut() { LS.del(STAFF_KEY); },
+};
+let Source = Demo;
+
+/* ---------- state ---------- */
+let PETS = {}, SHELTERS = {}, EVENTS = [], PROFILES = {}, sorts = {dogs: ['matches', false], users: ['last', false]}, query = {dogs: '', users: ''};
+const filt = {shelter: '', days: 0};
+
+function inRange(e) {
+  if (!filt.days) return true;
+  const start = new Date(); start.setHours(0, 0, 0, 0);
+  start.setDate(start.getDate() - (filt.days - 1));
+  return new Date(e.ts) >= start;
+}
+// Events in the current filter. A shelter filter keeps that shelter's dog events, plus sign-in and
+// profile events of people who interacted with at least one of that shelter's dogs.
+function scoped() {
+  let ev = EVENTS.filter(inRange);
+  if (filt.shelter) {
+    const touched = new Set(EVENTS.filter(e => e.shelter === filt.shelter).map(e => e.email));
+    ev = ev.filter(e => e.shelter ? e.shelter === filt.shelter : touched.has(e.email));
+  }
+  return ev;
+}
+function dogOf(e) { return PETS[e.dog_uid] || null; }
+function dogName(uid, e) { return PETS[uid]?.name || e?.dog_name || uid; }
+function userName(email) {
+  const ev = EVENTS.filter(e => e.email === email && e.first_name);
+  return ev.length ? ev[ev.length - 1].first_name : (email || '').split('@')[0];
+}
+function latestProfile(email) {
+  const ev = EVENTS.filter(e => e.email === email && /^(profile_completed|profile_updated|login|app_open)$/.test(e.type) && e.data && 'has_kids' in e.data);
+  if (ev.length) return ev[ev.length - 1].data;
+  const p = PROFILES[email]?.profile;
+  return p ? {size_matters: !!p.size?.matters, sizes: (p.size?.sizes || []).join(' '), has_pets: !!p.pets?.has, cats: p.pets?.cats || 0,
+    dogs: p.pets?.dogs || 0, has_kids: !!p.kids?.has, kids: p.kids?.count || 0, kid_ages: (p.kids?.ages || []).join(' ')} : null;
+}
+function profileRows(d) {
+  if (!d) return [['Profile', 'Not completed']];
+  return [
+    ['Size', d.size_matters && d.sizes ? d.sizes.split(' ').map(k => SIZE[k] || k).join(', ') : 'Any size'],
+    ['Other pets', d.has_pets ? [d.cats ? `${d.cats} cat${d.cats > 1 ? 's' : ''}` : '', d.dogs ? `${d.dogs} dog${d.dogs > 1 ? 's' : ''}` : ''].filter(Boolean).join(', ') || 'Yes' : 'None'],
+    ['Kids', d.has_kids ? `${d.kids} (ages ${String(d.kid_ages || '').split(' ').map(a => a === '0' ? 'under 1' : a).join(', ')})` : 'None'],
+  ];
+}
+// Current match state per (user, dog) after replaying match / undo / unmatch in order.
+function matchState(ev) {
+  const st = {};
+  for (const e of ev) {
+    const k = e.email + '|' + e.dog_uid;
+    if (e.type === 'match') st[k] = {state: 'match', ts: e.ts};
+    else if (e.type === 'pass') st[k] = {state: 'pass', ts: e.ts};
+    else if ((e.type === 'undo' || e.type === 'unmatch') && st[k]) st[k] = {state: e.type === 'unmatch' ? 'removed' : 'undone', ts: e.ts};
+  }
+  return st;
+}
+
+/* ---------- aggregates ---------- */
+function dogStats(ev) {
+  const st = matchState(ev), by = {};
+  const row = uid => by[uid] = by[uid] || {uid, cards: 0, profiles: 0, matches: 0, passes: 0, clicks: 0, users: new Set(), last: ''};
+  for (const e of ev) {
+    if (!e.dog_uid) continue;
+    const r = row(e.dog_uid);
+    if (e.type === 'card_view') r.cards++;
+    if (e.type === 'profile_view') r.profiles++;
+    if (e.type === 'link_click') r.clicks++;
+    if (e.type === 'card_view' || e.type === 'profile_view') r.users.add(e.email);
+    if (e.ts > r.last) r.last = e.ts;
+  }
+  for (const [k, v] of Object.entries(st)) {
+    const uid = k.split('|')[1], r = by[uid];
+    if (!r) continue;
+    if (v.state === 'match') r.matches++;
+    if (v.state === 'pass') r.passes++;
+  }
+  // include listed dogs with no activity
+  for (const p of Object.values(PETS)) if (!filt.shelter || p.source === filt.shelter) row(p.uid);
+  return Object.values(by).filter(r => !filt.shelter || (PETS[r.uid]?.source || ev.find(e => e.dog_uid === r.uid)?.shelter) === filt.shelter);
+}
+function userStats(ev) {
+  const st = matchState(ev), by = {};
+  for (const e of ev) {
+    if (!e.email) continue;
+    const r = by[e.email] = by[e.email] || {email: e.email, logins: 0, cards: 0, profiles: 0, matches: 0, passes: 0, clicks: 0, devices: new Set(), first: e.ts, last: e.ts, sample: false};
+    if (LOGIN_TYPES.has(e.type)) r.logins++;
+    if (e.type === 'card_view') r.cards++;
+    if (e.type === 'profile_view') r.profiles++;
+    if (e.type === 'link_click') r.clicks++;
+    if (e.device) r.devices.add(e.device_id || e.device);
+    if (e.data?.sample) r.sample = true;
+    if (e.ts < r.first) r.first = e.ts;
+    if (e.ts > r.last) r.last = e.ts;
+  }
+  for (const [k, v] of Object.entries(st)) {
+    const r = by[k.split('|')[0]];
+    if (!r) continue;
+    if (v.state === 'match') r.matches++;
+    if (v.state === 'pass') r.passes++;
+  }
+  return Object.values(by);
+}
+
+/* ---------- rendering ---------- */
+function kpis(ev) {
+  const st = matchState(ev);
+  const users = new Set(ev.filter(e => e.email).map(e => e.email));
+  const vals = [
+    [users.size, 'People active'],
+    [ev.filter(e => LOGIN_TYPES.has(e.type)).length, 'Sign-ins and visits'],
+    [new Set(ev.filter(e => e.type === 'card_view').map(e => e.dog_uid)).size, 'Dogs seen'],
+    [ev.filter(e => e.type === 'profile_view').length, 'Profiles opened'],
+    [Object.values(st).filter(v => v.state === 'match').length, 'Current matches'],
+    [ev.filter(e => e.type === 'link_click').length, 'Shelter link clicks'],
+  ];
+  return `<div class="kpis">${vals.map(([n, l]) => `<div class="kpi"><b>${n}</b><span>${l}</span></div>`).join('')}</div>`;
+}
+function miniKpis(vals) { return `<div class="kpis">${vals.map(([n, l]) => `<div class="kpi"><b>${n}</b><span>${l}</span></div>`).join('')}</div>`; }
+function banner() {
+  if (Source !== Demo) return '';
+  const n = EVENTS.length, sample = EVENTS.some(e => e.data?.sample);
+  return `<div class="note"><span><b>Demo mode.</b> This shows activity recorded in this browser only. ${n ? '' : 'Use the adopter app on this device, or load sample activity, to see data here.'}</span>
+    ${sample ? '<button class="btn ghost" id="clearSample">Remove sample activity</button>' : '<button class="btn ghost" id="loadSample">Load sample activity</button>'}
+    <a href="index.html">Open the adopter app</a></div>`;
+}
+function tabs(active) {
+  return `<div class="tabs"><button class="tab" data-tab="dogs" aria-selected="${active === 'dogs'}">Dogs</button><button class="tab" data-tab="users" aria-selected="${active === 'users'}">People</button>
+    <span class="grow"></span><input type="search" id="q" placeholder="${active === 'dogs' ? 'Search dogs' : 'Search name or email'}" value="${esc(query[active])}" aria-label="Search"></div>`;
+}
+function th(view, key, label, num) {
+  const [k, asc] = sorts[view];
+  return `<th data-sort="${key}" class="${num ? 'n' : ''} ${k === key ? 'on' + (asc ? ' asc' : '') : ''}">${label}</th>`;
+}
+function sortRows(view, rows, get) {
+  const [k, asc] = sorts[view];
+  return rows.sort((a, b) => { const x = get(a, k), y = get(b, k); return (x < y ? -1 : x > y ? 1 : 0) * (asc ? 1 : -1); });
+}
+function thumb(p, name) {
+  const src = p?.photos?.[0];
+  return src ? `<img class="th" src="${esc(src)}" alt="" loading="lazy">` : `<div class="th">${esc((name || '?')[0])}</div>`;
+}
+function shelterShort(key) { return SHELTERS[key]?.short || key || ''; }
+
+function viewDogs() {
+  const ev = scoped(), q = query.dogs.toLowerCase();
+  let rows = dogStats(ev).map(r => Object.assign(r, {name: dogName(r.uid, ev.find(e => e.dog_uid === r.uid)), viewers: r.users.size, rate: r.matches + r.passes ? r.matches / (r.matches + r.passes) : -1}));
+  if (q) rows = rows.filter(r => r.name.toLowerCase().includes(q) || (PETS[r.uid]?.breed || '').toLowerCase().includes(q));
+  rows = sortRows('dogs', rows, (r, k) => k === 'name' ? r.name.toLowerCase() : r[k]);
+  return kpis(ev) + tabs('dogs') + `<div class="card scroll"><table class="tbl"><thead><tr>${th('dogs', 'name', 'Dog')}${th('dogs', 'viewers', 'People', 1)}${th('dogs', 'cards', 'Card views', 1)}${th('dogs', 'profiles', 'Profile opens', 1)}${th('dogs', 'matches', 'Matches', 1)}${th('dogs', 'passes', 'Passes', 1)}${th('dogs', 'rate', 'Match rate', 1)}${th('dogs', 'clicks', 'Link clicks', 1)}${th('dogs', 'last', 'Last activity')}</tr></thead><tbody>
+    ${rows.length ? rows.map(r => { const p = PETS[r.uid]; return `<tr class="row" data-dog="${esc(r.uid)}"><td><div class="who">${thumb(p, r.name)}<div><b>${esc(r.name)}</b><div class="sub">${esc(shelterShort(p?.source || ev.find(e => e.dog_uid === r.uid)?.shelter))}${p ? '' : ' · no longer listed'}${p && !(p.photos || []).length ? ' · no photo, not in deck' : ''}</div></div></div></td>
+      <td class="n">${r.viewers}</td><td class="n">${r.cards}</td><td class="n">${r.profiles}</td><td class="n"><b>${r.matches}</b></td><td class="n">${r.passes}</td><td class="n">${r.rate < 0 ? '–' : Math.round(r.rate * 100) + '%'}</td><td class="n">${r.clicks}</td><td class="sub">${esc(fmt(r.last))}</td></tr>`; }).join('')
+      : '<tr><td colspan="9" class="empty">No dogs match.</td></tr>'}</tbody></table></div>`;
+}
+function viewUsers() {
+  const ev = scoped(), q = query.users.toLowerCase();
+  let rows = userStats(ev).map(r => Object.assign(r, {name: userName(r.email)}));
+  if (q) rows = rows.filter(r => r.name.toLowerCase().includes(q) || r.email.includes(q));
+  rows = sortRows('users', rows, (r, k) => k === 'name' ? r.name.toLowerCase() : k === 'devices' ? r.devices.size : r[k]);
+  return kpis(ev) + tabs('users') + `<div class="card scroll"><table class="tbl"><thead><tr>${th('users', 'name', 'Person')}${th('users', 'logins', 'Sign-ins', 1)}${th('users', 'devices', 'Devices', 1)}${th('users', 'cards', 'Dogs seen', 1)}${th('users', 'profiles', 'Profile opens', 1)}${th('users', 'matches', 'Matches', 1)}${th('users', 'passes', 'Passes', 1)}${th('users', 'clicks', 'Link clicks', 1)}${th('users', 'first', 'First seen')}${th('users', 'last', 'Last active')}</tr></thead><tbody>
+    ${rows.length ? rows.map(r => `<tr class="row" data-user="${esc(r.email)}"><td><div class="who"><div class="av">${esc((r.name || '?')[0].toUpperCase())}</div><div><b>${esc(r.name)}</b>${r.sample ? ' <span class="pill s">sample</span>' : ''}<div class="sub">${esc(r.email)}</div></div></div></td>
+      <td class="n">${r.logins}</td><td class="n">${r.devices.size}</td><td class="n">${r.cards}</td><td class="n">${r.profiles}</td><td class="n"><b>${r.matches}</b></td><td class="n">${r.passes}</td><td class="n">${r.clicks}</td><td class="sub">${esc(fmt(r.first))}</td><td class="sub">${esc(fmt(r.last))}</td></tr>`).join('')
+      : `<tr><td colspan="10" class="empty">${EVENTS.length ? 'No one matches this filter.' : 'No activity yet.'}</td></tr>`}</tbody></table></div>`;
+}
+function describe(e, withDog, withUser) {
+  const bits = [];
+  if (withUser) bits.push(`<a href="#/users/${encodeURIComponent(e.email || '')}">${esc(userName(e.email))}</a>`);
+  bits.push(esc(LABEL[e.type] || e.type));
+  if (withDog && e.dog_uid) bits.push(`<a href="#/dogs/${encodeURIComponent(e.dog_uid)}">${esc(dogName(e.dog_uid, e))}</a>`);
+  if (e.type === 'link_click' && e.data?.link) bits.push(`(${esc(LINK[e.data.link] || e.data.link)})`);
+  if (e.type === 'undo' && e.data?.undid) bits.push(`(${esc(e.data.undid)})`);
+  if (e.type === 'login' && e.data?.kind) bits.push(`(${e.data.kind === 'new_signup' ? 'new account' : 'returning'})`);
+  if (e.type === 'profile_view' && e.data?.from) bits.push(`(from ${esc(e.data.from)})`);
+  return bits.join(' ');
+}
+function timeline(ev, withDog, withUser) {
+  const rows = ev.slice().reverse().slice(0, 300);
+  return `<div class="scroll"><table class="tbl"><thead><tr><th>When</th><th>What</th><th class="hide-s">Device</th></tr></thead><tbody>
+    ${rows.length ? rows.map(e => `<tr><td class="sub" style="white-space:nowrap">${esc(fmt(e.ts))}</td><td>${describe(e, withDog, withUser)}</td><td class="sub hide-s">${esc(e.device || '')}</td></tr>`).join('') : '<tr><td colspan="3" class="empty">Nothing in this range.</td></tr>'}
+    </tbody></table></div>${ev.length > 300 ? `<p class="sub" style="padding:8px 14px">Showing the latest 300 of ${ev.length}. The CSV export has all of them.</p>` : ''}`;
+}
+function viewDog(uid) {
+  const all = scoped(), ev = all.filter(e => e.dog_uid === uid), p = PETS[uid];
+  const name = dogName(uid, ev[0]);
+  const st = matchState(ev);
+  const people = {};
+  for (const e of ev) {
+    const r = people[e.email] = people[e.email] || {email: e.email, cards: 0, profiles: 0, clicks: 0, last: ''};
+    if (e.type === 'card_view') r.cards++;
+    if (e.type === 'profile_view') r.profiles++;
+    if (e.type === 'link_click') r.clicks++;
+    if (e.ts > r.last) r.last = e.ts;
+  }
+  const matched = Object.values(people).filter(r => st[r.email + '|' + uid]?.state === 'match');
+  const decision = r => { const s = st[r.email + '|' + uid]?.state; return s === 'match' ? '<span class="pill m">Matched</span>' : s === 'pass' ? '<span class="pill p">Passed</span>' : s ? `<span class="pill">${s === 'removed' ? 'Removed match' : 'Undid swipe'}</span>` : '<span class="pill v">Viewed only</span>'; };
+  const facts = p ? [['Shelter', shelterShort(p.source)], ['Age', p.age_text], ['Sex', p.sex], ['Size', SIZE[p.size]], ['Breed', p.breed]].filter(x => x[1]) : [['Shelter', shelterShort(ev[0]?.shelter)], ['Status', 'No longer listed']];
+  const ansCell = email => { const d = latestProfile(email); return d ? esc(profileRows(d).map(([k, v]) => `${k}: ${v}`).join(' · ')) : '<span class="sub">No profile</span>'; };
+  return `<button class="back" data-back="dogs">‹ All dogs</button>
+    <div class="head">${p?.photos?.[0] ? `<img src="${esc(p.photos[0])}" alt="">` : `<div class="big">${esc(name[0] || '?')}</div>`}
+      <div><h1>${esc(name)}</h1><div class="facts">${facts.map(([k, v]) => `<span><b>${esc(k)}:</b> ${esc(v)}</span>`).join('')}</div>
+      ${p?.url?.startsWith('https://') ? `<p style="margin:6px 0 0"><a href="${esc(p.url)}" target="_blank" rel="noopener">Shelter profile ↗</a></p>` : ''}</div></div>
+    ${miniKpis([[Object.keys(people).length, 'People who saw them'], [ev.filter(e => e.type === 'card_view').length, 'Card views'], [ev.filter(e => e.type === 'profile_view').length, 'Profile opens'],
+      [matched.length, 'Current matches'], [Object.values(st).filter(v => v.state === 'pass').length, 'Passes'], [ev.filter(e => e.type === 'link_click').length, 'Shelter link clicks']])}
+    <div class="card sec"><h2>Matched with (${matched.length})</h2><p class="sub">People whose current answer is "Interested".</p><div class="scroll"><table class="tbl"><thead><tr><th>Person</th><th>Matched</th><th>Their home</th></tr></thead><tbody>
+      ${matched.length ? matched.map(r => `<tr class="row" data-user="${esc(r.email)}"><td><b>${esc(userName(r.email))}</b><div class="sub">${esc(r.email)}</div></td><td class="sub">${esc(fmt(st[r.email + '|' + uid].ts))}</td><td class="sub">${ansCell(r.email)}</td></tr>`).join('') : '<tr><td colspan="3" class="empty">No matches yet.</td></tr>'}
+    </tbody></table></div></div>
+    <div class="grid2">
+      <div class="card sec"><h2>Everyone who saw ${esc(name)} (${Object.keys(people).length})</h2><div class="scroll"><table class="tbl"><thead><tr><th>Person</th><th class="n">Card</th><th class="n">Profile</th><th>Decision</th></tr></thead><tbody>
+        ${Object.values(people).sort((a, b) => b.last.localeCompare(a.last)).map(r => `<tr class="row" data-user="${esc(r.email)}"><td><b>${esc(userName(r.email))}</b><div class="sub">${esc(r.email)}</div></td><td class="n">${r.cards}</td><td class="n">${r.profiles}</td><td>${decision(r)}</td></tr>`).join('') || '<tr><td colspan="4" class="empty">No one yet.</td></tr>'}
+      </tbody></table></div></div>
+      <div class="card sec"><h2>Activity</h2>${timeline(ev, false, true)}</div>
+    </div>`;
+}
+function viewUser(email) {
+  const all = scoped(), ev = all.filter(e => e.email === email);
+  const name = userName(email), st = matchState(ev);
+  const dogs = {};
+  for (const e of ev) if (e.dog_uid) {
+    const r = dogs[e.dog_uid] = dogs[e.dog_uid] || {uid: e.dog_uid, cards: 0, profiles: 0, clicks: 0, e};
+    if (e.type === 'card_view') r.cards++;
+    if (e.type === 'profile_view') r.profiles++;
+    if (e.type === 'link_click') r.clicks++;
+  }
+  const list = Object.values(dogs);
+  const matched = list.filter(r => st[email + '|' + r.uid]?.state === 'match');
+  const logins = ev.filter(e => /^(link_requested|login|app_open|session_expired|logout)$/.test(e.type));
+  const devices = [...new Set(ev.map(e => e.device).filter(Boolean))];
+  const dogRow = r => { const p = PETS[r.uid], s = st[email + '|' + r.uid]?.state;
+    return `<tr class="row" data-dog="${esc(r.uid)}"><td><div class="who">${thumb(p, dogName(r.uid, r.e))}<div><b>${esc(dogName(r.uid, r.e))}</b><div class="sub">${esc(shelterShort(p?.source || r.e.shelter))}</div></div></div></td><td class="n">${r.cards}</td><td class="n">${r.profiles}</td><td class="n">${r.clicks}</td><td>${s === 'match' ? '<span class="pill m">Matched</span>' : s === 'pass' ? '<span class="pill p">Passed</span>' : s ? `<span class="pill">${s === 'removed' ? 'Removed match' : 'Undid swipe'}</span>` : '<span class="pill v">Viewed only</span>'}</td></tr>`; };
+  return `<button class="back" data-back="users">‹ All people</button>
+    <div class="head"><div class="big round">${esc((name || '?')[0].toUpperCase())}</div><div><h1>${esc(name)}</h1>
+      <div class="facts"><span>${esc(email)}</span><span><b>Devices:</b> ${esc(devices.join(', ') || 'unknown')}</span></div></div></div>
+    ${miniKpis([[ev.filter(e => LOGIN_TYPES.has(e.type)).length, 'Sign-ins and visits'], [list.filter(r => r.cards).length, 'Dogs seen'], [ev.filter(e => e.type === 'profile_view').length, 'Profile opens'],
+      [matched.length, 'Current matches'], [Object.values(st).filter(v => v.state === 'pass').length, 'Passes'], [ev.filter(e => e.type === 'link_click').length, 'Shelter link clicks']])}
+    <div class="grid2">
+      <div class="card sec"><h2>Profile answers</h2><dl class="ans">${profileRows(latestProfile(email)).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl></div>
+      <div class="card sec"><h2>Sign-ins (${logins.length})</h2>${timeline(logins, false, false)}</div>
+    </div>
+    <div class="card sec" style="margin-top:14px"><h2>Matched dogs (${matched.length})</h2><div class="scroll"><table class="tbl"><thead><tr><th>Dog</th><th class="n">Card</th><th class="n">Profile</th><th class="n">Clicks</th><th>Decision</th></tr></thead><tbody>
+      ${matched.map(dogRow).join('') || '<tr><td colspan="5" class="empty">No matches.</td></tr>'}</tbody></table></div></div>
+    <div class="grid2">
+      <div class="card sec"><h2>All dogs seen (${list.length})</h2><div class="scroll"><table class="tbl"><thead><tr><th>Dog</th><th class="n">Card</th><th class="n">Profile</th><th class="n">Clicks</th><th>Decision</th></tr></thead><tbody>
+        ${list.map(dogRow).join('') || '<tr><td colspan="5" class="empty">None yet.</td></tr>'}</tbody></table></div></div>
+      <div class="card sec"><h2>Activity</h2>${timeline(ev, true, false)}</div>
+    </div>`;
+}
+
+function render() {
+  const h = location.hash.replace(/^#\/?/, '') || 'dogs';
+  const [view, id] = h.split('/');
+  const main = $('#main');
+  main.innerHTML = banner() + (view === 'users' ? (id ? viewUser(decodeURIComponent(id)) : viewUsers()) : (id ? viewDog(decodeURIComponent(id)) : viewDogs()));
+  const q = $('#q');
+  if (q) q.addEventListener('input', () => { query[view] = q.value; const pos = q.selectionStart; render(); const n = $('#q'); n.focus(); n.setSelectionRange(pos, pos); });
+  $('#loadSample')?.addEventListener('click', () => { loadSample(); });
+  $('#clearSample')?.addEventListener('click', () => { LS.set(EVENTS_KEY, LS.get(EVENTS_KEY, []).filter(e => !e.data?.sample)); load(); });
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-tab], [data-sort], tr[data-dog], tr[data-user], [data-back]');
+  if (!t || e.target.closest('a')) return;
+  if (t.dataset.tab) location.hash = '/' + t.dataset.tab;
+  else if (t.dataset.back) location.hash = '/' + t.dataset.back;
+  else if (t.dataset.sort) {
+    const view = (location.hash.replace(/^#\/?/, '') || 'dogs').split('/')[0] === 'users' ? 'users' : 'dogs';
+    const [k, asc] = sorts[view];
+    sorts[view] = [t.dataset.sort, k === t.dataset.sort ? !asc : t.dataset.sort === 'name'];
+    render();
+  } else if (t.dataset.dog) location.hash = '/dogs/' + encodeURIComponent(t.dataset.dog);
+  else if (t.dataset.user) location.hash = '/users/' + encodeURIComponent(t.dataset.user);
+});
+window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
+$('#fShelter').addEventListener('change', e => { filt.shelter = e.target.value; render(); });
+$('#fRange').addEventListener('change', e => { filt.days = +e.target.value; render(); });
+$('#refreshBtn').addEventListener('click', () => load());
+$('#signOutBtn').addEventListener('click', () => { Supa.signOut(); signIn(); });
+
+/* ---------- CSV export ---------- */
+function csvCell(v) {
+  if (v == null) return '';
+  let s = typeof v === 'object' ? JSON.stringify(v) : String(v);
+  if (/^[=+\-@\t\r]/.test(s)) s = "'" + s; // keep spreadsheet apps from running cell text as a formula
+  return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+}
+const PROFILE_KEYS = new Set(['size_matters', 'sizes', 'has_pets', 'cats', 'dogs', 'has_kids', 'kids', 'kid_ages']);
+function buildCSV(ev) {
+  const dataKeys = [...new Set(ev.flatMap(e => Object.keys(e.data || {})))].filter(k => !['breed', 'age', 'size', 'sex', 'sample'].includes(k)).sort();
+  const head = ['timestamp', 'event', 'event_label', 'user_email', 'user_first_name', 'session_started', 'device_id', 'device',
+    'dog_id', 'dog_name', 'shelter', 'dog_breed', 'dog_age', 'dog_sex', 'dog_size', 'dog_listed_now', 'dog_url',
+    ...dataKeys.map(k => PROFILE_KEYS.has(k) ? 'profile_' + k : k), 'sample'];
+  const lines = [head.join(',')];
+  for (const e of ev) {
+    const p = PETS[e.dog_uid], d = e.data || {};
+    lines.push([e.ts, e.type, LABEL[e.type] || e.type, e.email, e.first_name, e.session_started, e.device_id, e.device,
+      e.dog_uid, e.dog_name || p?.name, e.shelter ? shelterShort(e.shelter) : '', d.breed ?? p?.breed, d.age ?? p?.age_text, d.sex ?? p?.sex, d.size ?? p?.size,
+      e.dog_uid ? (p ? 'yes' : 'no') : '', p?.url, ...dataKeys.map(k => d[k]), d.sample ? 'yes' : ''].map(csvCell).join(','));
+  }
+  return '﻿' + lines.join('\r\n') + '\r\n';
+}
+$('#exportBtn').addEventListener('click', async () => {
+  const ev = scoped();
+  const name = `doggie-date-activity-${filt.shelter || 'all-shelters'}-${new Date().toISOString().slice(0, 10)}.csv`;
+  const csv = buildCSV(ev);
+  const dl = window.claude?.use ? await window.claude.use('downloads').catch(() => null) : null;
+  if (dl) {
+    try { await dl.save({filename: name, data: csv}); return; } catch (err) { if (err?.code === 'declined' || err?.code === 'rate_limited') return; }
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv], {type: 'text/csv;charset=utf-8'}));
+  a.download = name; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+});
+
+/* ---------- sample activity (demo mode only) ---------- */
+function loadSample() {
+  const dogs = Object.values(PETS).filter(p => (p.photos || []).length);
+  if (!dogs.length) return;
+  const people = [['Ava', 'ava'], ['Ben', 'ben.r'], ['Carmen', 'carmen'], ['Dev', 'dev.p'], ['Elena', 'elena'], ['Felix', 'felix'], ['Grace', 'grace.k'], ['Hiro', 'hiro'], ['Imani', 'imani'], ['Jonah', 'jonah']];
+  const devs = ['iPhone · Safari', 'Android · Chrome', 'Mac · Chrome', 'Windows · Edge'];
+  const rnd = n => Math.floor(Math.random() * n);
+  const out = [];
+  const now = Date.now();
+  people.forEach(([first, user], i) => {
+    const email = `${user}@example.com`, device = devs[rnd(devs.length)], device_id = 'sample-' + i;
+    let t = now - (2 + rnd(9)) * 864e5 - rnd(36e6);
+    const pets = Math.random() < .5, kids = Math.random() < .4 ? 1 + rnd(2) : 0, cats = pets ? rnd(2) : 0;
+    const prof = {size_matters: Math.random() < .5, sizes: ['S M', 'M L', 'XS S', 'L XL'][rnd(4)], has_pets: pets, cats, dogs: pets && !cats ? 1 : pets ? rnd(2) : 0,
+      has_kids: !!kids, kids, kid_ages: Array.from({length: kids}, () => 2 + rnd(14)).join(' '), sample: true};
+    const add = (type, dog, data) => { t += 15e3 + rnd(9e4); out.push({id: 'sample-' + out.length, ts: new Date(t).toISOString(), type, email, first_name: first,
+      session_started: null, device_id, device, dog_uid: dog?.uid || null, dog_name: dog?.name || null, shelter: dog?.source || null,
+      data: Object.assign(dog ? {breed: dog.breed || null, age: dog.age_text || null, size: dog.size || null, sex: dog.sex || null} : {}, data || {}, {sample: true})}); };
+    add('link_requested', null, {kind: 'welcome'});
+    add('login', null, Object.assign({kind: 'new_signup'}, prof));
+    add('profile_completed', null, prof);
+    const pool = dogs.slice().sort(() => Math.random() - .5).slice(0, 8 + rnd(18));
+    const sessions = 1 + rnd(3);
+    pool.forEach((d, k) => {
+      if (k && k % Math.ceil(pool.length / sessions) === 0) { t += 864e5 * (1 + rnd(2)); add('app_open', null, prof); }
+      add('card_view', d, {photos: (d.photos || []).length});
+      if (Math.random() < .35) add('profile_view', d, {from: 'deck'});
+      const like = Math.random() < .3;
+      add(like ? 'match' : 'pass', d);
+      if (like && Math.random() < .4) add('link_click', d, {link: ['how_to_adopt', 'next_steps', 'shelter_profile'][rnd(3)]});
+      if (Math.random() < .05) add('undo', d, {undid: like ? 'match' : 'pass'});
+    });
+  });
+  out.sort((a, b) => a.ts.localeCompare(b.ts));
+  LS.set(EVENTS_KEY, [...LS.get(EVENTS_KEY, []), ...out]);
+  load();
+}
+
+/* ---------- boot ---------- */
+function signIn(msg) {
+  $('#controls').hidden = true;
+  $('#main').innerHTML = `<form class="signin" id="staffForm"><h1>Shelter staff sign-in</h1>
+    <p class="sub" style="margin:0">We'll email you a sign-in link. Only addresses on the shelter staff list can see activity.</p>
+    <input type="email" id="staffEmail" required placeholder="you@shelter.org" autocomplete="email" aria-label="Email">
+    <p class="err" id="staffErr" ${msg ? '' : 'hidden'}>${esc(msg || '')}</p>
+    <button class="btn">Email me a link</button></form>`;
+  $('#staffForm').addEventListener('submit', async e => {
+    e.preventDefault();
+    const email = $('#staffEmail').value.trim().toLowerCase();
+    try { await Supa.requestLink(email); $('#main').innerHTML = `<div class="signin"><h1>Check your email</h1><p>We sent a sign-in link to <b>${esc(email)}</b>.</p></div>`; }
+    catch (err) { $('#staffErr').textContent = err.message; $('#staffErr').hidden = false; }
+  });
+}
+async function load() {
+  try {
+    if (Source === Supa && !(await Supa.isStaff())) return signIn(`${Supa.session()?.email || 'This email'} isn't on the shelter staff list yet.`);
+    const [ev, prof] = await Promise.all([Source.events(), Source.profiles()]);
+    EVENTS = ev.map(e => Object.assign({}, e, {email: (e.email || '').toLowerCase(), data: e.data || {}})).sort((a, b) => a.ts.localeCompare(b.ts));
+    PROFILES = {};
+    if (Source === Supa) { const byUid = {}; EVENTS.forEach(e => { if (e.user_id) byUid[e.user_id] = e.email; }); for (const [id, r] of Object.entries(prof)) if (byUid[id]) PROFILES[byUid[id]] = r; }
+    else PROFILES = prof;
+    $('#controls').hidden = false;
+    $('#refreshBtn').hidden = $('#signOutBtn').hidden = Source !== Supa;
+    render();
+  } catch (err) {
+    if (err.message === 'signin') return signIn();
+    $('#main').innerHTML = `<div class="empty">${esc(err.message)}</div>`;
+  }
+}
+(async () => {
+  const getJSON = u => fetch(u, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  const data = await getJSON('pets.json').catch(() => getJSON('data/pets.json')).catch(() => ({pets: [], shelters: {}}));
+  (data.pets || []).forEach(p => PETS[p.uid] = p);
+  SHELTERS = data.shelters || {};
+  $('#fShelter').innerHTML = '<option value="">All shelters</option>' + Object.entries(SHELTERS).map(([k, s]) => `<option value="${esc(k)}">${esc(s.name || s.short || k)}</option>`).join('');
+  if (CONFIG.auth === 'supabase' && CONFIG.supabaseUrl && CONFIG.supabaseAnonKey) {
+    const ok = await Promise.race([fetch(`${CONFIG.supabaseUrl}/auth/v1/health`, {headers: {apikey: CONFIG.supabaseAnonKey}}).then(r => r.ok).catch(() => false),
+      new Promise(r => setTimeout(() => r(false), 4000))]);
+    if (ok) {
+      Source = Supa;
+      if (/access_token=/.test(location.hash)) await Supa.consume().catch(() => null);
+      if (!Supa.session()) return signIn();
+    }
+  }
+  load();
+})();
+}
+</script>
+</body>
+</html>

@@ -96,9 +96,10 @@ button{cursor:pointer}a{color:var(--teal-d)}
     <label class="field"><span>Email</span><input id="fEmail" name="email" type="email" autocomplete="email" inputmode="email" maxlength="120" placeholder="you@example.com"></label>
     <p class="err" id="suErr" hidden></p>
     <button class="btn block" id="suBtn">Send my magic link</button>
+    <p class="fine privacy">Shelters see your name, email and which of their dogs you look at and match with, so they can follow up.</p>
     <p class="fine"><button type="button" class="link" id="suToggle">Been here before? Sign in</button></p>
   </form>
-  <p class="foot">A proof of concept from Muttville Senior Dog Rescue. Adoptions happen through each shelter's own process.</p>
+  <p class="foot">A proof of concept from Muttville Senior Dog Rescue. Adoptions happen through each shelter's own process. <a href="shelter.html">Shelter staff</a></p>
 </div>
 
 <!-- ============ CHECK EMAIL / LINK ERROR ============ -->
@@ -321,6 +322,7 @@ button{cursor:pointer}a{color:var(--teal-d)}
 <div class="match" id="match" role="dialog" aria-modal="true" aria-label="It's a match"></div>
 <div class="toast" id="toast" role="status"><span id="toastMsg"></span><button id="toastBtn">Undo</button></div>
 
+<script src="config.js"></script>
 <script>
 {
 /* ---------------------------------------------------------------
@@ -331,10 +333,11 @@ button{cursor:pointer}a{color:var(--teal-d)}
 const CONFIG = Object.assign({
   auth: 'demo',                 // 'demo' | 'supabase'
   supabaseUrl: '',
-  supabaseAnonKey: '',
+  supabaseAnonKey: '',          // the project's publishable key (sb_publishable_...) or legacy anon key
   sessionDays: 30,
   linkMinutes: 60,
 }, window.DOGGIE_CONFIG || {});
+if (CONFIG.supabaseKey && !CONFIG.supabaseAnonKey) CONFIG.supabaseAnonKey = CONFIG.supabaseKey;
 const DAY = 864e5;
 
 const $ = s => document.querySelector(s);
@@ -417,7 +420,7 @@ const DemoAuth = {
   // Demo-only helpers
   expireNow() { const s = LS.get(SESSION_KEY, null); if (s) { s.expires = Date.now() - 1000; LS.set(SESSION_KEY, s); } },
   forgetDevice() { LS.del(SESSION_KEY); },
-  wipe() { ['doggiedate.demo.users', 'doggiedate.demo.outbox', 'doggiedate.demo.tokens', SESSION_KEY].forEach(LS.del); },
+  wipe() { ['doggiedate.demo.users', 'doggiedate.demo.outbox', 'doggiedate.demo.tokens', SESSION_KEY, EVENTS_KEY, PENDING_KEY].forEach(LS.del); },
 };
 
 /* Supabase adapter: magic links via Supabase Auth (GoTrue REST), data in a
@@ -484,8 +487,80 @@ const SupaAuth = {
       body: JSON.stringify(Object.assign({id: s.uid, first_name: s.name || null, updated_at: new Date().toISOString()}, patch))});
   },
 };
-const Auth = CONFIG.auth === 'supabase' && CONFIG.supabaseUrl ? SupaAuth : DemoAuth;
+let Auth = CONFIG.auth === 'supabase' && CONFIG.supabaseUrl && CONFIG.supabaseAnonKey ? SupaAuth : DemoAuth;
 if (Auth === DemoAuth) CONFIG.auth = 'demo';
+// Some hosts (the Claude artifact preview) block outside requests. If Supabase can't be reached, run in demo mode.
+const authReady = Auth === DemoAuth ? Promise.resolve() : Promise.race([
+  fetch(`${CONFIG.supabaseUrl}/auth/v1/health`, {headers: {apikey: CONFIG.supabaseAnonKey}}).then(r => { if (!r.ok) throw new Error(r.status); }),
+  new Promise((_, no) => setTimeout(() => no(new Error('timeout')), 4000)),
+]).catch(() => { Auth = DemoAuth; CONFIG.auth = 'demo'; $$('[data-demo-only]').forEach(el => el.hidden = false); });
+
+/* ---------------------------------------------------------------
+   ACTIVITY TRACKING (read by shelter.html)
+   One flat record per event. Demo mode keeps them in this browser's
+   localStorage; Supabase mode inserts them into the "events" table.
+   Events from before sign-in wait in a local queue and are sent
+   once the person signs in.
+   Types: link_requested, login, app_open, session_expired, logout,
+   profile_completed, profile_updated, card_view, profile_view,
+   match, pass, undo, unmatch, show_passed_again, link_click, copy_matches
+---------------------------------------------------------------- */
+const EVENTS_KEY = 'doggiedate.events.v1', PENDING_KEY = 'doggiedate.events.pending', DEVICE_KEY = 'doggiedate.device';
+const deviceId = (() => {
+  let d = LS.get(DEVICE_KEY, null);
+  if (!d) { d = 'd-' + Array.from(crypto.getRandomValues(new Uint8Array(6)), b => b.toString(16).padStart(2, '0')).join(''); LS.set(DEVICE_KEY, d); }
+  return d;
+})();
+const deviceLabel = (() => {
+  const ua = navigator.userAgent || '';
+  const os = /iPhone/.test(ua) ? 'iPhone' : /iPad/.test(ua) ? 'iPad' : /Android/.test(ua) ? 'Android' : /Mac OS X/.test(ua) ? 'Mac' : /Windows/.test(ua) ? 'Windows' : /Linux/.test(ua) ? 'Linux' : 'Other';
+  const br = /Edg\//.test(ua) ? 'Edge' : /CriOS|Chrome\//.test(ua) ? 'Chrome' : /FxiOS|Firefox\//.test(ua) ? 'Firefox' : /Safari\//.test(ua) ? 'Safari' : 'Browser';
+  return `${os} · ${br}`;
+})();
+const Track = {
+  // who: {email, name} for events before sign-in; dog: a pet record; data: extra fields
+  log(type, dog, data, who) {
+    const s = (typeof S !== 'undefined' && S && !S.expired) ? S : null;
+    const e = {
+      id: (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random().toString(16).slice(2)),
+      ts: new Date().toISOString(), type,
+      email: normEmail(who?.email || s?.email || '') || null,
+      first_name: who?.name || s?.name || null,
+      session_started: s?.issued ? new Date(s.issued).toISOString() : null,
+      device_id: deviceId, device: deviceLabel,
+      dog_uid: dog?.uid || null, dog_name: dog?.name || null, shelter: dog?.source || null,
+      data: Object.assign(dog ? {breed: dog.breed || null, age: dog.age_text || null, size: dog.size || null, sex: dog.sex || null} : {}, data || {}),
+    };
+    if (CONFIG.auth === 'demo') {
+      LS.set(EVENTS_KEY, [...LS.get(EVENTS_KEY, []), e].slice(-8000));
+    } else {
+      LS.set(PENDING_KEY, [...LS.get(PENDING_KEY, []), e].slice(-500));
+      this.flush();
+    }
+  },
+  _flushing: false,
+  async flush() {
+    if (CONFIG.auth === 'demo' || this._flushing) return;
+    const s = (typeof S !== 'undefined' && S && !S.expired && S.uid) ? S : null;
+    const q = LS.get(PENDING_KEY, []);
+    if (!s || !q.length) return;
+    this._flushing = true;
+    try {
+      const at = await SupaAuth.token(s);
+      const rows = q.map(e => Object.assign({}, e, {email: e.email || s.email, first_name: e.first_name || s.name || null, user_id: s.uid}));
+      const r = await fetch(`${CONFIG.supabaseUrl}/rest/v1/events`, {method: 'POST',
+        headers: SupaAuth.h({Authorization: `Bearer ${at}`, Prefer: 'return=minimal'}), body: JSON.stringify(rows)});
+      if (r.ok) { const sent = new Set(q.map(e => e.id)); LS.set(PENDING_KEY, LS.get(PENDING_KEY, []).filter(e => !sent.has(e.id))); }
+    } catch (err) { /* keep the queue; retry on the next event */ }
+    finally { this._flushing = false; }
+  },
+};
+let lastTop = null, opened = false;
+const profileData = p => p ? {
+  size_matters: !!p.size?.matters, sizes: (p.size?.sizes || []).join(' '),
+  has_pets: !!p.pets?.has, cats: p.pets?.cats || 0, dogs: p.pets?.dogs || 0,
+  has_kids: !!p.kids?.has, kids: p.kids?.count || 0, kid_ages: (p.kids?.ages || []).join(' '),
+} : {};
 
 /* ---------------------------------------------------------------
    DOG DATA + MATCHING
@@ -586,6 +661,8 @@ async function route() {
     try {
       S = await Auth.consume(new URLSearchParams((qs || '').split('#')[0]));
       await loadUser();
+      Track.log('login', null, Object.assign({kind: profile?.completed ? 'returning' : 'new_signup'}, profileData(profile)));
+      opened = true;
       history.replaceState(null, '', location.href.split('#')[0] + (profile?.completed ? '#/swipe' : '#/profile'));
       if (!profile?.completed) { ob.start(); return; }
       enterApp(S.kind === 'welcome_back' ? `Welcome back, ${S.name || 'friend'}. They missed you.` : null);
@@ -599,6 +676,7 @@ async function route() {
   }
   const s = Auth.session();
   if (!s || s.expired) {
+    if (s && s.expired && !opened) { opened = true; Track.log('session_expired', null, {}, s); }
     S = null;
     if (path === '/sent') { showView('vSent'); return; }
     landing(s && s.expired ? s : null);
@@ -606,6 +684,7 @@ async function route() {
   }
   S = s;
   if (!profile && !S._loaded) await loadUser();
+  if (!opened) { opened = true; Track.log('app_open', null, profileData(profile)); }
   if (path === '/profile' || !profile?.completed) { ob.start(); return; }
   enterApp();
   showTab(path === '/matches' ? 'list' : 'meet');
@@ -658,6 +737,7 @@ $('#signupForm').addEventListener('submit', async e => {
   try {
     lastReq = {email, name: returning ? '' : name};
     const r = await Auth.requestLink(lastReq);
+    Track.log('link_requested', null, {kind: r.kind}, {email, name: lastReq.name});
     sentScreen(email, r.kind);
   } catch (ex) { err(ex.message || 'Something went wrong. Try again?'); }
   finally { $('#suBtn').disabled = false; $('#suBtn').textContent = 'Send my magic link'; }
@@ -670,6 +750,7 @@ function sentScreen(email, kind) {
 $('#resend').addEventListener('click', async () => {
   if (!lastReq) return go('/');
   const r = await Auth.requestLink(lastReq);
+  Track.log('link_requested', null, {kind: r.kind, resend: true}, lastReq);
   toast('Sent a fresh link', null);
   if (CONFIG.auth === 'demo') openInbox();
   return r;
@@ -849,6 +930,7 @@ const ob = {
     this.draft.completed = this.draft.completed || new Date().toISOString();
     profile = this.draft;
     await Auth.save(S, {profile}).catch(() => {});
+    Track.log(first ? 'profile_completed' : 'profile_updated', null, profileData(profile));
     const n = queue().length;
     $$('#obSteps i').forEach(d => d.classList.add('on')); $('#obBack').hidden = true;
     $('#obBody').innerHTML = `<div class="done"><h2>${first ? 'You\'re a catch.' : 'Saved.'}</h2>
@@ -922,6 +1004,7 @@ function renderDeck() {
   }
   el.innerHTML = q.slice(0, 3).map((p, i) => cardHTML(p, i)).reverse().join('');
   const top = el.querySelector('.card[data-depth="0"]'), p = q[0];
+  if (lastTop !== p.uid) { lastTop = p.uid; Track.log('card_view', p, {photos: (p.photos || []).length}); }
   swipeable(top, {
     onSwipe: d => decide(p.uid, d > 0 ? 'like' : 'pass'),
     onTap: e => {
@@ -945,6 +1028,7 @@ function decide(id, kind) {
   if (sw.liked.includes(id) || sw.passed.includes(id)) return;
   (kind === 'like' ? sw.liked : sw.passed).push(id);
   sw.hist.push({id, kind});
+  Track.log(kind === 'like' ? 'match' : 'pass', byId(id));
   persist(); renderDeck(); renderList();
   if (kind === 'like') {
     const p = byId(id);
@@ -961,6 +1045,7 @@ function undo() {
   if (!h) return;
   sw.liked = sw.liked.filter(x => x !== h.id);
   sw.passed = sw.passed.filter(x => x !== h.id);
+  Track.log('undo', byId(h.id), {undid: h.kind === 'like' ? 'match' : 'pass'});
   persist(); renderDeck(); renderList(); hideToast();
 }
 function showMatch(p) {
@@ -969,7 +1054,7 @@ function showMatch(p) {
   $('#match').innerHTML = `<div class="pair"><div class="av">${esc(you)}</div><div class="h">${HEART(26)}</div><div class="av">${ph ? `<img src="${esc(ph)}" alt="">` : esc(p.name[0])}</div></div>
     <h1>It's a match!</h1>
     <p>${hosp ? `${esc(p.name)} is looking for a loving home for the time they have left. ${esc(sh.short)} can tell you what that involves.` : `You and ${esc(p.name)}? We can see it. ${esc(sh.short)} will take it from here when you're ready.`}</p>
-    <div class="btns"><a class="btn" href="${esc(sh.how_to_adopt)}" target="_blank" rel="noopener">Next steps with ${esc(sh.short)} ${ICON_EXT}</a>
+    <div class="btns"><a class="btn" href="${esc(sh.how_to_adopt)}" target="_blank" rel="noopener" data-track="next_steps" data-dog="${esc(p.uid)}">Next steps with ${esc(sh.short)} ${ICON_EXT}</a>
     <button class="btn ghost" data-closematch>Keep swiping</button></div>`;
   $('#match').classList.add('on');
 }
@@ -1000,13 +1085,13 @@ function detailHTML(p) {
       <div class="story">${(p.story || []).map(s => `<p>${esc(s)}</p>`).join('') || `<p>${esc(p.name)} is keeping a little mystery. The full story is on the shelter's site.</p>`}</div>
       ${extra.length ? `<details class="more"><summary>All facts from the shelter (${extra.length})</summary><dl class="grid">${extra.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></details>` : ''}
       <div class="cta">
-        <a class="btn ghost" href="${esc(p.url)}" target="_blank" rel="noopener">Full profile on ${esc(sh.short)} ${ICON_EXT}</a>
-        <a class="btn ghost" href="${esc(sh.how_to_adopt)}" target="_blank" rel="noopener">How to adopt ${ICON_EXT}</a>
+        <a class="btn ghost" href="${esc(p.url)}" target="_blank" rel="noopener" data-track="shelter_profile" data-dog="${esc(p.uid)}">Full profile on ${esc(sh.short)} ${ICON_EXT}</a>
+        <a class="btn ghost" href="${esc(sh.how_to_adopt)}" target="_blank" rel="noopener" data-track="how_to_adopt" data-dog="${esc(p.uid)}">How to adopt ${ICON_EXT}</a>
       </div>
       ${inQueue ? `<div class="cta" style="margin-top:10px"><button class="btn ghost" data-decide="pass">Not for me</button><button class="btn" data-decide="like">I'm interested</button></div>` : ''}
     </div>`;
 }
-function openDetail(p) { if (!p) return; $('#detailPanel').innerHTML = detailHTML(p); $('#detailPanel').scrollTop = 0; openSheet('#detail'); }
+function openDetail(p, from) { if (!p) return; Track.log('profile_view', p, {from: from || 'deck'}); $('#detailPanel').innerHTML = detailHTML(p); $('#detailPanel').scrollTop = 0; openSheet('#detail'); }
 
 function renderList() {
   $('#likeCount').textContent = sw.liked.length;
@@ -1018,8 +1103,8 @@ function renderList() {
       ${t ? `<img class="thumb" src="${esc(t)}" alt="">` : `<div class="thumb">${esc((p.name || '?')[0])}</div>`}
       <div><h3>${esc(p.name)}</h3><p class="sub">${esc(sh.short)} · ${esc(facts(p))}${isHospice(p) ? ' · Hospice' : ''}</p>
         <div class="links"><button class="chip" data-detail="${esc(p.uid)}">Details</button>
-        <a class="chip" href="${esc(p.url)}" target="_blank" rel="noopener">Profile ${ICON_EXT}</a>
-        <a class="chip" href="${esc(sh.how_to_adopt)}" target="_blank" rel="noopener">How to adopt ${ICON_EXT}</a>
+        <a class="chip" href="${esc(p.url)}" target="_blank" rel="noopener" data-track="shelter_profile" data-dog="${esc(p.uid)}">Profile ${ICON_EXT}</a>
+        <a class="chip" href="${esc(sh.how_to_adopt)}" target="_blank" rel="noopener" data-track="how_to_adopt" data-dog="${esc(p.uid)}">How to adopt ${ICON_EXT}</a>
         <button class="chip x" data-unlike="${esc(p.uid)}" aria-label="Remove ${esc(p.name)}">Remove</button></div></div></div>`;
   }).join('') : `<div class="empty" style="position:static;margin-top:8px"><h2>No matches yet</h2><p>Swipe right on a dog you'd like to meet, and they'll wait for you here with links to the shelter's adoption steps.</p><button class="btn" data-go="meet">Start swiping</button></div>`) +
     `<p class="note">Proof of concept · ${pets.length} dogs from ${Object.values(DATA?.shelters || {}).map(s => s.short).join(' and ')} · listings from ${esc(when)}</p>`;
@@ -1039,7 +1124,7 @@ function openMe() {
       <p style="font-size:13px;color:var(--muted);margin:8px 0 0">"Expire my session" jumps 30 days ahead, so you can see the welcome-back email.</p></div>` : ''}
   </div>`;
   openSheet('#me');
-  $('#signOut').addEventListener('click', () => { Auth.signOut(); resetState(); go('/'); });
+  $('#signOut').addEventListener('click', () => { Track.log('logout'); Auth.signOut(); resetState(); go('/'); });
   if (CONFIG.auth === 'demo') {
     $('#expire').addEventListener('click', () => { DemoAuth.expireNow(); resetState(); go('/'); });
     let armed = false;
@@ -1070,6 +1155,7 @@ document.addEventListener('click', e => {
   if (t.classList.contains('sheet')) { if (e.target === t) closeSheets(); return; }
   if (t.classList.contains('match')) return;
   const d = t.dataset;
+  if (d.track) Track.log('link_click', byId(d.dog), {link: d.track, url: t.getAttribute('href')});
   if (d.maillink !== undefined) { e.preventDefault(); closeSheets(); location.hash = t.getAttribute('href').split('#')[1]; return; }
   if (d.close !== undefined) closeSheets();
   else if (d.closematch !== undefined) $('#match').classList.remove('on');
@@ -1077,9 +1163,9 @@ document.addEventListener('click', e => {
   else if (d.go === 'landing') { go('/'); }
   else if (d.go) showTab(d.go);
   else if (d.editprofile !== undefined) { closeSheets(); ob.start(); }
-  else if (d.again !== undefined) { sw.passed = []; sw.hist = sw.hist.filter(h => h.kind === 'like'); persist(); renderDeck(); }
-  else if (d.detail) openDetail(byId(d.detail));
-  else if (d.unlike) { sw.liked = sw.liked.filter(x => x !== d.unlike); sw.hist = sw.hist.filter(h => h.id !== d.unlike); persist(); renderList(); renderDeck(); }
+  else if (d.again !== undefined) { Track.log('show_passed_again', null, {count: sw.passed.length}); sw.passed = []; sw.hist = sw.hist.filter(h => h.kind === 'like'); persist(); renderDeck(); }
+  else if (d.detail) openDetail(byId(d.detail), 'matches');
+  else if (d.unlike) { Track.log('unmatch', byId(d.unlike)); sw.liked = sw.liked.filter(x => x !== d.unlike); sw.hist = sw.hist.filter(h => h.id !== d.unlike); persist(); renderList(); renderDeck(); }
   else if (d.decide) { closeSheets(); setTimeout(() => swipeTop(d.decide === 'like' ? 1 : -1), 150); }
   else if (d.gal) { const g = $('#gal'); if (g) g.scrollBy({left: g.clientWidth * +d.gal, behavior: 'smooth'}); }
 });
@@ -1089,10 +1175,11 @@ $('#tabList').addEventListener('click', () => showTab('list'));
 $('#openMe').addEventListener('click', openMe);
 $('#bPass').addEventListener('click', () => swipeTop(-1));
 $('#bLike').addEventListener('click', () => swipeTop(1));
-$('#bInfo').addEventListener('click', () => openDetail(queue()[0]));
+$('#bInfo').addEventListener('click', () => openDetail(queue()[0], 'deck'));
 $('#bUndo').addEventListener('click', undo);
 $('#copyList').addEventListener('click', async () => {
   const txt = sw.liked.map(byId).filter(Boolean).map(p => `${p.name} (${shelterOf(p).short}): ${p.url}`).join('\n');
+  Track.log('copy_matches', null, {count: sw.liked.length});
   try { await navigator.clipboard.writeText(txt || 'No matches yet'); toast('Copied your matches', null); } catch (e) { toast('Couldn\'t copy on this browser', null); }
 });
 document.addEventListener('keydown', e => {
@@ -1122,10 +1209,10 @@ function order(list) {
 }
 // pets.json sits next to the page in the Claude artifact; on GitHub Pages it is data/pets.json.
 const getJSON = u => fetch(u, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
-getJSON('pets.json').catch(() => getJSON('data/pets.json')).then(d => {
+Promise.all([getJSON('pets.json').catch(() => getJSON('data/pets.json')), authReady]).then(([d]) => {
   DATA = d; pets = order(d.pets || []);
   route();
-}).catch(() => { DATA = {shelters: {}}; route(); });
+}).catch(() => authReady.then(() => { DATA = {shelters: {}}; route(); }));
 }
 </script>
 </body>
