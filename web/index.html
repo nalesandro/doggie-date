@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shelter Swipe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, upbeat, tidy: adoption-day kennel cards, not a dating app
+   IDEA: a stack of kennel cards from every shelter; interested ones go on your shortlist
+   PICTURE: the photo deck itself, filling the phone screen
+   COLOUR + TYPE: marigold ground, white cards, ink text, tomato heart; Fredoka names, Nunito Sans text
+   LAYOUT: one centred column: bar, deck, four action buttons; shortlist is a scrolling list */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffc53a,#17140e);--ink:light-dark(#1f1a12,#f6efe2);--card:light-dark(#ffffff,#29241b);
+--muted:light-dark(#6d604a,#b8ac96);--soft:light-dark(#fff3cf,#352e22);--line:light-dark(#1f1a1218,#ffffff1c);
+--like:#e2483a;--pass:light-dark(#34404d,#c8d1db);--sh:0 10px 28px #0000002e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{font-family:Fredoka,"Nunito Sans",system-ui,sans-serif;font-weight:600;line-height:1.05;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.app{height:100dvh;display:flex;flex-direction:column;max-width:480px;margin:0 auto;
+  padding:calc(env(safe-area-inset-top) + 10px) 14px calc(env(safe-area-inset-bottom) + 10px)}
+.bar{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.brand{display:flex;align-items:center;gap:7px;flex:1;font:600 19px/1 Fredoka,sans-serif;white-space:nowrap}
+.brand svg{flex:none}
+.brand span{overflow:hidden;text-overflow:ellipsis}
+@media (max-width:400px){.brand{font-size:17px}.tabs button{padding:7px 10px;font-size:13px}}
+@media (max-width:370px){.brand span{display:none}}
+.tabs{display:flex;background:#00000014;border-radius:999px;padding:3px}
+.tabs button{border:0;background:none;border-radius:999px;padding:7px 12px;font-weight:800;font-size:14px;min-height:36px}
+.tabs button[aria-selected=true]{background:var(--card);box-shadow:0 2px 6px #0002}
+.tabs b{display:inline-block;min-width:20px;padding:0 6px;margin-left:4px;border-radius:999px;background:var(--like);color:#fff;font-size:12px;line-height:20px}
+.icon-btn{border:0;background:var(--card);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;box-shadow:0 2px 6px #0002;flex:none}
+.view{flex:1;display:flex;flex-direction:column;min-height:0}
+.view[hidden]{display:none}
+</style>
+<div class="app">
+  <header class="bar">
+    <div class="brand"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 8v16L16 30 4 24V8Z" fill="var(--ink)"/><circle cx="16" cy="8" r="2.2" fill="var(--bg)"/><path d="M16 23.5c-5-3.4-7.2-5.8-7.2-8.4a3.6 3.6 0 0 1 7.2-1 3.6 3.6 0 0 1 7.2 1c0 2.6-2.2 5-7.2 8.4Z" fill="var(--like)"/></svg><span>Shelter Swipe</span></div>
+    <nav class="tabs" role="tablist">
+      <button role="tab" id="tabMeet" aria-selected="true">Meet</button>
+      <button role="tab" id="tabList" aria-selected="false">Shortlist<b id="likeCount">0</b></button>
+    </nav>
+    <button class="icon-btn" id="openFilters" aria-label="Filters"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></button>
+  </header>
+
+<style>
+.deck{position:relative;flex:1;min-height:0;margin-bottom:24px}
+.card{position:absolute;inset:0;border-radius:24px;overflow:hidden;background:#2a241b;box-shadow:var(--sh);
+  touch-action:none;user-select:none;-webkit-user-select:none;transform-origin:50% 100%;transition:transform .25s ease}
+.card[data-depth="1"]{transform:translateY(8px) scale(.955)}
+.card[data-depth="2"]{transform:translateY(16px) scale(.91)}
+.ph,.ph img{position:absolute;inset:0;width:100%;height:100%}
+.ph img{object-fit:cover;opacity:0;-webkit-user-drag:none}
+.ph img.on{opacity:1}
+.nophoto{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding-bottom:120px;background:linear-gradient(160deg,#ffd978,#f19a3e);color:#1f1a1238;font:600 160px/1 Fredoka,sans-serif}
+.nophoto small{font:800 15px/1.2 "Nunito Sans",sans-serif;color:#1f1a12b3}
+.segs{position:absolute;top:10px;left:12px;right:12px;display:flex;gap:4px}
+.segs i{flex:1;height:4px;border-radius:2px;background:#ffffff59}
+.segs i.on{background:#fff}
+.pills{position:absolute;top:24px;left:12px;display:flex;gap:6px;flex-wrap:wrap}
+.pill{background:#fffffff0;color:#1f1a12;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:800}
+.pill.hosp{background:#efe1ff;color:#3d2466}
+.stamp{position:absolute;top:56px;padding:4px 12px;border-radius:10px;font:600 26px/1.2 Fredoka,sans-serif;color:#fff;opacity:0;pointer-events:none}
+.stamp.yes{left:16px;background:var(--like);transform:rotate(-10deg)}
+.stamp.no{right:16px;background:#2b3641;transform:rotate(10deg)}
+.info{position:absolute;left:0;right:0;bottom:0;padding:90px 16px 16px;color:#fff;background:linear-gradient(to top,#000000d9 0%,#000000a0 45%,#0000 100%)}
+.info .row{display:flex;align-items:flex-end;gap:10px}
+.info h2{font-size:36px;flex:1;text-wrap:balance}
+.info .facts{margin:6px 0 0;font-weight:700;font-size:15px;opacity:.95}
+.info .blurb{margin:6px 0 0;font-size:15px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;opacity:.9}
+.ibtn{border:0;width:44px;height:44px;border-radius:50%;background:#ffffff2e;color:#fff;display:grid;place-items:center;flex:none;backdrop-filter:blur(6px)}
+.hint{position:absolute;left:50%;top:42%;transform:translateX(-50%);background:#000000a6;color:#fff;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:800;white-space:nowrap;pointer-events:none;backdrop-filter:blur(4px)}
+.empty{position:absolute;inset:0;border-radius:24px;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:28px;text-align:center;box-shadow:var(--sh)}
+.empty h2{font-size:30px}.empty p{margin:0;color:var(--muted);max-width:30ch}
+.btn{border:0;border-radius:999px;padding:12px 20px;font-weight:800;min-height:46px;background:var(--ink);color:var(--bg);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.btn.alt{background:var(--soft);color:var(--ink)}
+.acts{display:flex;justify-content:center;align-items:center;gap:14px;padding-bottom:2px}
+.act{display:flex;flex-direction:column;align-items:center;gap:3px;border:0;background:none;font-size:12px;font-weight:800;color:var(--ink);padding:0;min-width:58px}
+.act .ic{width:62px;height:62px;border-radius:50%;background:var(--card);display:grid;place-items:center;box-shadow:0 6px 16px #00000026;transition:transform .12s}
+.act.sm .ic{width:46px;height:46px}
+.act:active .ic{transform:scale(.92)}
+.act[disabled]{opacity:.4;cursor:default}
+.loading{position:absolute;inset:0;display:grid;place-items:center;font-weight:800}
+</style>
+  <main class="view" id="meet" role="tabpanel" aria-labelledby="tabMeet">
+    <div class="deck" id="deck"><div class="loading">Loading dogs…</div></div>
+    <div class="acts">
+      <button class="act sm" id="bUndo" aria-label="Undo last swipe"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg></span>Undo</button>
+      <button class="act" id="bPass"><span class="ic" style="color:var(--pass)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></span>Not for me</button>
+      <button class="act" id="bLike"><span class="ic" style="color:var(--like)"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21C6.2 16.9 2.5 13.6 2.5 9.6A4.9 4.9 0 0 1 12 7.4a4.9 4.9 0 0 1 9.5 2.2c0 4-3.7 7.3-9.5 11.4Z"/></svg></span>Interested</button>
+      <button class="act sm" id="bInfo" aria-label="Details"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg></span>Details</button>
+    </div>
+  </main>
+
+<style>
+.listhead{display:flex;align-items:center;gap:10px;margin:4px 2px 12px}
+.listhead h1{font-size:30px;flex:1}
+.scroller{flex:1;overflow:auto;margin:0 -14px;padding:0 14px 10px;-webkit-overflow-scrolling:touch}
+.item{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;background:var(--card);border-radius:18px;padding:10px;margin-bottom:10px;box-shadow:0 3px 10px #0000001a}
+.thumb{width:92px;height:92px;border-radius:12px;object-fit:cover;background:var(--soft);display:grid;place-items:center;font:600 40px Fredoka,sans-serif;color:var(--muted)}
+.item h3{font-size:22px}
+.item .sub{margin:2px 0 6px;color:var(--muted);font-size:14px;font-weight:700}
+.links{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:4px;border:0;border-radius:999px;padding:7px 12px;background:var(--soft);font-size:13px;font-weight:800;text-decoration:none;min-height:36px}
+.chip.x{background:none;color:var(--muted)}
+.note{font-size:13px;color:var(--ink);opacity:.75;text-align:center;margin:8px 0 0}
+</style>
+  <section class="view" id="list" role="tabpanel" aria-labelledby="tabList" hidden>
+    <div class="listhead"><h1>Your shortlist</h1><button class="chip" id="copyList">Copy list</button></div>
+    <div class="scroller" id="listBody"></div>
+  </section>
+</div>
+
+<style>
+.sheet{position:fixed;inset:0;background:#0009;display:flex;align-items:flex-end;justify-content:center;z-index:20;opacity:0;pointer-events:none;transition:opacity .2s}
+.sheet.open{opacity:1;pointer-events:auto}
+.panel{background:var(--card);color:var(--ink);width:min(480px,100%);max-height:90dvh;overflow:auto;border-radius:24px 24px 0 0;
+  padding:0 0 calc(env(safe-area-inset-bottom) + 16px);transform:translateY(30px);transition:transform .25s}
+.sheet.open .panel{transform:none}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:24px 24px 0 0;background:#2a241b}
+.gal::-webkit-scrollbar{display:none}
+.gal img{flex:0 0 100%;width:100%;aspect-ratio:4/3.4;object-fit:cover;scroll-snap-align:start}
+.galnav{display:flex;justify-content:space-between;padding:8px 16px 0}
+.pad{padding:14px 18px 0}
+.close{position:sticky;top:10px;float:right;margin:10px 10px -54px 0;z-index:2}
+.pad h2{font-size:34px}
+.from{margin:4px 0 12px;font-weight:800;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.grid div{background:var(--soft);border-radius:12px;padding:8px 10px}
+.grid dt{font-size:12px;font-weight:800;color:var(--muted)}.grid dd{margin:0;font-weight:700;overflow-wrap:anywhere}
+.story p{margin:0 0 10px}
+.more{margin:4px 0 14px}.more summary{font-weight:800;cursor:pointer;padding:6px 0}
+.cta{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 16px}
+.seg button{border:2px solid var(--line);background:none;border-radius:999px;padding:7px 14px;font-weight:800;min-height:40px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.flabel{font-weight:800;font-size:14px}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 96px);transform:translate(-50%,20px);background:var(--ink);color:var(--bg);
+  border-radius:999px;padding:10px 8px 10px 16px;display:flex;align-items:center;gap:10px;font-weight:800;font-size:14px;opacity:0;pointer-events:none;transition:.2s;z-index:30;max-width:92vw}
+.toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast button{border:0;background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 12px;font-weight:800;flex:none}
+</style>
+<div class="sheet" id="detail" aria-hidden="true"><div class="panel" role="dialog" aria-modal="true" aria-label="Dog details" id="detailPanel"></div></div>
+<div class="sheet" id="filters" aria-hidden="true"><div class="panel" role="dialog" aria-modal="true" aria-label="Filters">
+  <div class="pad">
+    <button class="icon-btn close" data-close aria-label="Close">✕</button>
+    <h2 style="font-size:28px;margin:6px 0 14px">Filters</h2>
+    <div class="flabel">Shelter</div><div class="seg" id="fShelter"></div>
+    <div class="flabel">Size</div><div class="seg" id="fSize"></div>
+    <div class="flabel">Age</div><div class="seg" id="fAge"></div>
+    <div class="flabel">Sex</div><div class="seg" id="fSex"></div>
+    <p id="fCount" style="font-weight:800;margin:0 0 12px"></p>
+    <div class="cta"><button class="btn" data-close>Show dogs</button><button class="btn alt" id="resetAll">Start over</button></div>
+    <p class="note" id="snapNote" style="text-align:left;margin-top:14px"></p>
+  </div>
+</div></div>
+<div class="toast" id="toast" role="status"><span id="toastMsg"></span><button id="toastUndo">Undo</button></div>
+
+<script>
+{
+const KEY = 'shelterswipe.v1';
+const SIZE = {XS:'Extra small', S:'Small', M:'Medium', L:'Large', XL:'Extra large'};
+const AGES = [['all','Any age'],['young','Under 2'],['adult','2–7'],['senior','7+']];
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ICON_EXT = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
+
+let DATA = null, pets = [], busy = false;
+let st = {liked: [], passed: [], hist: []};
+let filt = {shelter: 'all', size: 'all', age: 'all', sex: 'all'};
+
+try { const v = JSON.parse(localStorage.getItem(KEY) || 'null'); if (v) { Object.assign(st, v.st || {}); Object.assign(filt, v.filt || {}); } } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify({st, filt})); } catch (e) {} };
+
+const shelterOf = p => (DATA.shelters || {})[p.source] || {short: p.source, name: p.source};
+const ageTxt = p => {
+  const m = p.age_months;
+  if (m == null) return p.age_text || '';
+  if (m < 12) return `${m} mo`;
+  const y = Math.floor(m / 12);
+  return `${/est/i.test(p.age_text || '') ? '~' : ''}${y} yr${y === 1 ? '' : 's'}`;
+};
+const facts = p => [ageTxt(p), p.sex, p.weight_lbs != null ? `${Math.round(p.weight_lbs)} lbs` : ''].filter(Boolean).join(' · ');
+const ageBand = p => p.age_months == null ? null : p.age_months < 24 ? 'young' : p.age_months < 84 ? 'adult' : 'senior';
+const fits = p =>
+  (filt.shelter === 'all' || p.source === filt.shelter) &&
+  (filt.size === 'all' || p.size === filt.size) &&
+  (filt.age === 'all' || ageBand(p) === filt.age) &&
+  (filt.sex === 'all' || p.sex === filt.sex);
+const queue = () => { const seen = new Set([...st.liked, ...st.passed]); return pets.filter(p => !seen.has(p.uid) && fits(p)); };
+const byId = id => pets.find(p => p.uid === id);
+const firstPara = p => (p.story || []).find(s => s.length > 40) || '';
+
+function photoHTML(p, eager) {
+  const ph = p.photos && p.photos.length ? p.photos : [];
+  if (!ph.length) return `<div class="nophoto"><span>${esc((p.name || '?')[0])}</span><small>Photo on ${esc(shelterOf(p).short)}'s site</small></div>`;
+  return ph.map((src, i) => `<img src="${esc(src)}" alt="${i ? '' : esc(p.name)}" class="${i ? '' : 'on'}" ${eager && !i ? '' : 'loading="lazy"'} draggable="false">`).join('');
+}
+
+function cardHTML(p, depth) {
+  const n = (p.photos || []).length;
+  const tags = (p.tags || []).map(t => `<span class="pill ${/hospice/i.test(t) ? 'hosp' : ''}">${esc(t)}</span>`).join('');
+  return `<article class="card" data-depth="${depth}" data-id="${esc(p.uid)}" aria-label="${esc(p.name)}">
+    <div class="ph">${photoHTML(p, depth === 0)}</div>
+    ${n > 1 ? `<div class="segs">${Array.from({length: n}, (_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div>` : ''}
+    <div class="pills"><span class="pill">${esc(shelterOf(p).short)}</span>${tags}</div>
+    <span class="stamp yes">Interested</span><span class="stamp no">Not for me</span>
+    ${depth === 0 && !st.hist.length ? '<div class="hint">← Not for me · Interested →</div>' : ''}
+    <div class="info">
+      <div class="row"><h2>${esc(p.name)}</h2><button class="ibtn" data-act="info" aria-label="More about ${esc(p.name)}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg></button></div>
+      <p class="facts">${esc([facts(p), p.breed].filter(Boolean).join(' · '))}</p>
+      ${firstPara(p) ? `<p class="blurb">${esc(firstPara(p))}</p>` : ''}
+    </div></article>`;
+}
+
+function renderDeck() {
+  const el = $('#deck'), q = queue();
+  $('#likeCount').textContent = st.liked.length;
+  $('#bUndo').disabled = !st.hist.length;
+  $('#bPass').disabled = $('#bLike').disabled = $('#bInfo').disabled = !q.length;
+  if (!q.length) {
+    const all = pets.filter(fits).length;
+    el.innerHTML = all
+      ? `<div class="empty"><h2>You've met everyone</h2><p>${st.liked.length ? `${st.liked.length} dog${st.liked.length > 1 ? 's' : ''} on your shortlist.` : 'Nobody on your shortlist yet.'} You can see the dogs you passed on again, or change the filters.</p>
+          <button class="btn" data-go="list">See shortlist</button><button class="btn alt" data-again>Show passed dogs again</button></div>`
+      : `<div class="empty"><h2>No dogs match</h2><p>Try fewer filters to see more dogs.</p><button class="btn" data-open="filters">Change filters</button></div>`;
+    return;
+  }
+  el.innerHTML = q.slice(0, 3).map((p, i) => cardHTML(p, i)).reverse().join('');
+  bindCard(el.querySelector('.card[data-depth="0"]'), q[0]);
+  q.slice(1, 4).forEach(p => (p.photos || []).slice(0, 1).forEach(src => { const im = new Image(); im.src = src; }));
+}
+
+function setPhoto(card, dir) {
+  const imgs = card.querySelectorAll('.ph img'), segs = card.querySelectorAll('.segs i');
+  if (imgs.length < 2) return;
+  let i = [...imgs].findIndex(im => im.classList.contains('on'));
+  i = Math.max(0, Math.min(imgs.length - 1, i + dir));
+  imgs.forEach((im, k) => im.classList.toggle('on', k === i));
+  segs.forEach((s, k) => s.classList.toggle('on', k === i));
+}
+
+function bindCard(card, p) {
+  if (!card) return;
+  let sx = 0, sy = 0, dx = 0, dy = 0, t0 = 0, down = false, pid = null;
+  const yes = card.querySelector('.stamp.yes'), no = card.querySelector('.stamp.no');
+  card.addEventListener('pointerdown', e => {
+    if (busy || e.target.closest('button,a')) return;
+    down = true; pid = e.pointerId; sx = e.clientX; sy = e.clientY; dx = dy = 0; t0 = performance.now();
+    card.setPointerCapture(pid); card.style.transition = 'none';
+  });
+  card.addEventListener('pointermove', e => {
+    if (!down || e.pointerId !== pid) return;
+    dx = e.clientX - sx; dy = e.clientY - sy;
+    card.style.transform = `translate(${dx}px,${dy * .4}px) rotate(${dx * .05}deg)`;
+    const k = Math.min(1, Math.abs(dx) / 100);
+    yes.style.opacity = dx > 0 ? k : 0; no.style.opacity = dx < 0 ? k : 0;
+  });
+  const end = e => {
+    if (!down || e.pointerId !== pid) return;
+    down = false;
+    const dt = performance.now() - t0, v = Math.abs(dx) / Math.max(dt, 1);
+    if (Math.abs(dx) < 8 && Math.abs(dy) < 8 && dt < 400) {
+      card.style.transition = ''; card.style.transform = '';
+      const r = card.getBoundingClientRect();
+      if (e.clientY > r.bottom - 120) openDetail(p);
+      else setPhoto(card, e.clientX < r.left + r.width * .4 ? -1 : 1);
+      return;
+    }
+    if (Math.abs(dx) > 110 || (v > .55 && Math.abs(dx) > 40)) fly(card, dx > 0 ? 1 : -1, dy * .4);
+    else { card.style.transition = ''; card.style.transform = ''; yes.style.opacity = no.style.opacity = 0; }
+  };
+  card.addEventListener('pointerup', end);
+  card.addEventListener('pointercancel', end);
+  card.querySelector('[data-act=info]').addEventListener('click', () => openDetail(p));
+}
+
+function fly(card, dir, dy) {
+  if (busy) return;
+  busy = true;
+  card.querySelector(dir > 0 ? '.stamp.yes' : '.stamp.no').style.opacity = 1;
+  card.style.transition = 'transform .3s ease-in';
+  card.style.transform = `translate(${dir * Math.max(innerWidth, 480) * 1.1}px,${dy}px) rotate(${dir * 22}deg)`;
+  setTimeout(() => { busy = false; decide(card.dataset.id, dir > 0 ? 'like' : 'pass'); }, 240);
+}
+
+function decide(id, kind) {
+  if (st.liked.includes(id) || st.passed.includes(id)) return;
+  (kind === 'like' ? st.liked : st.passed).push(id);
+  st.hist.push({id, kind});
+  save(); renderDeck(); renderList();
+  if (kind === 'like') toast(`${byId(id)?.name || 'Dog'} added to your shortlist`);
+}
+
+function swipeTop(dir) {
+  const card = $('#deck .card[data-depth="0"]');
+  if (card) fly(card, dir, 0);
+}
+
+function undo() {
+  const h = st.hist.pop();
+  if (!h) return;
+  st.liked = st.liked.filter(x => x !== h.id);
+  st.passed = st.passed.filter(x => x !== h.id);
+  save(); renderDeck(); renderList(); hideToast();
+}
+
+let tt = null;
+function toast(msg) { $('#toastMsg').textContent = msg; $('#toast').classList.add('on'); clearTimeout(tt); tt = setTimeout(hideToast, 3500); }
+function hideToast() { $('#toast').classList.remove('on'); }
+
+function detailHTML(p) {
+  const sh = shelterOf(p), ph = p.photos || [];
+  const rows = [['Age', p.age_text || ageTxt(p)], ['Sex', p.sex], ['Weight', p.weight_text || (p.weight_lbs != null ? `${p.weight_lbs} lbs` : '')],
+    ['Size', SIZE[p.size] || ''], ['Breed', p.breed], ['Good with cats', p.cat_friendly], ['Where', p.location]].filter(r => r[1]);
+  const shown = new Set(['age', 'est. age', 'sex', 'gender', 'weight', 'size', 'breed', 'location', 'cat friendly', 'name', 'program']);
+  const extra = Object.entries(p.details || {}).filter(([k, v]) => !shown.has(k.toLowerCase()) && !/url|_id$|^id$/i.test(k) && !/^https?:/.test(v));
+  const inQueue = queue()[0]?.uid === p.uid;
+  return `<button class="icon-btn close" data-close aria-label="Close">✕</button>
+    ${ph.length ? `<div class="gal" id="gal">${ph.map((s, i) => `<img src="${esc(s)}" alt="${esc(p.name)} photo ${i + 1}" loading="lazy">`).join('')}</div>
+      ${ph.length > 1 ? `<div class="galnav"><button class="chip" data-gal="-1">‹ Prev</button><button class="chip" data-gal="1">Next ›</button></div>` : ''}` : ''}
+    <div class="pad">
+      <h2>${esc(p.name)}</h2>
+      <p class="from">${esc(sh.name)}${(p.tags || []).length ? ' · ' + esc(p.tags.join(', ')) : ''}</p>
+      <dl class="grid">${rows.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+      <div class="story">${(p.story || []).map(s => `<p>${esc(s)}</p>`).join('') || '<p>No story yet. See the full profile on the shelter\'s site.</p>'}</div>
+      ${extra.length ? `<details class="more"><summary>All facts from the shelter (${extra.length})</summary><dl class="grid">${extra.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></details>` : ''}
+      <div class="cta">
+        <a class="btn alt" href="${esc(p.url)}" target="_blank" rel="noopener">Full profile on ${esc(sh.short)} ${ICON_EXT}</a>
+        <a class="btn alt" href="${esc(sh.how_to_adopt)}" target="_blank" rel="noopener">How to adopt ${ICON_EXT}</a>
+      </div>
+      ${inQueue ? `<div class="cta" style="margin-top:10px"><button class="btn alt" data-decide="pass">Not for me</button><button class="btn" data-decide="like" style="background:var(--like);color:#fff">I'm interested</button></div>` : ''}
+    </div>`;
+}
+
+let detailFor = null;
+function openDetail(p) {
+  if (!p) return;
+  detailFor = p;
+  $('#detailPanel').innerHTML = detailHTML(p);
+  $('#detailPanel').scrollTop = 0;
+  openSheet('#detail');
+}
+function openSheet(sel) { hideToast(); const s = $(sel); s.classList.add('open'); s.setAttribute('aria-hidden', 'false'); setTimeout(() => s.querySelector('[data-close]')?.focus(), 50); }
+function closeSheets() { document.querySelectorAll('.sheet.open').forEach(s => { s.classList.remove('open'); s.setAttribute('aria-hidden', 'true'); }); }
+
+function renderList() {
+  $('#likeCount').textContent = st.liked.length;
+  const items = st.liked.map(byId).filter(Boolean);
+  const when = DATA ? new Date(DATA.updated).toLocaleString(undefined, {month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'}) : '';
+  $('#listBody').innerHTML = (items.length ? items.map(p => {
+    const sh = shelterOf(p), t = (p.photos || [])[0];
+    return `<div class="item">
+      ${t ? `<img class="thumb" src="${esc(t)}" alt="">` : `<div class="thumb">${esc((p.name || '?')[0])}</div>`}
+      <div><h3>${esc(p.name)}</h3><p class="sub">${esc(sh.short)} · ${esc(facts(p))}</p>
+        <div class="links"><button class="chip" data-detail="${esc(p.uid)}">Details</button>
+        <a class="chip" href="${esc(p.url)}" target="_blank" rel="noopener">Profile ${ICON_EXT}</a>
+        <a class="chip" href="${esc(sh.how_to_adopt)}" target="_blank" rel="noopener">How to adopt ${ICON_EXT}</a>
+        <button class="chip x" data-unlike="${esc(p.uid)}" aria-label="Remove ${esc(p.name)}">Remove</button></div></div></div>`;
+  }).join('') : `<div class="empty" style="position:static;margin-top:8px"><h2>No one yet</h2><p>Dogs you're interested in show up here, with links to each shelter's adoption steps.</p><button class="btn" data-go="meet">Meet dogs</button></div>`) +
+    `<p class="note">Proof of concept · ${pets.length} dogs from ${Object.values(DATA?.shelters || {}).map(s => s.short).join(' and ')} · data from ${esc(when)}</p>`;
+}
+
+function renderFilters() {
+  const seg = (id, key, opts) => {
+    $(id).innerHTML = opts.map(([v, l]) => `<button aria-pressed="${filt[key] === v}" data-f="${key}" data-v="${esc(v)}">${esc(l)}</button>`).join('');
+  };
+  seg('#fShelter', 'shelter', [['all', 'All shelters'], ...Object.entries(DATA.shelters || {}).map(([k, s]) => [k, s.short])]);
+  seg('#fSize', 'size', [['all', 'Any size'], ...Object.keys(SIZE).filter(k => pets.some(p => p.size === k)).map(k => [k, SIZE[k]])]);
+  seg('#fAge', 'age', AGES);
+  seg('#fSex', 'sex', [['all', 'Any'], ['Female', 'Female'], ['Male', 'Male']]);
+  const n = queue().length;
+  $('#fCount').textContent = `${n} dog${n === 1 ? '' : 's'} left to meet`;
+  const when = new Date(DATA.updated).toLocaleString(undefined, {month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit'});
+  $('#snapNote').textContent = `Proof of concept. Listings copied from each shelter's website on ${when}; some dogs may already be adopted.`;
+}
+
+function show(view) {
+  const list = view === 'list';
+  $('#meet').hidden = list; $('#list').hidden = !list;
+  $('#tabMeet').setAttribute('aria-selected', !list); $('#tabList').setAttribute('aria-selected', list);
+  closeSheets();
+}
+
+let armed = false;
+document.addEventListener('click', e => {
+  const t = e.target.closest('button, a, .sheet');
+  if (!t) return;
+  if (t.classList.contains('sheet')) { if (e.target === t) closeSheets(); return; }
+  const d = t.dataset;
+  if (d.close !== undefined) closeSheets();
+  else if (d.go) show(d.go);
+  else if (d.open === 'filters') { renderFilters(); openSheet('#filters'); }
+  else if (d.again !== undefined) { st.passed = []; st.hist = st.hist.filter(h => h.kind === 'like'); save(); renderDeck(); }
+  else if (d.detail) openDetail(byId(d.detail));
+  else if (d.unlike) { st.liked = st.liked.filter(x => x !== d.unlike); st.hist = st.hist.filter(h => h.id !== d.unlike); save(); renderList(); renderDeck(); }
+  else if (d.decide) { closeSheets(); setTimeout(() => swipeTop(d.decide === 'like' ? 1 : -1), 150); }
+  else if (d.gal) { const g = $('#gal'); if (g) g.scrollBy({left: g.clientWidth * +d.gal, behavior: 'smooth'}); }
+  else if (d.f) { filt[d.f] = d.v; save(); renderFilters(); renderDeck(); }
+});
+$('#tabMeet').addEventListener('click', () => show('meet'));
+$('#tabList').addEventListener('click', () => show('list'));
+$('#openFilters').addEventListener('click', () => { renderFilters(); openSheet('#filters'); });
+$('#bPass').addEventListener('click', () => swipeTop(-1));
+$('#bLike').addEventListener('click', () => swipeTop(1));
+$('#bInfo').addEventListener('click', () => openDetail(queue()[0]));
+$('#bUndo').addEventListener('click', undo);
+$('#toastUndo').addEventListener('click', undo);
+$('#resetAll').addEventListener('click', e => {
+  if (!armed) { armed = true; e.target.textContent = 'Tap again to clear'; setTimeout(() => { armed = false; e.target.textContent = 'Start over'; }, 3000); return; }
+  armed = false; e.target.textContent = 'Start over';
+  st = {liked: [], passed: [], hist: []}; save(); renderDeck(); renderList(); closeSheets();
+});
+$('#copyList').addEventListener('click', async e => {
+  const txt = st.liked.map(byId).filter(Boolean).map(p => `${p.name} (${shelterOf(p).short}): ${p.url}`).join('\n');
+  try { await navigator.clipboard.writeText(txt || 'Shortlist is empty'); e.target.textContent = 'Copied'; } catch (err) { e.target.textContent = 'Copy blocked'; }
+  setTimeout(() => e.target.textContent = 'Copy list', 1800);
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') return closeSheets();
+  if (document.querySelector('.sheet.open') || !$('#list').hidden) return;
+  if (e.key === 'ArrowRight') swipeTop(1);
+  else if (e.key === 'ArrowLeft') swipeTop(-1);
+  else if (e.key === 'ArrowUp') openDetail(queue()[0]);
+  else if (e.key === 'z' || e.key === 'Backspace') undo();
+});
+
+fetch('pets.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+  DATA = d;
+  // Show dogs with at least a name; records with only an id are kept in the data but not shown.
+  const shown = (d.pets || []).filter(p => (p.species === 'dog' || !p.species) && p.name);
+  // Mix shelters in the deck (round-robin) so it isn't all one shelter first.
+  const bySrc = {}; shown.forEach(p => (bySrc[p.source] ||= []).push(p));
+  const lists = Object.values(bySrc); pets = [];
+  for (let i = 0; lists.some(l => i < l.length); i++) lists.forEach(l => { if (i < l.length) pets.push(l[i]); });
+  // Dogs without a photo go last (stable), so the deck leads with photos.
+  pets = [...pets.filter(p => (p.photos || []).length), ...pets.filter(p => !(p.photos || []).length)];
+  const ids = new Set(pets.map(p => p.uid));
+  st.liked = st.liked.filter(id => ids.has(id)); st.passed = st.passed.filter(id => ids.has(id)); st.hist = st.hist.filter(h => ids.has(h.id));
+  if (filt.shelter !== 'all' && !(d.shelters || {})[filt.shelter]) filt.shelter = 'all';
+  renderDeck(); renderList();
+}).catch(err => {
+  $('#deck').innerHTML = `<div class="empty"><h2>Couldn't load the dogs</h2><p>${esc(String(err))}</p></div>`;
+});
+}
+</script>
+</body>
+</html>
