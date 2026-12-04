@@ -1,0 +1,421 @@
+#!/usr/bin/env python3
+"""Build data/pets.json: adoptable dogs from several shelters, with full records.
+
+Sources
+  muttville  scraped live from muttville.org (server-rendered pages)
+  manual     snapshots in data/manual/*.json, captured by hand for shelters whose
+             sites block automated access (e.g. SF SPCA, behind a Cloudflare check)
+
+For every pet we keep:
+  - normalized fields the app uses (name, sex, age_months, weight_lbs, size, breed, ...)
+  - details: every "label: value" fact found on the pet's page, unmodified
+  - story: the full bio paragraphs
+  - page_text: the full text of the pet's page (main content), so nothing is lost
+  - photo_urls: every photo URL; photos: local copies (up to MAX_PHOTOS) for the app
+  - first_seen / last_seen; pets that disappear are moved to data/departed.json
+
+Usage: python scraper/scrape.py --out .
+"""
+import argparse
+import datetime as dt
+import hashlib
+import io
+import json
+import pathlib
+import re
+import sys
+import time
+
+import requests
+from bs4 import BeautifulSoup
+from PIL import Image
+
+UA = "ShelterSwipe/0.2 (adoption aggregator proof of concept; built with Muttville staff)"
+PAUSE = 0.6
+MAX_PHOTOS = 4
+PHOTO_WIDTH = 720
+DEBUG_PAGES = 3
+
+SHELTERS = {
+    "muttville": {
+        "name": "Muttville Senior Dog Rescue",
+        "short": "Muttville",
+        "url": "https://muttville.org",
+        "listing": "https://muttville.org/available_mutts",
+        "how_to_adopt": "https://muttville.org/how_to_adopt",
+    },
+    "sfspca": {
+        "name": "San Francisco SPCA",
+        "short": "SF SPCA",
+        "url": "https://www.sfspca.org",
+        "listing": "https://www.sfspca.org/adoptions/dogs/",
+        "how_to_adopt": "https://www.sfspca.org/dog-adoption-process",
+    },
+}
+
+session = requests.Session()
+session.headers["User-Agent"] = UA
+NOW = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+
+
+def log(*a):
+    print(*a, file=sys.stderr, flush=True)
+
+
+def get(url, binary=False):
+    last = None
+    for attempt in range(3):
+        try:
+            r = session.get(url, timeout=30)
+            if r.status_code in (403, 404):
+                log(f"  {r.status_code} {url}")
+                return None
+            r.raise_for_status()
+            time.sleep(PAUSE)
+            return r.content if binary else r.text
+        except requests.RequestException as e:
+            last = e
+            time.sleep(2 * (attempt + 1))
+    log(f"  failed {url}: {last}")
+    return None
+
+
+def clean(node):
+    return re.sub(r"\s+", " ", node.get_text(" ", strip=True) if hasattr(node, "get_text") else str(node)).strip()
+
+
+# ---------- shared parsing helpers ----------
+
+SIZE_WORDS = {"xs": "XS", "x-small": "XS", "extra small": "XS", "small": "S", "medium": "M",
+              "large": "L", "xl": "XL", "x-large": "XL", "extra large": "XL"}
+BOILERPLATE = ("©", "all rights reserved", "tax id", "501(c)", "registered trademark", "recaptcha",
+               "privacy policy", "sign up", "newsletter", "cookie")
+
+
+def parse_age_months(text):
+    """'Est. 7 yrs' -> 84, '3 y; 2 m' -> 38, '4 m' -> 4, '2y 7m' -> 31."""
+    if not text:
+        return None
+    t = text.lower()
+    y = re.search(r"(\d+(?:\.\d+)?)\s*(?:y|yr|yrs|year|years)\b", t)
+    m = re.search(r"(\d+)\s*(?:m|mo|mos|month|months)\b", t)
+    if not y and not m:
+        return None
+    return round(float(y.group(1)) * 12 if y else 0) + (int(m.group(1)) if m else 0)
+
+
+def parse_weight_lbs(text):
+    """'24 lbs; 4 oz' -> 24.25, '15 lbs' -> 15.0."""
+    if not text:
+        return None
+    lb = re.search(r"(\d+(?:\.\d+)?)\s*(?:lbs?|pounds)\b", text, re.I)
+    oz = re.search(r"(\d+(?:\.\d+)?)\s*oz\b", text, re.I)
+    if not lb and not oz:
+        return None
+    return round((float(lb.group(1)) if lb else 0) + (float(oz.group(1)) / 16 if oz else 0), 2)
+
+
+def size_from_weight(w):
+    if w is None:
+        return None
+    return "XS" if w < 10 else "S" if w < 25 else "M" if w < 50 else "L" if w < 80 else "XL"
+
+
+def extract_details(root):
+    """Every 'label: value' fact on the page, as found."""
+    details = {}
+
+    def put(k, v):
+        k, v = k.strip().rstrip(":").strip(), v.strip()
+        if 0 < len(k) <= 40 and v and k not in details:
+            details[k] = v
+
+    for dl in root.find_all("dl"):
+        for dt_ in dl.find_all("dt"):
+            dd = dt_.find_next_sibling("dd")
+            if dd:
+                put(clean(dt_), clean(dd))
+    for tr in root.find_all("tr"):
+        cells = tr.find_all(["th", "td"])
+        if len(cells) == 2:
+            put(clean(cells[0]), clean(cells[1]))
+    for el in root.find_all(["li", "p", "span", "div"]):
+        if el.find(["li", "p", "div", "ul"]):
+            continue
+        m = re.match(r"^([A-Z][A-Za-z0-9 /&'()-]{1,38}):\s*(.{1,200})$", clean(el))
+        if m:
+            put(m.group(1), m.group(2))
+    return details
+
+
+def main_root(soup):
+    root = soup.find("main") or soup.body or soup
+    for t in root(["script", "style", "noscript", "nav", "footer", "form", "svg", "iframe"]):
+        t.decompose()
+    return root
+
+
+def story_paragraphs(root, min_len=60):
+    paras = []
+    for p in root.find_all(["p", "div"]):
+        if p.name == "div" and p.find(["p", "div"]):
+            continue
+        t = clean(p)
+        if len(t) < min_len or any(b in t.lower() for b in BOILERPLATE):
+            continue
+        if t not in paras:
+            paras.append(t)
+    return paras
+
+
+def meta(soup, key):
+    tag = soup.find("meta", attrs={"property": key}) or soup.find("meta", attrs={"name": key})
+    return (tag.get("content") or "").strip() if tag else ""
+
+
+# ---------- Muttville ----------
+
+MV_BASE = "https://muttville.org"
+MV_HREF = re.compile(r"^(?:https?://(?:www\.)?muttville\.org)?/mutt/([a-z0-9-]+?-\d+)/?(?:[?#].*)?$", re.I)
+MV_PHOTO = re.compile(
+    r"https://muttville-media[^\"'\s)<>]*?/images/mutts/[^\"'\s)<>]*?/(\d+)-(\d+)-(?:med|lg|sm|xs|thumb|xl)\.jpe?g", re.I)
+
+
+def mv_slug(href):
+    m = MV_HREF.match((href or "").strip())
+    return m.group(1).lower() if m else None
+
+
+def mv_card_text(a, slug):
+    node = a
+    for _ in range(6):
+        p = node.parent
+        if p is None or p.name in ("body", "html"):
+            break
+        if {mv_slug(x.get("href")) for x in p.find_all("a", href=True)} - {None, slug}:
+            break
+        node = p
+    return clean(node)
+
+
+def scrape_muttville(out, limit=0):
+    html = get(SHELTERS["muttville"]["listing"])
+    if not html:
+        log("muttville: listing unavailable")
+        return None
+    (out / "debug" / "muttville-list.html").write_text(html)
+    soup = BeautifulSoup(html, "html.parser")
+    listing, seen = [], set()
+    for a in soup.find_all("a", href=True):
+        slug = mv_slug(a["href"])
+        if slug and slug not in seen:
+            seen.add(slug)
+            text = mv_card_text(a, slug)
+            listing.append({"slug": slug, "list_name": clean(a), "card_text": text,
+                            "hospice": "hospice" in text.lower()})
+    log(f"muttville: {len(listing)} dogs listed")
+    if len(listing) < 5:
+        log("muttville: too few dogs parsed; layout may have changed")
+        return None
+    if limit:
+        listing = listing[:limit]
+
+    pets = []
+    for i, item in enumerate(listing):
+        url = f"{MV_BASE}/mutt/{item['slug']}"
+        page = get(url)
+        if not page:
+            continue
+        if i < DEBUG_PAGES:
+            (out / "debug" / f"muttville-{item['slug']}.html").write_text(page)
+        psoup = BeautifulSoup(page, "html.parser")
+        md = meta(psoup, "description") or meta(psoup, "og:description")
+        og_title = meta(psoup, "og:title")
+
+        photo_urls, keys = [], set()
+        for m in MV_PHOTO.finditer(page):
+            if (m.group(1), m.group(2)) not in keys:
+                keys.add((m.group(1), m.group(2)))
+                base = re.sub(r"-(?:med|lg|sm|xs|thumb|xl)\.(jpe?g)$", "", m.group(0), flags=re.I)
+                photo_urls.append(base + "-lg.jpg")
+
+        root = main_root(psoup)
+        h1 = root.find("h1")
+        name = clean(h1) if h1 else (og_title.split("|")[0].strip() or item["list_name"])
+        lines = [ln for ln in root.get_text("\n", strip=True).split("\n") if ln.strip()]
+        head = "\n".join(lines[:80])
+        details = extract_details(root)
+
+        sex = re.search(r"\b(Male|Female)\b", head)
+        weight_text = re.search(r"\d+(?:\.\d+)?\s*(?:lbs?|pounds)\b[^\n]{0,20}", head, re.I)
+        size_m = re.search(r"\(\s*(x-?small|extra small|small|medium|large|x-?large|extra large|xs|xl)\s*\)", head, re.I)
+        age_text = re.search(r"(?:est(?:imated|\.)?\s*)?\d{1,2}\s*(?:yrs?|years?)\b(?:\s*old)?", head, re.I)
+        loc = re.search(r"Location\s*:?\s*\n?\s*([^\n]{2,40})", head, re.I)
+        breed = None
+        bm = re.search(r"\b(?:is an?|,)\s+([A-Z][A-Za-z\s/-]{2,40}?)(?:\s+(?:mix|who|in|available)\b|[.,])", md or "")
+        if bm:
+            breed = bm.group(1).strip()
+        weight = parse_weight_lbs(weight_text.group(0)) if weight_text else None
+        tags = ["Hospice"] if item["hospice"] else []
+
+        pets.append({
+            "uid": f"muttville:{item['slug']}",
+            "source": "muttville",
+            "source_id": item["slug"],
+            "species": "dog",
+            "name": name,
+            "url": url,
+            "sex": sex.group(1) if sex else None,
+            "age_text": age_text.group(0).strip() if age_text else None,
+            "age_months": parse_age_months(age_text.group(0)) if age_text else None,
+            "weight_text": weight_text.group(0).strip() if weight_text else None,
+            "weight_lbs": weight,
+            "size": SIZE_WORDS.get(size_m.group(1).lower()) if size_m else size_from_weight(weight),
+            "breed": breed,
+            "location": loc.group(1).strip() if loc else None,
+            "tags": tags,
+            "story": story_paragraphs(root),
+            "details": details,
+            "listing_card_text": item["card_text"],
+            "meta": {"og_title": og_title, "description": md},
+            "page_text": "\n".join(lines)[:20000],
+            "photo_urls": photo_urls,
+        })
+        log(f"  {i + 1:>2}/{len(listing)} {item['slug']}: {len(photo_urls)} photos, "
+            f"{len(details)} facts, story {sum(map(len, pets[-1]['story']))} chars")
+    return pets
+
+
+# ---------- manual snapshots ----------
+
+def sfspca_rows(path):
+    """SF SPCA roster export: dog_id, wordpress_id, profile_url, name, age, gender, weight, thumbnail_url."""
+    import csv
+    captured = (re.search(r"\d{4}-\d{2}-\d{2}", path.name) or [None])[0]
+    for r in csv.DictReader(path.open(newline="", encoding="utf-8-sig")):
+        r = {k.strip(): (v or "").strip() for k, v in r.items() if k}
+        if not r.get("dog_id"):
+            continue
+        yield {
+            "uid": f"sfspca:{r['dog_id']}",
+            "source": "sfspca",
+            "source_id": r["dog_id"],
+            "name": r.get("name") or None,
+            "url": r.get("profile_url") or f"https://www.sfspca.org/sfspca-adoption/{r['dog_id']}/",
+            "sex": r.get("gender") or None,
+            "age_text": r.get("age") or None,
+            "weight_text": r.get("weight") or None,
+            "breed": None,
+            "location": None,
+            "details": {k: v for k, v in r.items() if v},
+            "photo_urls": [r["thumbnail_url"]] if r.get("thumbnail_url") else [],
+            "capture": {"method": "manual export from sfspca.org", "file": f"data/manual/{path.name}", "date": captured},
+        }
+
+
+def load_manual(out):
+    pets = []
+    files = sorted((out / "data" / "manual").glob("*.json"))
+    rosters = sorted((out / "data" / "manual").glob("sfspca_roster_*.csv"))
+    batches = [(f.name, (lambda d: d["pets"] if isinstance(d, dict) else d)(json.loads(f.read_text()))) for f in files]
+    if rosters:  # newest export wins
+        batches.append((rosters[-1].name, list(sfspca_rows(rosters[-1]))))
+    for fname, items in batches:
+        log(f"manual: {len(items)} pets from {fname}")
+        for p in items:
+            p.setdefault("species", "dog")
+            p.setdefault("tags", [])
+            p.setdefault("details", {})
+            p.setdefault("story", [])
+            p.setdefault("photo_urls", [])
+            if p.get("age_months") is None:
+                p["age_months"] = parse_age_months(p.get("age_text") or p["details"].get("Age"))
+            if p.get("weight_lbs") is None:
+                p["weight_lbs"] = parse_weight_lbs(p.get("weight_text") or p["details"].get("Weight"))
+            if not p.get("size"):
+                p["size"] = size_from_weight(p.get("weight_lbs"))
+            pets.append(p)
+    return pets
+
+
+# ---------- photos, history, output ----------
+
+def download_photos(out, pet, keep):
+    files = []
+    for n, url in enumerate(pet.get("photo_urls", [])[:MAX_PHOTOS], start=1):
+        stem = re.sub(r"[^a-z0-9-]+", "-", pet["uid"].lower())
+        name = f"photos/{stem}-{n}.jpg"
+        path = out / name
+        if not path.exists():
+            data = get(url, binary=True)
+            if not data and url.endswith("-lg.jpg"):
+                data = get(url[:-7] + "-med.jpg", binary=True)
+            if not data:
+                continue
+            try:
+                img = Image.open(io.BytesIO(data)).convert("RGB")
+            except Exception as e:  # not an image (e.g. a bot-check page)
+                log(f"  not an image: {url} ({e})")
+                continue
+            if img.width > PHOTO_WIDTH:
+                img = img.resize((PHOTO_WIDTH, round(img.height * PHOTO_WIDTH / img.width)), Image.LANCZOS)
+            buf = io.BytesIO()
+            img.save(buf, "JPEG", quality=80, optimize=True, progressive=True)
+            path.write_bytes(buf.getvalue())
+        files.append(name)
+        keep.add(path.name)
+    pet["photos"] = files
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", default=".")
+    ap.add_argument("--limit", type=int, default=0)
+    args = ap.parse_args()
+    out = pathlib.Path(args.out)
+    for d in ("data/manual", "photos", "debug"):
+        (out / d).mkdir(parents=True, exist_ok=True)
+
+    prev_path = out / "data" / "pets.json"
+    prev = json.loads(prev_path.read_text()) if prev_path.exists() else {"pets": []}
+    prev_by_uid = {p["uid"]: p for p in prev.get("pets", [])}
+
+    muttville = scrape_muttville(out, args.limit)
+    if muttville is None:  # keep the last good Muttville data rather than dropping it
+        muttville = [p for p in prev.get("pets", []) if p["source"] == "muttville"]
+    pets = muttville + load_manual(out)
+
+    keep = set()
+    for p in pets:
+        old = prev_by_uid.get(p["uid"], {})
+        p["first_seen"] = old.get("first_seen") or p.get("first_seen") or NOW
+        p["last_seen"] = NOW if p["source"] == "muttville" else p.get("last_seen") or NOW
+        p["record_hash"] = hashlib.sha1(json.dumps(
+            {k: p.get(k) for k in ("name", "details", "story", "photo_urls")}, sort_keys=True).encode()).hexdigest()[:12]
+        download_photos(out, p, keep)
+
+    if not args.limit:
+        for f in (out / "photos").glob("*.jpg"):
+            if f.name not in keep:
+                f.unlink()
+
+    # Pets that were listed last run and are gone now: likely adopted. Keep their record.
+    now_uids = {p["uid"] for p in pets}
+    departed_path = out / "data" / "departed.json"
+    departed = json.loads(departed_path.read_text()) if departed_path.exists() else []
+    for uid, p in prev_by_uid.items():
+        if uid not in now_uids and not args.limit:
+            rec = {k: v for k, v in p.items() if k not in ("photos", "page_text")}
+            rec["departed_seen"] = NOW
+            departed.append(rec)
+            log(f"departed: {uid}")
+    departed_path.write_text(json.dumps(departed, indent=1, ensure_ascii=False))
+
+    used = sorted({p["source"] for p in pets})
+    payload = {"updated": NOW, "shelters": {k: SHELTERS[k] for k in used}, "count": len(pets), "pets": pets}
+    prev_path.write_text(json.dumps(payload, indent=1, ensure_ascii=False))
+    log(f"wrote {len(pets)} pets: " + ", ".join(f"{s} {sum(p['source'] == s for p in pets)}" for s in used))
+
+
+if __name__ == "__main__":
+    main()
