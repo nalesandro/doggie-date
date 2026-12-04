@@ -506,10 +506,18 @@ function compat(p) {
     if (/\b(no cats|not (good|ok|okay|safe) with cats|chases cats|cat[- ]free home)\b/.test(txt)) c.cats = 'no';
     else if (/\b(good|great|fine|lived|lives|settled) (with|around) (cats|our cats|the cats|\w+ cats)\b/.test(txt)) c.cats = 'yes';
   }
-  if (/\b(only (dog|pet)|no other (dogs|pets)|not (good|ok|okay) with other dogs|doesn'?t (like|get along with) other dogs|dog[- ]reactive)\b/.test(txt)) c.dogs = 'no';
+  const yn = v => ({yes: 'yes', no: 'no'})[(v || '').toLowerCase()] || null;
+  c.dogs = yn(p.dog_friendly);
+  if (c.dogs) {}
+  else if (/\b(only (dog|pet)|no other (dogs|pets)|not (good|ok|okay) with other dogs|doesn'?t (like|get along with) other dogs|dog[- ]reactive)\b/.test(txt)) c.dogs = 'no';
   else if (/\b(loves|likes|enjoys|good with|great with|fine with|gets along( just fine| wonderfully| well)? with|friendly with|done (well|beautifully) with|lived with) (other dogs|dogs|a pack|my two|the other dogs)/.test(txt)) c.dogs = 'yes';
+  const kf = yn(p.kid_friendly);
+  if (p.kid_min_age != null) { c.kids = 'some'; c.kidMin = +p.kid_min_age; }
+  else if (kf === 'no') { c.kids = 'no'; c.kidMin = 18; }
+  else if (kf === 'yes') c.kids = 'yes';
   const over = txt.match(/\b(?:kids|children)\s+(?:over|older than|aged?)\s+(\d{1,2})\b/) || txt.match(/\bno (?:kids|children) under (\d{1,2})\b/);
-  if (/\b(adult[- ]only|adults[- ]only|no (kids|children)\b|not (good|ok|okay) with (kids|children))/.test(txt)) { c.kids = 'no'; c.kidMin = 18; }
+  if (c.kids) {}
+  else if (/\b(adult[- ]only|adults[- ]only|no (kids|children)\b|not (good|ok|okay) with (kids|children))/.test(txt)) { c.kids = 'no'; c.kidMin = 18; }
   else if (over) { c.kids = 'some'; c.kidMin = +over[1]; }
   else if (/\b(without|no) (small|young|little) (children|kids)\b/.test(txt)) { c.kids = 'some'; c.kidMin = 10; }
   else if (/\b(great|good|gentle|wonderful|fine|patient|friendly) with (kids|children|them|people, kids)\b|\bkids included\b/.test(txt) && /\b(kids|children)\b/.test(txt)) c.kids = 'yes';
@@ -972,7 +980,8 @@ function showMatch(p) {
 function detailHTML(p) {
   const sh = shelterOf(p), ph = p.photos || [];
   const rows = [['Age', p.age_text || ageTxt(p)], ['Sex', p.sex], ['Weight', p.weight_text || (p.weight_lbs != null ? `${p.weight_lbs} lbs` : '')],
-    ['Size', SIZE[p.size] || ''], ['Breed', p.breed], ['Good with cats', p.cat_friendly], ['Where', p.location]].filter(r => r[1]);
+    ['Size', SIZE[p.size] || ''], ['Breed', p.breed], ['Good with cats', p.cat_friendly], ['Good with dogs', p.dog_friendly],
+    ['Good with kids', p.kid_min_age != null ? `Older kids (${p.kid_min_age}+)` : p.kid_friendly], ['Where', p.location]].filter(r => r[1]);
   const shown = new Set(['age', 'est. age', 'sex', 'gender', 'weight', 'size', 'breed', 'location', 'cat friendly', 'name', 'program',
     // SF SPCA export bookkeeping and fields already shown elsewhere
     'first_paragraph_paraphrase', 'additional_profile_notes', 'description_summary', 'retrieved_date', 'availability', 'profile_status',

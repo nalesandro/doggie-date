@@ -1,0 +1,10 @@
+{
+  "source": "live API",
+  "expected_roster_count": 46,
+  "records": 46,
+  "complete_profiles": 46,
+  "partial_profiles": 0,
+  "failed_profiles": 0,
+  "downloaded_photos": 49,
+  "errors": []
+}

@@ -452,12 +452,85 @@ def enrich_sfspca(p, info):
     return p
 
 
+def sfspca_snapshot(out):
+    """Complete SF SPCA dataset (newest data/manual/sfspca_snapshot_*/dogs.json). When present it is the
+    authoritative SF SPCA list. Names, dog-focused bios and compatibility come from sfspca_bios_*.csv;
+    older exports only fill in photo URLs for dogs the snapshot has no photos for."""
+    import csv
+    d = out / "data" / "manual"
+    snaps = sorted(x for x in d.glob("sfspca_snapshot_*") if (x / "dogs.json").exists())
+    if not snaps:
+        return None
+    snap = snaps[-1]
+    bios = {}
+    bio_files = sorted(d.glob("sfspca_bios_*.csv"))
+    if bio_files:
+        for r in csv.DictReader(bio_files[-1].open(newline="", encoding="utf-8-sig")):
+            r = {k.strip(): (v or "").strip() for k, v in r.items() if k}
+            if r.get("dog_id"):
+                bios[r["dog_id"]] = r
+    older = sfspca_profiles(out)
+    rows = []
+    for r in json.loads((snap / "dogs.json").read_text()):
+        dog = str(r.get("dog_id") or "").strip()
+        if not dog:
+            continue
+        b = bios.get(dog, {})
+        name = b.get("name") or r.get("name") or ""
+        if len(name) > 40:  # some records carry the site banner instead of the dog's name
+            name = None
+        story = [b[k] for k in sorted(b) if k.startswith("bio_") and b[k]]
+        if not story:
+            story = [s for s in (r.get("first_paragraph_original"), r.get("additional_profile_text")) if s]
+        urls = [u for u in (r.get("photo_urls") or []) if isinstance(u, str)]
+        if r.get("thumbnail_url") and r["thumbnail_url"] not in urls:
+            urls.insert(0, r["thumbnail_url"])
+        if not urls and dog in older:
+            urls = list(older[dog]["photo_urls"]) + ([older[dog]["row"]["thumbnail_url"]] if older[dog]["row"].get("thumbnail_url") else [])
+        local = []
+        if (snap / "photos.csv").exists():
+            for pr in csv.DictReader((snap / "photos.csv").open(newline="", encoding="utf-8-sig")):
+                if pr.get("dog_id") == dog and pr.get("status") == "ok" and (snap / pr["local_path"]).exists():
+                    local.append(snap / pr["local_path"])
+        details = {"Age": r.get("age"), "Sex": r.get("gender"), "Weight": r.get("weight"), "Breed": r.get("breed")}
+        p = {
+            "uid": f"sfspca:{dog}", "source": "sfspca", "source_id": dog, "species": "dog",
+            "name": name, "url": r.get("profile_url") or f"https://www.sfspca.org/sfspca-adoption/{dog}/",
+            "sex": r.get("gender") or None,
+            "age_text": re.sub(r"\s+old$", "", r.get("age") or "") or None,
+            "age_months": parse_age_months(r.get("age")),
+            "weight_text": r.get("weight") or None,
+            "weight_lbs": parse_weight_lbs(r.get("weight")),
+            "breed": (lambda b: b.title() if b.islower() else b)(r.get("breed") or "") or None, "location": None,
+            "story": story,
+            "details": {k: v for k, v in details.items() if v},
+            "photo_urls": urls,
+            "_local_photos": local,
+            "capture": {"method": "SF SPCA dataset snapshot", "file": f"data/manual/{snap.name}/dogs.json",
+                        "date": r.get("retrieved_date")},
+        }
+        p["size"] = size_from_weight(p["weight_lbs"])
+        for col, key in (("cats", "cat_friendly"), ("dogs", "dog_friendly"), ("kids", "kid_friendly")):
+            if b.get(col) in ("Yes", "No"):
+                p[key] = b[col]
+        if (b.get("kid_min_age") or "").isdigit():
+            p["kid_min_age"] = int(b["kid_min_age"])
+        if b:
+            p["capture"]["bio_file"] = f"data/manual/{bio_files[-1].name}"
+        rows.append(p)
+    log(f"manual: {len(rows)} SF SPCA dogs from {snap.name}")
+    return snap.name, rows
+
+
 def load_manual(out):
     pets = []
     files = sorted((out / "data" / "manual").glob("*.json"))
     rosters = sorted((out / "data" / "manual").glob("sfspca_roster_*.csv"))
     batches = [(f.name, (lambda d: d["pets"] if isinstance(d, dict) else d)(json.loads(f.read_text()))) for f in files]
-    if rosters:  # newest export wins
+    snap = sfspca_snapshot(out)
+    if snap:  # complete dataset replaces the roster and profile exports
+        batches.append(snap)
+    elif rosters:  # newest export wins
         rows = list(sfspca_rows(rosters[-1]))
         prof = sfspca_profiles(out)
         seen = {p["source_id"] for p in rows}
@@ -502,14 +575,14 @@ def manual_photo_files(out, pet):
 
 def download_photos(out, pet, keep):
     files = []
-    local = manual_photo_files(out, pet)
+    local = pet.pop("_local_photos", None) or manual_photo_files(out, pet)
     sources = local or pet.get("photo_urls", [])
     for n, src in enumerate(sources[:MAX_PHOTOS], start=1):
         url = src if isinstance(src, str) else None
         stem = re.sub(r"[^a-z0-9-]+", "-", pet["uid"].lower())
         name = f"photos/{stem}-{n}.jpg"
         path = out / name
-        if not path.exists():
+        if not url or not path.exists():  # local files are re-rendered so a newer export replaces old photos
             data = src.read_bytes() if not url else get(url, binary=True)
             if not data and url and url.endswith("-lg.jpg"):
                 data = get(url[:-7] + "-med.jpg", binary=True)
