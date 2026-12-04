@@ -32,16 +32,25 @@ Status: the Supabase adapter is written against Supabase's documented REST endpo
 
 ## Shelter dashboard (`shelter.html`)
 
-`shelter.html` shows activity from every shelter, with a shelter filter, a date filter, Dog and People views, and a CSV export of every event in the current filter.
+You open it from Profile > Demo tools > Shelter dashboard. If someone goes to the URL directly, they're sent back to the app. That's a convenience, not access control.
 
-- The adopter app records events: `link_requested`, `login`, `app_open`, `session_expired`, `logout`, `profile_completed`, `profile_updated`, `card_view`, `profile_view`, `match`, `pass`, `undo`, `unmatch`, `show_passed_again`, `link_click`, `copy_matches`.
-- **Demo mode:** events stay in this browser's localStorage, and the dashboard reads them from there. It can also load and remove sample activity.
-- **Supabase mode** (when `config.js` is present and Supabase can be reached):
-  - Events go into the `events` table.
-  - Events recorded before sign-in wait in a local queue and are sent after the magic-link sign-in.
-  - Staff sign in to the dashboard with a magic link. Only emails listed in `public.shelter_staff` can read events (`is_staff()` RLS).
-  - To add someone, run this in the SQL editor:
-    ```sql
-    insert into public.shelter_staff (email, shelter) values ('name@shelter.org', 'muttville');
-    ```
-- The Claude artifact build leaves out `config.js`, so the artifact always runs in demo mode.
+It shows activity from every shelter, with:
+- a filter by shelter and by date,
+- Dogs and People views,
+- a CSV export of every event in the current filter.
+
+**Current setup (Dec 2026)**
+- `config.js` sets `auth: 'demo'`: sign-up uses the in-app demo inbox and sends no real emails.
+- It also sets `events: 'supabase'`, so activity goes to the Supabase `events` table using the public key.
+- `supabase/demo.sql` lets the public key add and read events, and loads 14 synthetic people (marked `data.sample = true`).
+- Anyone who has the public key can read demo events. Use made-up emails.
+
+**The Claude artifact** leaves out `config.js`, so events stay in the browser's localStorage. Its dashboard can load and remove sample activity locally.
+
+**Real sign-in later**
+1. Set `auth: 'supabase'` in `config.js`.
+2. Set up custom SMTP.
+3. Remove the anon policies from `demo.sql`.
+4. Add staff emails to `public.shelter_staff`. Reads are then limited by `is_staff()`.
+
+**Event types:** `link_requested`, `login`, `app_open`, `session_expired`, `logout`, `profile_completed`, `profile_updated`, `card_view`, `profile_view`, `match`, `pass`, `undo`, `unmatch`, `show_passed_again`, `link_click`, `copy_matches`.

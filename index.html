@@ -99,7 +99,7 @@ button{cursor:pointer}a{color:var(--teal-d)}
     <p class="fine privacy">Shelters see your name, email and which of their dogs you look at and match with, so they can follow up.</p>
     <p class="fine"><button type="button" class="link" id="suToggle">Been here before? Sign in</button></p>
   </form>
-  <p class="foot">A proof of concept from Muttville Senior Dog Rescue. Adoptions happen through each shelter's own process. <a href="shelter.html">Shelter staff</a></p>
+  <p class="foot">A proof of concept from Muttville Senior Dog Rescue. Adoptions happen through each shelter's own process.</p>
 </div>
 
 <!-- ============ CHECK EMAIL / LINK ERROR ============ -->
@@ -494,6 +494,14 @@ const authReady = Auth === DemoAuth ? Promise.resolve() : Promise.race([
   fetch(`${CONFIG.supabaseUrl}/auth/v1/health`, {headers: {apikey: CONFIG.supabaseAnonKey}}).then(r => { if (!r.ok) throw new Error(r.status); }),
   new Promise((_, no) => setTimeout(() => no(new Error('timeout')), 4000)),
 ]).catch(() => { Auth = DemoAuth; CONFIG.auth = 'demo'; $$('[data-demo-only]').forEach(el => el.hidden = false); });
+// Activity can go to Supabase even with demo sign-in (CONFIG.events = 'supabase'). If Supabase can't be
+// reached (the Claude artifact blocks outside requests), events stay in this browser's localStorage.
+let eventsRemote = false;
+const eventsReady = !(CONFIG.supabaseUrl && CONFIG.supabaseAnonKey && (CONFIG.events === 'supabase' || CONFIG.auth === 'supabase')) ? Promise.resolve()
+  : Promise.race([
+    fetch(`${CONFIG.supabaseUrl}/auth/v1/health`, {headers: {apikey: CONFIG.supabaseAnonKey}}).then(r => { if (r.ok) eventsRemote = true; }),
+    new Promise(ok => setTimeout(ok, 4000)),
+  ]).catch(() => {});
 
 /* ---------------------------------------------------------------
    ACTIVITY TRACKING (read by shelter.html)
@@ -531,7 +539,7 @@ const Track = {
       dog_uid: dog?.uid || null, dog_name: dog?.name || null, shelter: dog?.source || null,
       data: Object.assign(dog ? {breed: dog.breed || null, age: dog.age_text || null, size: dog.size || null, sex: dog.sex || null} : {}, data || {}),
     };
-    if (CONFIG.auth === 'demo') {
+    if (!eventsRemote) {
       LS.set(EVENTS_KEY, [...LS.get(EVENTS_KEY, []), e].slice(-8000));
     } else {
       LS.set(PENDING_KEY, [...LS.get(PENDING_KEY, []), e].slice(-500));
@@ -540,16 +548,18 @@ const Track = {
   },
   _flushing: false,
   async flush() {
-    if (CONFIG.auth === 'demo' || this._flushing) return;
-    const s = (typeof S !== 'undefined' && S && !S.expired && S.uid) ? S : null;
+    if (!eventsRemote || this._flushing) return;
+    const real = CONFIG.auth === 'supabase';
+    const s = (typeof S !== 'undefined' && S && !S.expired) ? S : null;
     const q = LS.get(PENDING_KEY, []);
-    if (!s || !q.length) return;
+    if (!q.length || (real && !s?.uid)) return;
     this._flushing = true;
     try {
-      const at = await SupaAuth.token(s);
-      const rows = q.map(e => Object.assign({}, e, {email: e.email || s.email, first_name: e.first_name || s.name || null, user_id: s.uid}));
+      // Real sign-in: insert as the signed-in user. Demo sign-in: insert with the public key (see supabase/demo.sql).
+      const auth = real ? {Authorization: `Bearer ${await SupaAuth.token(s)}`} : {};
+      const rows = q.map(e => Object.assign({}, e, real ? {email: e.email || s.email, first_name: e.first_name || s.name || null, user_id: s.uid} : {}));
       const r = await fetch(`${CONFIG.supabaseUrl}/rest/v1/events`, {method: 'POST',
-        headers: SupaAuth.h({Authorization: `Bearer ${at}`, Prefer: 'return=minimal'}), body: JSON.stringify(rows)});
+        headers: SupaAuth.h(Object.assign({Prefer: 'return=minimal'}, auth)), body: JSON.stringify(rows)});
       if (r.ok) { const sent = new Set(q.map(e => e.id)); LS.set(PENDING_KEY, LS.get(PENDING_KEY, []).filter(e => !sent.has(e.id))); }
     } catch (err) { /* keep the queue; retry on the next event */ }
     finally { this._flushing = false; }
@@ -1120,13 +1130,15 @@ function openMe() {
     ${CONFIG.auth === 'demo' ? `<div class="demo-tools"><h3>Demo tools</h3><div class="cta">
       <button class="chip" data-inbox>Open demo inbox</button>
       <button class="chip" id="expire">Expire my session</button>
-      <button class="chip" id="wipe">Erase all demo data</button></div>
+      <button class="chip" id="wipe">Erase all demo data</button>
+      <button class="chip" id="shelterDash">Shelter dashboard</button></div>
       <p style="font-size:13px;color:var(--muted);margin:8px 0 0">"Expire my session" jumps 30 days ahead, so you can see the welcome-back email.</p></div>` : ''}
   </div>`;
   openSheet('#me');
   $('#signOut').addEventListener('click', () => { Track.log('logout'); Auth.signOut(); resetState(); go('/'); });
   if (CONFIG.auth === 'demo') {
     $('#expire').addEventListener('click', () => { DemoAuth.expireNow(); resetState(); go('/'); });
+    $('#shelterDash').addEventListener('click', () => { try { sessionStorage.setItem('doggiedate.shelter', '1'); } catch (e) {} location.href = 'shelter.html'; });
     let armed = false;
     $('#wipe').addEventListener('click', e => {
       if (!armed) { armed = true; e.target.textContent = 'Tap again to erase'; return; }
@@ -1209,10 +1221,10 @@ function order(list) {
 }
 // pets.json sits next to the page in the Claude artifact; on GitHub Pages it is data/pets.json.
 const getJSON = u => fetch(u, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
-Promise.all([getJSON('pets.json').catch(() => getJSON('data/pets.json')), authReady]).then(([d]) => {
+Promise.all([getJSON('pets.json').catch(() => getJSON('data/pets.json')), authReady, eventsReady]).then(([d]) => {
   DATA = d; pets = order(d.pets || []);
   route();
-}).catch(() => authReady.then(() => { DATA = {shelters: {}}; route(); }));
+}).catch(() => Promise.all([authReady, eventsReady]).then(() => { DATA = {shelters: {}}; route(); }));
 }
 </script>
 </body>

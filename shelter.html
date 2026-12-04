@@ -10,7 +10,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;800;900&display=swap" rel="stylesheet">
 <style>
 /* Doggie Date for Shelters: who signed in, which dogs they looked at, and who they matched with.
-   Reads the same activity events the adopter app writes (localStorage in demo mode, Supabase "events" table otherwise). */
+   Reads the activity events the adopter app writes: the Supabase "events" table when config.js points at Supabase
+   and it can be reached, otherwise this browser's localStorage. Opened from Profile > Demo tools > Shelter dashboard;
+   a direct visit goes back to the app. That's a convenience gate, not access control: the demo data is readable
+   with the public key (see supabase/demo.sql). */
 :root{--teal:#1AA7C8;--teal-d:#12809a;--orange:#F66C16;--sun:#FFDA34;--sea:#89CBCB;--mist:#EDF2F2;--ink:#111518;--muted:#5f6b71;--line:#d1dede;--sh:0 6px 18px #0b2a3314;--r:12px}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--mist);color:var(--ink);font:15px/1.45 Epilogue,"Helvetica Neue",Helvetica,Arial,sans-serif}
@@ -89,7 +92,6 @@ dl.ans dd{margin:0;font-weight:600}
     </select>
     <button class="btn" id="exportBtn" title="Download every event in the current shelter and date filter">Export activity CSV</button>
     <button class="btn ghost" id="refreshBtn" hidden>Refresh</button>
-    <button class="btn ghost" id="signOutBtn" hidden>Sign out</button>
   </div>
 </div>
 <main id="main"><div class="empty">Loading…</div></main>
@@ -127,46 +129,11 @@ const Demo = {
   },
 };
 const Supa = {
-  h(x) { return Object.assign({apikey: CONFIG.supabaseAnonKey, 'Content-Type': 'application/json'}, x || {}); },
-  session() { return LS.get(STAFF_KEY, null); },
-  async requestLink(email) {
-    const redirect = location.href.split('#')[0];
-    const r = await fetch(`${CONFIG.supabaseUrl}/auth/v1/otp?redirect_to=${encodeURIComponent(redirect)}`,
-      {method: 'POST', headers: this.h(), body: JSON.stringify({email, create_user: true})});
-    if (!r.ok) throw new Error((await r.json().catch(() => ({}))).msg || 'Could not send the email');
-  },
-  async consume() {
-    const f = new URLSearchParams(location.hash.slice(1));
-    if (!f.get('access_token')) return null;
-    const at = f.get('access_token');
-    const u = await fetch(`${CONFIG.supabaseUrl}/auth/v1/user`, {headers: this.h({Authorization: `Bearer ${at}`})}).then(r => r.json());
-    const s = {email: u.email, at, rt: f.get('refresh_token'), atExp: Date.now() + (+f.get('expires_in') || 3600) * 1000};
-    LS.set(STAFF_KEY, s);
-    history.replaceState(null, '', location.href.split('#')[0] + '#/dogs');
-    return s;
-  },
-  async token() {
-    const s = this.session();
-    if (!s) throw new Error('signin');
-    if (Date.now() < s.atExp - 60e3) return s.at;
-    const r = await fetch(`${CONFIG.supabaseUrl}/auth/v1/token?grant_type=refresh_token`, {method: 'POST', headers: this.h(), body: JSON.stringify({refresh_token: s.rt})});
-    if (!r.ok) { LS.del(STAFF_KEY); throw new Error('signin'); }
-    const j = await r.json();
-    Object.assign(s, {at: j.access_token, rt: j.refresh_token, atExp: Date.now() + j.expires_in * 1000});
-    LS.set(STAFF_KEY, s);
-    return s.at;
-  },
+  h() { return {apikey: CONFIG.supabaseAnonKey}; },
   async get(path) {
-    const at = await this.token();
-    const r = await fetch(`${CONFIG.supabaseUrl}/rest/v1/${path}`, {headers: this.h({Authorization: `Bearer ${at}`})});
-    if (r.status === 401) { LS.del(STAFF_KEY); throw new Error('signin'); }
-    if (!r.ok) throw new Error('Could not load data (' + r.status + ')');
+    const r = await fetch(`${CONFIG.supabaseUrl}/rest/v1/${path}`, {headers: this.h()});
+    if (!r.ok) throw new Error('Could not load activity from Supabase (' + r.status + '). Has supabase/demo.sql been run?');
     return r.json();
-  },
-  async isStaff() {
-    const at = await this.token();
-    const r = await fetch(`${CONFIG.supabaseUrl}/rest/v1/rpc/is_staff`, {method: 'POST', headers: this.h({Authorization: `Bearer ${at}`}), body: '{}'});
-    return r.ok && (await r.json()) === true;
   },
   async events() {
     const out = [];
@@ -176,13 +143,7 @@ const Supa = {
       if (page.length < 1000) return out;
     }
   },
-  async profiles() {
-    const rows = await this.get('profiles?select=id,first_name,profile').catch(() => []);
-    const byId = {};
-    rows.forEach(r => byId[r.id] = r);
-    return byId;
-  },
-  signOut() { LS.del(STAFF_KEY); },
+  async profiles() { return {}; },
 };
 let Source = Demo;
 
@@ -301,7 +262,7 @@ function kpis(ev) {
 }
 function miniKpis(vals) { return `<div class="kpis">${vals.map(([n, l]) => `<div class="kpi"><b>${n}</b><span>${l}</span></div>`).join('')}</div>`; }
 function banner() {
-  if (Source !== Demo) return '';
+  if (Source !== Demo) return `<div class="note"><span><b>Demo data.</b> Activity from everyone using the demo app on this site, stored in Supabase. People marked "sample" are synthetic.</span><a href="index.html">Back to the app</a></div>`;
   const n = EVENTS.length, sample = EVENTS.some(e => e.data?.sample);
   return `<div class="note"><span><b>Demo mode.</b> This shows activity recorded in this browser only. ${n ? '' : 'Use the adopter app on this device, or load sample activity, to see data here.'}</span>
     ${sample ? '<button class="btn ghost" id="clearSample">Remove sample activity</button>' : '<button class="btn ghost" id="loadSample">Load sample activity</button>'}
@@ -455,7 +416,6 @@ window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); }
 $('#fShelter').addEventListener('change', e => { filt.shelter = e.target.value; render(); });
 $('#fRange').addEventListener('change', e => { filt.days = +e.target.value; render(); });
 $('#refreshBtn').addEventListener('click', () => load());
-$('#signOutBtn').addEventListener('click', () => { Supa.signOut(); signIn(); });
 
 /* ---------- CSV export ---------- */
 function csvCell(v) {
@@ -532,50 +492,32 @@ function loadSample() {
 }
 
 /* ---------- boot ---------- */
-function signIn(msg) {
-  $('#controls').hidden = true;
-  $('#main').innerHTML = `<form class="signin" id="staffForm"><h1>Shelter staff sign-in</h1>
-    <p class="sub" style="margin:0">We'll email you a sign-in link. Only addresses on the shelter staff list can see activity.</p>
-    <input type="email" id="staffEmail" required placeholder="you@shelter.org" autocomplete="email" aria-label="Email">
-    <p class="err" id="staffErr" ${msg ? '' : 'hidden'}>${esc(msg || '')}</p>
-    <button class="btn">Email me a link</button></form>`;
-  $('#staffForm').addEventListener('submit', async e => {
-    e.preventDefault();
-    const email = $('#staffEmail').value.trim().toLowerCase();
-    try { await Supa.requestLink(email); $('#main').innerHTML = `<div class="signin"><h1>Check your email</h1><p>We sent a sign-in link to <b>${esc(email)}</b>.</p></div>`; }
-    catch (err) { $('#staffErr').textContent = err.message; $('#staffErr').hidden = false; }
-  });
-}
 async function load() {
   try {
-    if (Source === Supa && !(await Supa.isStaff())) return signIn(`${Supa.session()?.email || 'This email'} isn't on the shelter staff list yet.`);
     const [ev, prof] = await Promise.all([Source.events(), Source.profiles()]);
     EVENTS = ev.map(e => Object.assign({}, e, {email: (e.email || '').toLowerCase(), data: e.data || {}})).sort((a, b) => a.ts.localeCompare(b.ts));
     PROFILES = {};
-    if (Source === Supa) { const byUid = {}; EVENTS.forEach(e => { if (e.user_id) byUid[e.user_id] = e.email; }); for (const [id, r] of Object.entries(prof)) if (byUid[id]) PROFILES[byUid[id]] = r; }
-    else PROFILES = prof;
+    PROFILES = prof;
     $('#controls').hidden = false;
-    $('#refreshBtn').hidden = $('#signOutBtn').hidden = Source !== Supa;
+    $('#refreshBtn').hidden = Source !== Supa;
     render();
   } catch (err) {
-    if (err.message === 'signin') return signIn();
     $('#main').innerHTML = `<div class="empty">${esc(err.message)}</div>`;
   }
 }
 (async () => {
+  let ok = false;
+  try { ok = sessionStorage.getItem('doggiedate.shelter') === '1'; } catch (e) {}
+  if (!ok) { location.replace('index.html'); return; }
   const getJSON = u => fetch(u, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
   const data = await getJSON('pets.json').catch(() => getJSON('data/pets.json')).catch(() => ({pets: [], shelters: {}}));
   (data.pets || []).forEach(p => PETS[p.uid] = p);
   SHELTERS = data.shelters || {};
   $('#fShelter').innerHTML = '<option value="">All shelters</option>' + Object.entries(SHELTERS).map(([k, s]) => `<option value="${esc(k)}">${esc(s.name || s.short || k)}</option>`).join('');
-  if (CONFIG.auth === 'supabase' && CONFIG.supabaseUrl && CONFIG.supabaseAnonKey) {
+  if ((CONFIG.events === 'supabase' || CONFIG.auth === 'supabase') && CONFIG.supabaseUrl && CONFIG.supabaseAnonKey) {
     const ok = await Promise.race([fetch(`${CONFIG.supabaseUrl}/auth/v1/health`, {headers: {apikey: CONFIG.supabaseAnonKey}}).then(r => r.ok).catch(() => false),
       new Promise(r => setTimeout(() => r(false), 4000))]);
-    if (ok) {
-      Source = Supa;
-      if (/access_token=/.test(location.hash)) await Supa.consume().catch(() => null);
-      if (!Supa.session()) return signIn();
-    }
+    if (ok) Source = Supa;
   }
   load();
 })();
