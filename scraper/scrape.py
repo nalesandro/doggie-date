@@ -49,7 +49,7 @@ SHELTERS = {
         "short": "SF SPCA",
         "url": "https://www.sfspca.org",
         "listing": "https://www.sfspca.org/adoptions/dogs/",
-        "how_to_adopt": "https://www.sfspca.org/dog-adoption-process",
+        "how_to_adopt": "https://www.sfspca.org/adoptions/#process",
     },
 }
 
