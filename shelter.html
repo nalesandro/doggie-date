@@ -169,9 +169,13 @@ function scoped() {
 }
 function dogOf(e) { return PETS[e.dog_uid] || null; }
 function dogName(uid, e) { return PETS[uid]?.name || e?.dog_name || uid; }
+function shownEmail(key) {
+  for (let i = EVENTS.length - 1; i >= 0; i--) if (EVENTS[i].email === key && EVENTS[i].shown_email) return EVENTS[i].shown_email;
+  return key;
+}
 function userName(email) {
   const ev = EVENTS.filter(e => e.email === email && e.first_name);
-  return ev.length ? ev[ev.length - 1].first_name : (email || '').split('@')[0];
+  return ev.length ? ev[ev.length - 1].first_name : (shownEmail(email) || '').split('@')[0];
 }
 function latestProfile(email) {
   const ev = EVENTS.filter(e => e.email === email && /^(profile_completed|profile_updated|login|app_open)$/.test(e.type) && e.data && 'has_kids' in e.data);
@@ -299,10 +303,10 @@ function viewDogs() {
 function viewUsers() {
   const ev = scoped(), q = query.users.toLowerCase();
   let rows = userStats(ev).map(r => Object.assign(r, {name: userName(r.email)}));
-  if (q) rows = rows.filter(r => r.name.toLowerCase().includes(q) || r.email.includes(q));
+  if (q) rows = rows.filter(r => r.name.toLowerCase().includes(q) || shownEmail(r.email).includes(q));
   rows = sortRows('users', rows, (r, k) => k === 'name' ? r.name.toLowerCase() : k === 'devices' ? r.devices.size : r[k]);
   return kpis(ev) + tabs('users') + `<div class="card scroll"><table class="tbl"><thead><tr>${th('users', 'name', 'Person')}${th('users', 'logins', 'Sign-ins', 1)}${th('users', 'devices', 'Devices', 1)}${th('users', 'cards', 'Dogs seen', 1)}${th('users', 'profiles', 'Profile opens', 1)}${th('users', 'matches', 'Matches', 1)}${th('users', 'passes', 'Passes', 1)}${th('users', 'clicks', 'Link clicks', 1)}${th('users', 'first', 'First seen')}${th('users', 'last', 'Last active')}</tr></thead><tbody>
-    ${rows.length ? rows.map(r => `<tr class="row" data-user="${esc(r.email)}"><td><div class="who"><div class="av">${esc((r.name || '?')[0].toUpperCase())}</div><div><b>${esc(r.name)}</b>${r.sample ? ' <span class="pill s">sample</span>' : ''}<div class="sub">${esc(r.email)}</div></div></div></td>
+    ${rows.length ? rows.map(r => `<tr class="row" data-user="${esc(r.email)}"><td><div class="who"><div class="av">${esc((r.name || '?')[0].toUpperCase())}</div><div><b>${esc(r.name)}</b>${r.sample ? ' <span class="pill s">sample</span>' : ''}<div class="sub">${esc(shownEmail(r.email))}</div></div></div></td>
       <td class="n">${r.logins}</td><td class="n">${r.devices.size}</td><td class="n">${r.cards}</td><td class="n">${r.profiles}</td><td class="n"><b>${r.matches}</b></td><td class="n">${r.passes}</td><td class="n">${r.clicks}</td><td class="sub">${esc(fmt(r.first))}</td><td class="sub">${esc(fmt(r.last))}</td></tr>`).join('')
       : `<tr><td colspan="10" class="empty">${EVENTS.length ? 'No one matches this filter.' : 'No activity yet.'}</td></tr>`}</tbody></table></div>`;
 }
@@ -346,11 +350,11 @@ function viewDog(uid) {
     ${miniKpis([[Object.keys(people).length, 'People who saw them'], [ev.filter(e => e.type === 'card_view').length, 'Card views'], [ev.filter(e => e.type === 'profile_view').length, 'Profile opens'],
       [matched.length, 'Current matches'], [Object.values(st).filter(v => v.state === 'pass').length, 'Passes'], [ev.filter(e => e.type === 'link_click').length, 'Shelter link clicks']])}
     <div class="card sec"><h2>Matched with (${matched.length})</h2><p class="sub">People whose current answer is "Interested".</p><div class="scroll"><table class="tbl"><thead><tr><th>Person</th><th>Matched</th><th>Their home</th></tr></thead><tbody>
-      ${matched.length ? matched.map(r => `<tr class="row" data-user="${esc(r.email)}"><td><b>${esc(userName(r.email))}</b><div class="sub">${esc(r.email)}</div></td><td class="sub">${esc(fmt(st[r.email + '|' + uid].ts))}</td><td class="sub">${ansCell(r.email)}</td></tr>`).join('') : '<tr><td colspan="3" class="empty">No matches yet.</td></tr>'}
+      ${matched.length ? matched.map(r => `<tr class="row" data-user="${esc(r.email)}"><td><b>${esc(userName(r.email))}</b><div class="sub">${esc(shownEmail(r.email))}</div></td><td class="sub">${esc(fmt(st[r.email + '|' + uid].ts))}</td><td class="sub">${ansCell(r.email)}</td></tr>`).join('') : '<tr><td colspan="3" class="empty">No matches yet.</td></tr>'}
     </tbody></table></div></div>
     <div class="grid2">
       <div class="card sec"><h2>Everyone who saw ${esc(name)} (${Object.keys(people).length})</h2><div class="scroll"><table class="tbl"><thead><tr><th>Person</th><th class="n">Card</th><th class="n">Profile</th><th>Decision</th></tr></thead><tbody>
-        ${Object.values(people).sort((a, b) => b.last.localeCompare(a.last)).map(r => `<tr class="row" data-user="${esc(r.email)}"><td><b>${esc(userName(r.email))}</b><div class="sub">${esc(r.email)}</div></td><td class="n">${r.cards}</td><td class="n">${r.profiles}</td><td>${decision(r)}</td></tr>`).join('') || '<tr><td colspan="4" class="empty">No one yet.</td></tr>'}
+        ${Object.values(people).sort((a, b) => b.last.localeCompare(a.last)).map(r => `<tr class="row" data-user="${esc(r.email)}"><td><b>${esc(userName(r.email))}</b><div class="sub">${esc(shownEmail(r.email))}</div></td><td class="n">${r.cards}</td><td class="n">${r.profiles}</td><td>${decision(r)}</td></tr>`).join('') || '<tr><td colspan="4" class="empty">No one yet.</td></tr>'}
       </tbody></table></div></div>
       <div class="card sec"><h2>Activity</h2>${timeline(ev, false, true)}</div>
     </div>`;
@@ -373,7 +377,7 @@ function viewUser(email) {
     return `<tr class="row" data-dog="${esc(r.uid)}"><td><div class="who">${thumb(p, dogName(r.uid, r.e))}<div><b>${esc(dogName(r.uid, r.e))}</b><div class="sub">${esc(shelterShort(p?.source || r.e.shelter))}</div></div></div></td><td class="n">${r.cards}</td><td class="n">${r.profiles}</td><td class="n">${r.clicks}</td><td>${s === 'match' ? '<span class="pill m">Matched</span>' : s === 'pass' ? '<span class="pill p">Passed</span>' : s ? `<span class="pill">${s === 'removed' ? 'Removed match' : 'Undid swipe'}</span>` : '<span class="pill v">Viewed only</span>'}</td></tr>`; };
   return `<button class="back" data-back="users">‹ All people</button>
     <div class="head"><div class="big round">${esc((name || '?')[0].toUpperCase())}</div><div><h1>${esc(name)}</h1>
-      <div class="facts"><span>${esc(email)}</span><span><b>Devices:</b> ${esc(devices.join(', ') || 'unknown')}</span></div></div></div>
+      <div class="facts"><span>${esc(shownEmail(email))}</span><span><b>Devices:</b> ${esc(devices.join(', ') || 'unknown')}</span></div></div></div>
     ${miniKpis([[ev.filter(e => LOGIN_TYPES.has(e.type)).length, 'Sign-ins and visits'], [list.filter(r => r.cards).length, 'Dogs seen'], [ev.filter(e => e.type === 'profile_view').length, 'Profile opens'],
       [matched.length, 'Current matches'], [Object.values(st).filter(v => v.state === 'pass').length, 'Passes'], [ev.filter(e => e.type === 'link_click').length, 'Shelter link clicks']])}
     <div class="grid2">
@@ -426,14 +430,14 @@ function csvCell(v) {
 }
 const PROFILE_KEYS = new Set(['size_matters', 'sizes', 'has_pets', 'cats', 'dogs', 'has_kids', 'kids', 'kid_ages']);
 function buildCSV(ev) {
-  const dataKeys = [...new Set(ev.flatMap(e => Object.keys(e.data || {})))].filter(k => !['breed', 'age', 'size', 'sex', 'sample'].includes(k)).sort();
-  const head = ['timestamp', 'event', 'event_label', 'user_email', 'user_first_name', 'session_started', 'device_id', 'device',
+  const dataKeys = [...new Set(ev.flatMap(e => Object.keys(e.data || {})))].filter(k => !['breed', 'age', 'size', 'sex', 'sample', 'user_key'].includes(k)).sort();
+  const head = ['timestamp', 'event', 'event_label', 'user_key', 'user_email', 'user_first_name', 'session_started', 'device_id', 'device',
     'dog_id', 'dog_name', 'shelter', 'dog_breed', 'dog_age', 'dog_sex', 'dog_size', 'dog_listed_now', 'dog_url',
     ...dataKeys.map(k => PROFILE_KEYS.has(k) ? 'profile_' + k : k), 'sample'];
   const lines = [head.join(',')];
   for (const e of ev) {
     const p = PETS[e.dog_uid], d = e.data || {};
-    lines.push([e.ts, e.type, LABEL[e.type] || e.type, e.email, e.first_name, e.session_started, e.device_id, e.device,
+    lines.push([e.ts, e.type, LABEL[e.type] || e.type, e.email, e.shown_email, e.first_name, e.session_started, e.device_id, e.device,
       e.dog_uid, e.dog_name || p?.name, e.shelter ? shelterShort(e.shelter) : '', d.breed ?? p?.breed, d.age ?? p?.age_text, d.sex ?? p?.sex, d.size ?? p?.size,
       e.dog_uid ? (p ? 'yes' : 'no') : '', p?.url, ...dataKeys.map(k => d[k]), d.sample ? 'yes' : ''].map(csvCell).join(','));
   }
@@ -495,7 +499,8 @@ function loadSample() {
 async function load() {
   try {
     const [ev, prof] = await Promise.all([Source.events(), Source.profiles()]);
-    EVENTS = ev.map(e => Object.assign({}, e, {email: (e.email || '').toLowerCase(), data: e.data || {}})).sort((a, b) => a.ts.localeCompare(b.ts));
+    // People are keyed by data.user_key when present (hosted demo stores masked emails), otherwise by email.
+    EVENTS = ev.map(e => { const em = (e.email || '').toLowerCase(), d = e.data || {}; return Object.assign({}, e, {email: d.user_key || em, shown_email: em, data: d}); }).sort((a, b) => a.ts.localeCompare(b.ts));
     PROFILES = {};
     PROFILES = prof;
     $('#controls').hidden = false;

@@ -525,6 +525,14 @@ const deviceLabel = (() => {
   const br = /Edg\//.test(ua) ? 'Edge' : /CriOS|Chrome\//.test(ua) ? 'Chrome' : /FxiOS|Firefox\//.test(ua) ? 'Firefox' : /Safari\//.test(ua) ? 'Safari' : 'Browser';
   return `${os} · ${br}`;
 })();
+// Hosted demo (events in Supabase, fake sign-up): the full email never leaves the device. Events carry
+// a masked email (n•••@gmail.com) and a random key per person, so the dashboard can group them.
+const maskEmail = e => { const [u, d] = String(e || '').split('@'); return d ? `${u.slice(0, 1)}•••@${d}` : null; };
+function personKey(email) {
+  const keys = LS.get('doggiedate.person-keys', {});
+  if (!keys[email]) { keys[email] = 'p-' + Array.from(crypto.getRandomValues(new Uint8Array(6)), b => b.toString(16).padStart(2, '0')).join(''); LS.set('doggiedate.person-keys', keys); }
+  return keys[email];
+}
 const Track = {
   // who: {email, name} for events before sign-in; dog: a pet record; data: extra fields
   log(type, dog, data, who) {
@@ -539,6 +547,7 @@ const Track = {
       dog_uid: dog?.uid || null, dog_name: dog?.name || null, shelter: dog?.source || null,
       data: Object.assign(dog ? {breed: dog.breed || null, age: dog.age_text || null, size: dog.size || null, sex: dog.sex || null} : {}, data || {}),
     };
+    if (eventsRemote && CONFIG.auth !== 'supabase' && e.email) { e.data.user_key = personKey(e.email); e.email = maskEmail(e.email); }
     if (!eventsRemote) {
       LS.set(EVENTS_KEY, [...LS.get(EVENTS_KEY, []), e].slice(-8000));
     } else {
