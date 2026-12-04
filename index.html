@@ -186,7 +186,7 @@ button{cursor:pointer}a{color:var(--teal-d)}
 .bar{display:flex;align-items:center;gap:8px;margin-bottom:10px}
 .bar .logo{flex:1;font-size:18px;white-space:nowrap}
 .bar .logo small{display:none}
-@media (max-width:370px){.bar .logo .wm{display:none}}
+@media (max-width:400px){.bar .logo .wm{display:none}}
 .tabs{display:flex;background:#fff;border-radius:var(--rb);padding:3px;box-shadow:0 1px 3px #0001}
 .tabs button{border:0;background:none;border-radius:4px;padding:7px 12px;font-weight:800;font-size:14px;min-height:36px}
 .tabs button[aria-selected=true]{background:var(--teal);color:#fff}
@@ -1105,7 +1105,9 @@ function order(list) {
   for (let i = 0; lanes.some(l => i < l.length); i++) lanes.forEach(l => l[i] && out.push(l[i]));
   return [...out.filter(p => (p.photos || []).length), ...out.filter(p => !(p.photos || []).length)];
 }
-fetch('pets.json').then(r => r.json()).then(d => {
+// pets.json sits next to the page in the Claude artifact; on GitHub Pages it is data/pets.json.
+const getJSON = u => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+getJSON('pets.json').catch(() => getJSON('data/pets.json')).then(d => {
   DATA = d; pets = order(d.pets || []);
   route();
 }).catch(() => { DATA = {shelters: {}}; route(); });
