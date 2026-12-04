@@ -62,6 +62,9 @@ def log(*a):
     print(*a, file=sys.stderr, flush=True)
 
 
+FETCH_ERRORS = []
+
+
 def get(url, binary=False):
     last = None
     for attempt in range(3):
@@ -69,6 +72,7 @@ def get(url, binary=False):
             r = session.get(url, timeout=30)
             if r.status_code in (403, 404):
                 log(f"  {r.status_code} {url}")
+                FETCH_ERRORS.append(f"{r.status_code} {r.headers.get('server', '')} {url}")
                 return None
             r.raise_for_status()
             time.sleep(PAUSE)
@@ -77,6 +81,7 @@ def get(url, binary=False):
             last = e
             time.sleep(2 * (attempt + 1))
     log(f"  failed {url}: {last}")
+    FETCH_ERRORS.append(f"failed {url}: {last}")
     return None
 
 
@@ -86,8 +91,8 @@ def clean(node):
 
 # ---------- shared parsing helpers ----------
 
-SIZE_WORDS = {"xs": "XS", "x-small": "XS", "extra small": "XS", "small": "S", "medium": "M",
-              "large": "L", "xl": "XL", "x-large": "XL", "extra large": "XL"}
+SIZE_WORDS = {"xs": "XS", "toy": "XS", "x-small": "XS", "extra small": "XS", "small": "S", "medium": "M",
+              "large": "L", "xl": "XL", "x-large": "XL", "extra large": "XL", "extra-large": "XL"}
 BOILERPLATE = ("©", "all rights reserved", "tax id", "501(c)", "registered trademark", "recaptcha",
                "privacy policy", "sign up", "newsletter", "cookie")
 
@@ -118,7 +123,8 @@ def parse_weight_lbs(text):
 def size_from_weight(w):
     if w is None:
         return None
-    return "XS" if w < 10 else "S" if w < 25 else "M" if w < 50 else "L" if w < 80 else "XL"
+    # Muttville's bands: XS under 6 lbs, S 6-20, M 20-50, L 50-90, XL over 90
+    return "XS" if w < 6 else "S" if w < 20 else "M" if w < 50 else "L" if w < 90 else "XL"
 
 
 def extract_details(root):
@@ -198,6 +204,42 @@ def mv_card_text(a, slug):
     return clean(node)
 
 
+SIZE_IN_PARENS = re.compile(r"\(\s*(toy|x-?small|extra small|small|medium|large|x-?large|extra[- ]large|xs|xl)\s*\)", re.I)
+
+
+def mv_facts(h1):
+    """The short block under the dog's name: 'Female / 15 lbs (small) / Est. age: 7 yrs / Location: ... / Status: ...'."""
+    p = h1.find_next_sibling("p") if h1 else None
+    if not p:
+        return {}
+    for br in p.find_all("br"):
+        br.replace_with("\n")
+    facts, notes = {}, []
+    for ln in (re.sub(r"\s+", " ", x).strip() for x in p.get_text().split("\n")):
+        if not ln:
+            continue
+        if re.fullmatch(r"(?i)male|female", ln):
+            facts["Sex"] = ln.title()
+        elif re.search(r"\d\s*(?:lbs?|pounds)\b", ln, re.I) and ":" not in ln:
+            facts["Weight"] = ln
+        elif ":" in ln:
+            k, v = ln.split(":", 1)
+            facts[k.strip()] = v.strip()
+        else:
+            notes.append(ln)
+    if notes:
+        facts["Notes"] = "; ".join(notes)
+    return facts
+
+
+def mv_filtered_slugs(field, value):
+    html = get(f"{SHELTERS['muttville']['listing']}?filter%5B{field}%5D%5B%5D={value}")
+    if not html:
+        return None
+    soup = BeautifulSoup(html, "html.parser")
+    return {s for s in (mv_slug(a["href"]) for a in soup.find_all("a", href=True)) if s}
+
+
 def scrape_muttville(out, limit=0):
     html = get(SHELTERS["muttville"]["listing"])
     if not html:
@@ -219,6 +261,11 @@ def scrape_muttville(out, limit=0):
         return None
     if limit:
         listing = listing[:limit]
+
+    cat_friendly = {}
+    for value in ("Yes", "No", "Unknown"):
+        for slug in mv_filtered_slugs("cat_friendly", value) or ():
+            cat_friendly[slug] = value
 
     pets = []
     for i, item in enumerate(listing):
@@ -242,20 +289,35 @@ def scrape_muttville(out, limit=0):
         root = main_root(psoup)
         h1 = root.find("h1")
         name = clean(h1) if h1 else (og_title.split("|")[0].strip() or item["list_name"])
+        facts = mv_facts(h1)
         lines = [ln for ln in root.get_text("\n", strip=True).split("\n") if ln.strip()]
-        head = "\n".join(lines[:80])
-        details = extract_details(root)
 
-        sex = re.search(r"\b(Male|Female)\b", head)
-        weight_text = re.search(r"\d+(?:\.\d+)?\s*(?:lbs?|pounds)\b[^\n]{0,20}", head, re.I)
-        size_m = re.search(r"\(\s*(x-?small|extra small|small|medium|large|x-?large|extra large|xs|xl)\s*\)", head, re.I)
-        age_text = re.search(r"(?:est(?:imated|\.)?\s*)?\d{1,2}\s*(?:yrs?|years?)\b(?:\s*old)?", head, re.I)
-        loc = re.search(r"Location\s*:?\s*\n?\s*([^\n]{2,40})", head, re.I)
+        # Breed is the first part of the page description: "Pug | Female | 15 lbs (small) | Status: ..."
         breed = None
-        bm = re.search(r"\b(?:is an?|,)\s+([A-Z][A-Za-z\s/-]{2,40}?)(?:\s+(?:mix|who|in|available)\b|[.,])", md or "")
-        if bm:
-            breed = bm.group(1).strip()
-        weight = parse_weight_lbs(weight_text.group(0)) if weight_text else None
+        first_part = (md or "").split(" | ")[0].strip()
+        if first_part and " | " in (md or "") and not re.search(r"(?i)^(male|female)$|lbs|status:", first_part):
+            breed = first_part
+        details = {}
+        if breed:
+            details["Breed"] = breed
+        details.update(facts)
+        if item["slug"] in cat_friendly:
+            details["Cat friendly"] = cat_friendly[item["slug"]]
+        if item["hospice"]:
+            details["Program"] = "Hospice"
+        for k, v in extract_details(root).items():
+            details.setdefault(k, v)
+
+        article = root.select_one(".article-content")
+        story = [t for t in (clean(p) for p in article.find_all("p")) if t] if article else []
+        if not story:
+            facts_line = clean(h1.find_next_sibling("p")) if h1 and h1.find_next_sibling("p") else ""
+            story = [t for t in story_paragraphs(root) if t != facts_line]
+
+        weight_text = facts.get("Weight")
+        weight = parse_weight_lbs(weight_text)
+        size_m = SIZE_IN_PARENS.search(weight_text or "")
+        age_text = facts.get("Est. age") or facts.get("Age")
         tags = ["Hospice"] if item["hospice"] else []
 
         pets.append({
@@ -265,16 +327,18 @@ def scrape_muttville(out, limit=0):
             "species": "dog",
             "name": name,
             "url": url,
-            "sex": sex.group(1) if sex else None,
-            "age_text": age_text.group(0).strip() if age_text else None,
-            "age_months": parse_age_months(age_text.group(0)) if age_text else None,
-            "weight_text": weight_text.group(0).strip() if weight_text else None,
+            "sex": facts.get("Sex"),
+            "age_text": (f"Est. {age_text}" if facts.get("Est. age") else age_text),
+            "age_months": parse_age_months(age_text),
+            "weight_text": weight_text,
             "weight_lbs": weight,
-            "size": SIZE_WORDS.get(size_m.group(1).lower()) if size_m else size_from_weight(weight),
+            "size": SIZE_WORDS.get(size_m.group(1).lower(), size_from_weight(weight)) if size_m else size_from_weight(weight),
             "breed": breed,
-            "location": loc.group(1).strip() if loc else None,
+            "location": facts.get("Location"),
+            "status": facts.get("Status"),
+            "cat_friendly": cat_friendly.get(item["slug"]),
             "tags": tags,
-            "story": story_paragraphs(root),
+            "story": story,
             "details": details,
             "listing_card_text": item["card_text"],
             "meta": {"og_title": og_title, "description": md},
@@ -340,15 +404,27 @@ def load_manual(out):
 
 # ---------- photos, history, output ----------
 
+def manual_photo_files(out, pet):
+    d = out / "data" / "manual" / "photos"
+    if not d.exists() or pet["source"] == "muttville":
+        return []
+    sid = str(pet["source_id"])
+    return sorted(f for f in d.iterdir()
+                  if f.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp") and re.match(rf"^{re.escape(sid)}(?:\D|$)", f.stem))
+
+
 def download_photos(out, pet, keep):
     files = []
-    for n, url in enumerate(pet.get("photo_urls", [])[:MAX_PHOTOS], start=1):
+    local = manual_photo_files(out, pet)
+    sources = local or pet.get("photo_urls", [])
+    for n, src in enumerate(sources[:MAX_PHOTOS], start=1):
+        url = src if isinstance(src, str) else None
         stem = re.sub(r"[^a-z0-9-]+", "-", pet["uid"].lower())
         name = f"photos/{stem}-{n}.jpg"
         path = out / name
         if not path.exists():
-            data = get(url, binary=True)
-            if not data and url.endswith("-lg.jpg"):
+            data = src.read_bytes() if not url else get(url, binary=True)
+            if not data and url and url.endswith("-lg.jpg"):
                 data = get(url[:-7] + "-med.jpg", binary=True)
             if not data:
                 continue
@@ -410,6 +486,8 @@ def main():
             departed.append(rec)
             log(f"departed: {uid}")
     departed_path.write_text(json.dumps(departed, indent=1, ensure_ascii=False))
+
+    (out / "debug" / "fetch-errors.txt").write_text("\n".join(FETCH_ERRORS) + "\n")
 
     used = sorted({p["source"] for p in pets})
     payload = {"updated": NOW, "shelters": {k: SHELTERS[k] for k in used}, "count": len(pets), "pets": pets}
