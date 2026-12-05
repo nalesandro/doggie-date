@@ -512,7 +512,7 @@ def sfspca_snapshot(out):
             "story": story,
             "details": {k: v for k, v in details.items() if v},
             "photo_urls": urls,
-            "_local_photos": local if (not use_live or not urls) else [],
+            "_local_photos": (local or None) if (not use_live or not urls) else [],  # [] = use the live URLs
             "_fallback_photos": local,  # used if the live photo URLs can't be downloaded
             "capture": {"method": "sfspca.org public adoption API" if use_live else "SF SPCA dataset snapshot",
                         "file": "data/sfspca_live/dogs.json" if use_live else f"data/manual/{snap.name}/dogs.json",
@@ -602,7 +602,9 @@ def manual_photo_files(out, pet):
 
 def download_photos(out, pet, keep):
     files = []
-    local = pet.pop("_local_photos", None) or manual_photo_files(out, pet)
+    local = pet.pop("_local_photos", None)
+    if local is None:
+        local = manual_photo_files(out, pet)
     sources = local or pet.get("photo_urls", [])
     for n, src in enumerate(sources[:MAX_PHOTOS], start=1):
         url = src if isinstance(src, str) else None
@@ -628,6 +630,8 @@ def download_photos(out, pet, keep):
         files.append(name)
         keep.add(path.name)
     fallback = pet.pop("_fallback_photos", None)
+    if not files and fallback is not None:
+        fallback = fallback or manual_photo_files(out, pet)
     if not files and fallback:
         pet["_local_photos"] = fallback
         return download_photos(out, pet, keep)
