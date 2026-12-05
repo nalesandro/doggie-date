@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:21:10+00:00",
+ "updated": "2026-12-05T23:25:17+00:00",
  "shelters": {
   "muttville": {
    "name": "Muttville Senior Dog Rescue",
@@ -68,7 +68,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/5/116354-100011-lg.jpg"
    ],
    "first_seen": "2026-12-05T15:37:08+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "0923a651ef11",
    "photos": [
     "photos/muttville-brandon-14812-1.jpg",
@@ -160,7 +160,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/5/116352-100046-lg.jpg"
    ],
    "first_seen": "2026-12-05T15:37:08+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "42430a6224f7",
    "photos": [
     "photos/muttville-mvp-14810-1.jpg",
@@ -216,7 +216,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116344-100008-lg.jpg"
    ],
    "first_seen": "2026-12-05T15:37:08+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "52c6fc42de61",
    "photos": [
     "photos/muttville-oski-14801-1.jpg",
@@ -277,7 +277,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/6/116160-100014-lg.jpg"
    ],
    "first_seen": "2026-12-05T15:37:08+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "a31022e1f2b4",
    "photos": [
     "photos/muttville-myers-14617-1.jpg",
@@ -336,7 +336,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116348-100011-lg.jpg"
    ],
    "first_seen": "2026-12-05T15:37:08+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "20746188af41",
    "photos": [
     "photos/muttville-yaxel-14806-1.jpg",
@@ -395,7 +395,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/5/116355-100011-lg.jpg"
    ],
    "first_seen": "2026-12-05T15:37:08+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "85bb7802411e",
    "photos": [
     "photos/muttville-team-player-14807-1.jpg",
@@ -445,7 +445,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116346-100002-lg.jpg"
    ],
    "first_seen": "2026-12-05T00:56:49+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "d851f2a1220c",
    "photos": [
     "photos/muttville-chai-14798-1.jpg",
@@ -502,7 +502,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100009-lg.jpg"
    ],
    "first_seen": "2026-12-05T00:56:49+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "6f706faebb2e",
    "photos": [
     "photos/muttville-kalamata-14771-1.jpg",
@@ -557,7 +557,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116349-100006-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "71516766dbef",
    "photos": [
     "photos/muttville-curry-14805-1.jpg",
@@ -614,7 +614,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116340-100009-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "3a71bfff8150",
    "photos": [
     "photos/muttville-chaps-14794-1.jpg",
@@ -665,7 +665,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/7/116371-100002-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "7a67c19bd4fc",
    "photos": [
     "photos/muttville-horse-14828-1.jpg",
@@ -734,7 +734,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116307-100020-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "8bec46a0ca19",
    "photos": [
     "photos/muttville-salad-14764-1.jpg",
@@ -788,7 +788,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116341-100003-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "a99af2cbfd09",
    "photos": [
     "photos/muttville-madeleine-14802-1.jpg",
@@ -852,7 +852,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/5/116356-100013-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "21cbc9d1df7b",
    "photos": [
     "photos/muttville-basketball-14815-1.jpg",
@@ -916,7 +916,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116339-100010-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "a93ad6d84245",
    "photos": [
     "photos/muttville-sugar-cube-14795-1.jpg",
@@ -970,7 +970,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116333-100004-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "f2b5f2dd78db",
    "photos": [
     "photos/muttville-scone-14788-1.jpg",
@@ -1031,7 +1031,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/6/116360-100013-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "5ca00b1e0849",
    "photos": [
     "photos/muttville-alley-oop-14817-1.jpg",
@@ -1084,7 +1084,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116325-100002-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "5e6fb982891e",
    "photos": [
     "photos/muttville-paisley-14782-1.jpg",
@@ -1146,7 +1146,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116343-100011-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "146fea21b7da",
    "photos": [
     "photos/muttville-oolong-14800-1.jpg",
@@ -1203,7 +1203,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116336-100009-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "7c757a3aeb56",
    "photos": [
     "photos/muttville-shortbread-14793-1.jpg",
@@ -1279,7 +1279,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116318-100023-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "1cf513889063",
    "photos": [
     "photos/muttville-carrot-14774-1.jpg",
@@ -1336,7 +1336,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/5/116259-100008-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "43d0004dc96a",
    "photos": [
     "photos/muttville-peppercorn-14719-1.jpg",
@@ -1403,7 +1403,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/5/7/115571-100032-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "0202d8b4963c",
    "photos": [
     "photos/muttville-oxalis-14080-1.jpg",
@@ -1474,7 +1474,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116235-100019-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "83b4bcfcbca1",
    "photos": [
     "photos/muttville-bianca-14691-1.jpg",
@@ -1532,7 +1532,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/7/116277-100005-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "8562a6e028a9",
    "photos": [
     "photos/muttville-shakeys-14734-1.jpg",
@@ -1604,7 +1604,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116239-100017-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "704925515f7a",
    "photos": [
     "photos/muttville-basil-14693-1.jpg",
@@ -1674,7 +1674,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/4/116240-100015-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "d800f96bb51a",
    "photos": [
     "photos/muttville-cheesy-14696-1.jpg",
@@ -1739,7 +1739,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/8/116185-100014-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "6b3ee8dba344",
    "photos": [
     "photos/muttville-bones-14636-1.jpg",
@@ -1803,7 +1803,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116231-100014-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "50c5914226f7",
    "photos": [
     "photos/muttville-bonito-14687-1.jpg",
@@ -1884,7 +1884,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/0/5/116056-100018-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "43f8e124b3f1",
    "photos": [
     "photos/muttville-stacey-q-14513-1.jpg",
@@ -1952,7 +1952,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/0/9/116091-100021-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "eaa39f621378",
    "photos": [
     "photos/muttville-mickey-14547-1.jpg",
@@ -2019,7 +2019,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/5/116158-100016-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "fcdcc473f0a8",
    "photos": [
     "photos/muttville-pocus-14613-1.jpg",
@@ -2081,7 +2081,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116291-100017-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "6e5495fcc7af",
    "photos": [
     "photos/muttville-wedge-14746-1.jpg",
@@ -2149,7 +2149,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/8/116287-100016-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "e19e1fa4f645",
    "photos": [
     "photos/muttville-sicilian-14741-1.jpg",
@@ -2210,7 +2210,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100009-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "12b0cc4dfede",
    "photos": [
     "photos/muttville-jinx-14655-1.jpg",
@@ -2284,7 +2284,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/8/4/115849-100025-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "3f4d929a575a",
    "photos": [
     "photos/muttville-raj-mathai-14321-1.jpg",
@@ -2413,7 +2413,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100071-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "061f966481dd",
    "photos": [
     "photos/muttville-bryan-14657-1.jpg",
@@ -2478,7 +2478,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116311-100011-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "2fd3a1355458",
    "photos": [
     "photos/muttville-crouton-14767-1.jpg",
@@ -2540,7 +2540,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/5/116152-100016-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "8f1973341dfe",
    "photos": [
     "photos/muttville-fester-14605-1.jpg",
@@ -2627,7 +2627,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/3/116136-100033-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "4fa801dc497f",
    "photos": [
     "photos/muttville-nightfall-14594-1.jpg",
@@ -2698,7 +2698,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/8/116285-100025-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "72a3642e3463",
    "photos": [
     "photos/muttville-parmesan-14743-1.jpg",
@@ -2769,7 +2769,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/7/115972-100014-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "1afd7274ac8f",
    "photos": [
     "photos/muttville-high-heels-14433-1.jpg",
@@ -2829,7 +2829,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116309-100012-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "635e89b5534c",
    "photos": [
     "photos/muttville-mixt-14765-1.jpg",
@@ -2906,7 +2906,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116293-100025-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "db715bf9426e",
    "photos": [
     "photos/muttville-golden-state-14749-1.jpg",
@@ -2986,7 +2986,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/2/8/115289-100030-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "5c6564d2e9df",
    "photos": [
     "photos/muttville-chuck-13845-1.jpg",
@@ -3045,7 +3045,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116292-100012-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "33f91c61b645",
    "photos": [
     "photos/muttville-gabby-williams-14750-1.jpg",
@@ -3115,7 +3115,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116236-100028-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "a0525a62c901",
    "photos": [
     "photos/muttville-zesty-14692-1.jpg",
@@ -3174,7 +3174,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116303-100011-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "d10879d68830",
    "photos": [
     "photos/muttville-all-star-14754-1.jpg",
@@ -3215,13 +3215,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "09bb8fb720b6",
    "photos": [
     "photos/sfspca-59826568-1.jpg",
@@ -3260,13 +3260,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "405f0a5e2320",
    "photos": [
     "photos/sfspca-61909032-1.jpg",
@@ -3305,13 +3305,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "644cc35f0ab5",
    "photos": [
     "photos/sfspca-61362536-1.jpg",
@@ -3350,13 +3350,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "ead64381f417",
    "photos": [
     "photos/sfspca-62137059-1.jpg",
@@ -3395,13 +3395,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "1ed131720ab8",
    "photos": [
     "photos/sfspca-59033813-1.jpg",
@@ -3440,13 +3440,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "S",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "6734fedc16ef",
    "photos": [
     "photos/sfspca-62113979-1.jpg",
@@ -3485,13 +3485,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "S",
    "tags": [],
    "first_seen": "2026-12-04T19:00:43+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "192d9ca36b60",
    "photos": [
     "photos/sfspca-62125814-1.jpg",
@@ -3531,16 +3531,18 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "30651ce1b24a",
    "photos": [
-    "photos/sfspca-61711927-1.jpg"
+    "photos/sfspca-61711927-1.jpg",
+    "photos/sfspca-61711927-2.jpg",
+    "photos/sfspca-61711927-3.jpg"
    ]
   },
   {
@@ -3575,7 +3577,7 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "L",
@@ -3584,10 +3586,12 @@
    "kid_friendly": "Yes",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "068f03d165ad",
    "photos": [
-    "photos/sfspca-58896994-1.jpg"
+    "photos/sfspca-58896994-1.jpg",
+    "photos/sfspca-58896994-2.jpg",
+    "photos/sfspca-58896994-3.jpg"
    ]
   },
   {
@@ -3622,13 +3626,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "cb1163e80d9f",
    "photos": [
     "photos/sfspca-61730212-1.jpg",
@@ -3668,13 +3672,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "af21d6d5b867",
    "photos": [
     "photos/sfspca-61764451-1.jpg",
@@ -3712,14 +3716,14 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "L",
    "dog_friendly": "Yes",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "02523c537c81",
    "photos": [
     "photos/sfspca-57762816-1.jpg"
@@ -3757,16 +3761,18 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "XL",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "ad388d8a4fe4",
    "photos": [
-    "photos/sfspca-49881797-1.jpg"
+    "photos/sfspca-49881797-1.jpg",
+    "photos/sfspca-49881797-2.jpg",
+    "photos/sfspca-49881797-3.jpg"
    ]
   },
   {
@@ -3801,13 +3807,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "S",
    "tags": [],
    "first_seen": "2026-12-04T19:00:43+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "974a7a8dc691",
    "photos": [
     "photos/sfspca-62149904-1.jpg",
@@ -3847,16 +3853,18 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "a01d4ba2d588",
    "photos": [
-    "photos/sfspca-59958533-1.jpg"
+    "photos/sfspca-59958533-1.jpg",
+    "photos/sfspca-59958533-2.jpg",
+    "photos/sfspca-59958533-3.jpg"
    ]
   },
   {
@@ -3891,13 +3899,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "0c70446441e6",
    "photos": [
     "photos/sfspca-61742286-1.jpg",
@@ -3935,13 +3943,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "S",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "f1d3cf6848fc",
    "photos": [
     "photos/sfspca-62101319-1.jpg"
@@ -3979,13 +3987,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "f85e23d949c1",
    "photos": [
     "photos/sfspca-60245967-1.jpg",
@@ -4025,16 +4033,18 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "c21ac1413fc8",
    "photos": [
-    "photos/sfspca-61865808-1.jpg"
+    "photos/sfspca-61865808-1.jpg",
+    "photos/sfspca-61865808-2.jpg",
+    "photos/sfspca-61865808-3.jpg"
    ]
   },
   {
@@ -4069,13 +4079,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "2a53acc37fee",
    "photos": [
     "photos/sfspca-62144167-1.jpg",
@@ -4115,13 +4125,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "ff689a4d7d65",
    "photos": [
     "photos/sfspca-61879926-1.jpg",
@@ -4161,7 +4171,7 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "L",
@@ -4169,7 +4179,7 @@
    "dog_friendly": "No",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "15745212dbd8",
    "photos": [
     "photos/sfspca-53898881-1.jpg",
@@ -4209,13 +4219,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T19:00:43+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "3ece2540da5c",
    "photos": [
     "photos/sfspca-62101314-1.jpg",
@@ -4255,16 +4265,18 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "194d61b80473",
    "photos": [
-    "photos/sfspca-62050826-1.jpg"
+    "photos/sfspca-62050826-1.jpg",
+    "photos/sfspca-62050826-2.jpg",
+    "photos/sfspca-62050826-3.jpg"
    ]
   },
   {
@@ -4299,7 +4311,7 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "S",
@@ -4308,7 +4320,7 @@
    "kid_min_age": 10,
    "tags": [],
    "first_seen": "2026-12-04T19:00:43+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "350382b131b1",
    "photos": [
     "photos/sfspca-61173442-1.jpg",
@@ -4348,16 +4360,18 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "e14a298a361f",
    "photos": [
-    "photos/sfspca-43298760-1.jpg"
+    "photos/sfspca-43298760-1.jpg",
+    "photos/sfspca-43298760-2.jpg",
+    "photos/sfspca-43298760-3.jpg"
    ]
   },
   {
@@ -4392,16 +4406,18 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "d81e78eafecd",
    "photos": [
-    "photos/sfspca-61979021-1.jpg"
+    "photos/sfspca-61979021-1.jpg",
+    "photos/sfspca-61979021-2.jpg",
+    "photos/sfspca-61979021-3.jpg"
    ]
   },
   {
@@ -4436,16 +4452,18 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "85cfeccd0047",
    "photos": [
-    "photos/sfspca-59901356-1.jpg"
+    "photos/sfspca-59901356-1.jpg",
+    "photos/sfspca-59901356-2.jpg",
+    "photos/sfspca-59901356-3.jpg"
    ]
   },
   {
@@ -4479,16 +4497,17 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "dae2c77aee87",
    "photos": [
-    "photos/sfspca-62050721-1.jpg"
+    "photos/sfspca-62050721-1.jpg",
+    "photos/sfspca-62050721-2.jpg"
    ]
   },
   {
@@ -4523,14 +4542,14 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "L",
    "dog_friendly": "Yes",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "e3c5d51b130e",
    "photos": [
     "photos/sfspca-60834916-1.jpg",
@@ -4570,16 +4589,18 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "258fdb93a43a",
    "photos": [
-    "photos/sfspca-60808090-1.jpg"
+    "photos/sfspca-60808090-1.jpg",
+    "photos/sfspca-60808090-2.jpg",
+    "photos/sfspca-60808090-3.jpg"
    ]
   },
   {
@@ -4614,13 +4635,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "S",
    "tags": [],
    "first_seen": "2026-12-04T19:00:43+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "6f66901cbe1d",
    "photos": [
     "photos/sfspca-62125804-1.jpg",
@@ -4660,7 +4681,7 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "M",
@@ -4669,10 +4690,12 @@
    "kid_friendly": "No",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "ca8fb2e44123",
    "photos": [
-    "photos/sfspca-60580180-1.jpg"
+    "photos/sfspca-60580180-1.jpg",
+    "photos/sfspca-60580180-2.jpg",
+    "photos/sfspca-60580180-3.jpg"
    ]
   },
   {
@@ -4707,13 +4730,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "S",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "9b4520dca93a",
    "photos": [
     "photos/sfspca-62125824-1.jpg",
@@ -4753,13 +4776,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "0d62cd083099",
    "photos": [
     "photos/sfspca-62079878-1.jpg",
@@ -4799,17 +4822,19 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "S",
    "dog_friendly": "No",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "71f8188b0cdb",
    "photos": [
-    "photos/sfspca-58080097-1.jpg"
+    "photos/sfspca-58080097-1.jpg",
+    "photos/sfspca-58080097-2.jpg",
+    "photos/sfspca-58080097-3.jpg"
    ]
   },
   {
@@ -4844,16 +4869,18 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "S",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "8ee84845f25c",
    "photos": [
-    "photos/sfspca-61993402-1.jpg"
+    "photos/sfspca-61993402-1.jpg",
+    "photos/sfspca-61993402-2.jpg",
+    "photos/sfspca-61993402-3.jpg"
    ]
   },
   {
@@ -4888,7 +4915,7 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "L",
@@ -4896,7 +4923,7 @@
    "dog_friendly": "Yes",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "91e9f74053d8",
    "photos": [
     "photos/sfspca-60131479-1.jpg",
@@ -4935,13 +4962,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "S",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "1426518396e2",
    "photos": [
     "photos/sfspca-62114009-1.jpg",
@@ -4980,13 +5007,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261205T232151Z",
+    "date": "20261205T232605Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-05T23:21:10+00:00",
+   "last_seen": "2026-12-05T23:25:17+00:00",
    "record_hash": "29f17953f886",
    "photos": [
     "photos/sfspca-62117619-1.jpg",
