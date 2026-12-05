@@ -3,8 +3,10 @@
 
 Sources
   muttville  scraped live from muttville.org (server-rendered pages)
-  manual     snapshots in data/manual/*.json, captured by hand for shelters whose
-             sites block automated access (e.g. SF SPCA, behind a Cloudflare check)
+  sfspca     sfspca.org's public adoption API + profile pages (scraper/sfspca_live.py), written to
+             data/sfspca_live/. If the site refuses automated access, the newest hand-made snapshot in
+             data/manual/sfspca_snapshot_*/ is used instead. Never work around a bot check.
+  manual     snapshots in data/manual/*.json, captured by hand
 
 For every pet we keep:
   - normalized fields the app uses (name, sex, age_months, weight_lbs, size, breed, ...)
@@ -459,9 +461,14 @@ def sfspca_snapshot(out):
     import csv
     d = out / "data" / "manual"
     snaps = sorted(x for x in d.glob("sfspca_snapshot_*") if (x / "dogs.json").exists())
-    if not snaps:
+    live = out / "data" / "sfspca_live"
+    live_stamp = json.loads((live / "report.json").read_text()).get("retrieved", "") if (live / "report.json").exists() else ""
+    # Use the live fetch when it's newer than the newest hand-made snapshot (folder names carry the UTC stamp).
+    use_live = bool(live_stamp) and (not snaps or live_stamp > snaps[-1].name.split("_")[-1])
+    if not snaps and not use_live:
         return None
-    snap = snaps[-1]
+    snap = live if use_live else snaps[-1]
+    manual_snap = snaps[-1] if snaps else None
     bios = {}
     bio_files = sorted(d.glob("sfspca_bios_*.csv"))
     if bio_files:
@@ -480,18 +487,18 @@ def sfspca_snapshot(out):
         if len(name) > 40:  # some records carry the site banner instead of the dog's name
             name = None
         story = [b[k] for k in sorted(b) if k.startswith("bio_") and b[k]]
-        if not story:
-            story = [s for s in (r.get("first_paragraph_original"), r.get("additional_profile_text")) if s]
+        if not story:  # no hand-written bio yet: the shelter's text, minus fees and adoption logistics
+            story = dog_only_story([r.get("first_paragraph_original")] + (r.get("additional_profile_text") or "").split("\n\n"))
         urls = [u for u in (r.get("photo_urls") or []) if isinstance(u, str)]
         if r.get("thumbnail_url") and r["thumbnail_url"] not in urls:
             urls.insert(0, r["thumbnail_url"])
         if not urls and dog in older:
             urls = list(older[dog]["photo_urls"]) + ([older[dog]["row"]["thumbnail_url"]] if older[dog]["row"].get("thumbnail_url") else [])
         local = []
-        if (snap / "photos.csv").exists():
-            for pr in csv.DictReader((snap / "photos.csv").open(newline="", encoding="utf-8-sig")):
-                if pr.get("dog_id") == dog and pr.get("status") == "ok" and (snap / pr["local_path"]).exists():
-                    local.append(snap / pr["local_path"])
+        if manual_snap and (manual_snap / "photos.csv").exists():
+            for pr in csv.DictReader((manual_snap / "photos.csv").open(newline="", encoding="utf-8-sig")):
+                if pr.get("dog_id") == dog and pr.get("status") == "ok" and (manual_snap / pr["local_path"]).exists():
+                    local.append(manual_snap / pr["local_path"])
         details = {"Age": r.get("age"), "Sex": r.get("gender"), "Weight": r.get("weight"), "Breed": r.get("breed")}
         p = {
             "uid": f"sfspca:{dog}", "source": "sfspca", "source_id": dog, "species": "dog",
@@ -505,8 +512,10 @@ def sfspca_snapshot(out):
             "story": story,
             "details": {k: v for k, v in details.items() if v},
             "photo_urls": urls,
-            "_local_photos": local,
-            "capture": {"method": "SF SPCA dataset snapshot", "file": f"data/manual/{snap.name}/dogs.json",
+            "_local_photos": local if (not use_live or not urls) else [],
+            "_fallback_photos": local,  # used if the live photo URLs can't be downloaded
+            "capture": {"method": "sfspca.org public adoption API" if use_live else "SF SPCA dataset snapshot",
+                        "file": "data/sfspca_live/dogs.json" if use_live else f"data/manual/{snap.name}/dogs.json",
                         "date": r.get("retrieved_date")},
         }
         p["size"] = size_from_weight(p["weight_lbs"])
@@ -518,8 +527,26 @@ def sfspca_snapshot(out):
         if b:
             p["capture"]["bio_file"] = f"data/manual/{bio_files[-1].name}"
         rows.append(p)
-    log(f"manual: {len(rows)} SF SPCA dogs from {snap.name}")
+    log(f"sfspca: {len(rows)} dogs from {'live fetch' if use_live else snap.name}"
+        f" ({sum(1 for x in rows if x['capture'].get('bio_file'))} with hand-written bios)")
     return snap.name, rows
+
+
+FEE_RE = re.compile(r"adoption fee|fee (?:has been|is) |sponsor|% off|percent off|orientation|quiz|discount|"
+                    r"adoptions? (?:center|process)|appointment|apply|application|visit us|come meet|meet me (?:online|in person)", re.I)
+
+
+def dog_only_story(paragraphs):
+    """Shelter text with sentences about fees, sponsorships, classes and the adoption process removed."""
+    out = []
+    for para in paragraphs:
+        para = " ".join((para or "").split())
+        if not para:
+            continue
+        keep = [x for x in re.split(r"(?<=[.!?])\s+", para) if x and not FEE_RE.search(x)]
+        if keep:
+            out.append(" ".join(keep))
+    return out
 
 
 def load_manual(out):
@@ -600,6 +627,10 @@ def download_photos(out, pet, keep):
             path.write_bytes(buf.getvalue())
         files.append(name)
         keep.add(path.name)
+    fallback = pet.pop("_fallback_photos", None)
+    if not files and fallback:
+        pet["_local_photos"] = fallback
+        return download_photos(out, pet, keep)
     pet["photos"] = files
 
 
@@ -607,6 +638,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=".")
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--no-sfspca", action="store_true", help="skip the live SF SPCA fetch (use the saved data)")
     args = ap.parse_args()
     out = pathlib.Path(args.out)
     for d in ("data/manual", "photos", "debug"):
@@ -617,6 +649,9 @@ def main():
     prev_by_uid = {p["uid"]: p for p in prev.get("pets", [])}
 
     muttville = scrape_muttville(out, args.limit)
+    if not args.limit and not args.no_sfspca:
+        import sfspca_live  # same folder
+        sfspca_live.fetch(out, log)
     if muttville is None:  # keep the last good Muttville data rather than dropping it
         muttville = [p for p in prev.get("pets", []) if p["source"] == "muttville"]
     pets = muttville + load_manual(out)
