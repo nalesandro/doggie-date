@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:00:43+00:00",
+ "updated": "2026-12-05T00:56:49+00:00",
  "shelters": {
   "muttville": {
    "name": "Muttville Senior Dog Rescue",
@@ -16,8 +16,115 @@
    "how_to_adopt": "https://www.sfspca.org/adoptions/#process"
   }
  },
- "count": 99,
+ "count": 93,
  "pets": [
+  {
+   "uid": "muttville:chai-14798",
+   "source": "muttville",
+   "source_id": "chai-14798",
+   "species": "dog",
+   "name": "Chai",
+   "url": "https://muttville.org/mutt/chai-14798",
+   "sex": "Male",
+   "age_text": "Est. 8 yrs",
+   "age_months": 96,
+   "weight_text": "71 lbs (large)",
+   "weight_lbs": 71.0,
+   "size": "L",
+   "breed": "Shepherd",
+   "location": "HQ",
+   "status": "Available",
+   "cat_friendly": "Unknown",
+   "tags": [],
+   "story": [
+    "If you’re looking for something to make these cool autumn days even cozier, why not curl up with Chai? This charming, cream-colored gentleman is quite a bit larger than our other mutts, but that just means that there is more to love! Some kind of shepherd, Chai is quick with a kiss and can be quite mellow, meaning he’s a perfect cuddle companion. He also enjoys a nice walk about town, so if you need a little incentive to get outside as the weather turns cooler, Chai is your guy! He’s as comforting as your favorite cozy sweater and would love nothing more this holiday season than a forever home to spend his golden years. Are you feeling like a cup of Chai?"
+   ],
+   "details": {
+    "Breed": "Shepherd",
+    "Sex": "Male",
+    "Weight": "71 lbs (large)",
+    "Est. age": "8 yrs",
+    "Location": "HQ",
+    "Status": "Available",
+    "Cat friendly": "Unknown"
+   },
+   "listing_card_text": "Chai",
+   "meta": {
+    "og_title": "Chai",
+    "description": "Shepherd | Male | 71 lbs (large) | Status: Available. If you’re looking for something to make these cool autumn days even cozier, why not curl up with Chai?  This charming, cream-colored gentleman is quite a bit larger than our other mutts, but that just means that there is more to love!  Some kind of shepherd,..."
+   },
+   "page_text": "All\nAvailable\nMutts\nChai\nMale\n71 lbs (large)\nEst. age: 8 yrs\nLocation: HQ\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/chai-14798\nIf you’re looking for something to make these cool autumn days even cozier, why not curl up with Chai?  This charming, cream-colored gentleman is quite a bit larger than our other mutts, but that just means that there is more to love!  Some kind of shepherd, Chai is quick with a kiss and can be quite mellow, meaning he’s a perfect cuddle companion.  He also enjoys a nice walk about town, so if you need a little incentive to get outside as the weather turns cooler, Chai is your guy!  He’s as comforting as your favorite cozy sweater and would love nothing more this holiday season than a forever home to spend his golden years.  Are you feeling like a cup of Chai?\nHow to Adopt\nDonate",
+   "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116346-100001-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116346-100002-lg.jpg"
+   ],
+   "first_seen": "2026-12-05T00:56:49+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
+   "record_hash": "d851f2a1220c",
+   "photos": [
+    "photos/muttville-chai-14798-1.jpg",
+    "photos/muttville-chai-14798-2.jpg"
+   ]
+  },
+  {
+   "uid": "muttville:kalamata-14771",
+   "source": "muttville",
+   "source_id": "kalamata-14771",
+   "species": "dog",
+   "name": "Kalamata",
+   "url": "https://muttville.org/mutt/kalamata-14771",
+   "sex": "Female",
+   "age_text": "Est. 13 yrs",
+   "age_months": 156,
+   "weight_text": "16 lbs (small)",
+   "weight_lbs": 16.0,
+   "size": "S",
+   "breed": "Poodle/terrier",
+   "location": "Headquarters",
+   "status": "Available",
+   "cat_friendly": "Unknown",
+   "tags": [],
+   "story": [
+    "With a name like Kalamata, you might think this lovely lady is a little bit salty, but that couldn’t be further from the truth! A beautiful poodle princess, Kalamata is a super sweet senior who loves cuddling up with another dog. If you’re trying to spot her at Muttville, look for a bed occupied by two, she’ll be the one with the snowy white curls. She’s a sturdy gal who enjoys a nice walk for a few blocks, so if you were looking for some motivation to get those steps in, Kalamata volunteers to be your fitness buddy! Of course, she can be persuaded to stay at home and have some snacks on the couch, making her the very best kind of fitness buddy. You can’t go wrong with Kalamata!",
+    "Here’s some notes from her foster :",
+    "Kalamata is an easygoing, happy puppy who loves walks, midday snoozes, and snuggling with her person. She’s been happily living in an urban apartment with another dog, and she’s always up for tagging along as your errand partner. Mealtime and belly rubs are her happy place!"
+   ],
+   "details": {
+    "Breed": "Poodle/terrier",
+    "Sex": "Female",
+    "Weight": "16 lbs (small)",
+    "Est. age": "13 yrs",
+    "Location": "Headquarters",
+    "Status": "Available",
+    "Cat friendly": "Unknown"
+   },
+   "listing_card_text": "Kalamata",
+   "meta": {
+    "og_title": "Kalamata",
+    "description": "Poodle/terrier | Female | 16 lbs (small) | Status: Available. With a name like Kalamata, you might think this lovely lady is a little bit salty, but that couldn’t be further from the truth!  A beautiful poodle princess, Kalamata is a super sweet senior who loves cuddling up with another dog.  If you’re trying..."
+   },
+   "page_text": "All\nAvailable\nMutts\nKalamata\nFemale\n16 lbs (small)\nEst. age: 13 yrs\nLocation: Headquarters\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/kalamata-14771\nWith a name like Kalamata, you might think this lovely lady is a little bit salty, but that couldn’t be further from the truth!  A beautiful poodle princess, Kalamata is a super sweet senior who loves cuddling up with another dog.  If you’re trying to spot her at Muttville, look for a bed occupied by two, she’ll be the one with the snowy white curls.  She’s a sturdy gal who enjoys a nice walk for a few blocks, so if you were looking for some motivation to get those steps in, Kalamata volunteers to be your fitness buddy!  Of course, she can be persuaded to stay at home and have some snacks on the couch, making her the very best kind of fitness buddy.  You can’t go wrong with Kalamata!\nHere’s some notes from her foster :\nKalamata is an easygoing, happy puppy who loves walks, midday snoozes, and snuggling with her person. She’s been happily living in an urban apartment with another dog, and she’s always up for tagging along as your errand partner. Mealtime and belly rubs are her happy place!\nHow to Adopt\nDonate",
+   "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100004-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100001-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100002-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100003-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100005-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100006-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100007-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100008-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100009-lg.jpg"
+   ],
+   "first_seen": "2026-12-05T00:56:49+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
+   "record_hash": "6f706faebb2e",
+   "photos": [
+    "photos/muttville-kalamata-14771-1.jpg",
+    "photos/muttville-kalamata-14771-2.jpg",
+    "photos/muttville-kalamata-14771-3.jpg",
+    "photos/muttville-kalamata-14771-4.jpg"
+   ]
+  },
   {
    "uid": "muttville:curry-14805",
    "source": "muttville",
@@ -64,7 +171,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116349-100006-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "71516766dbef",
    "photos": [
     "photos/muttville-curry-14805-1.jpg",
@@ -121,7 +228,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116340-100009-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "3a71bfff8150",
    "photos": [
     "photos/muttville-chaps-14794-1.jpg",
@@ -172,7 +279,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/7/116371-100002-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "7a67c19bd4fc",
    "photos": [
     "photos/muttville-horse-14828-1.jpg",
@@ -241,7 +348,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116307-100020-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "8bec46a0ca19",
    "photos": [
     "photos/muttville-salad-14764-1.jpg",
@@ -293,7 +400,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116341-100003-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "eb76d203fb60",
    "photos": [
     "photos/muttville-madeleine-14802-1.jpg",
@@ -349,7 +456,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/6/116361-100006-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "57ad62c1a8c6",
    "photos": [
     "photos/muttville-spin-move-14820-1.jpg",
@@ -410,7 +517,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/5/116356-100013-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "b9dac9f8eca1",
    "photos": [
     "photos/muttville-basketball-14815-1.jpg",
@@ -474,7 +581,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116339-100010-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "a93ad6d84245",
    "photos": [
     "photos/muttville-sugar-cube-14795-1.jpg",
@@ -526,80 +633,13 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116333-100004-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "c9ec3ec30e87",
    "photos": [
     "photos/muttville-scone-14788-1.jpg",
     "photos/muttville-scone-14788-2.jpg",
     "photos/muttville-scone-14788-3.jpg",
     "photos/muttville-scone-14788-4.jpg"
-   ]
-  },
-  {
-   "uid": "muttville:snow-pea-14764",
-   "source": "muttville",
-   "source_id": "snow-pea-14764",
-   "species": "dog",
-   "name": "Snow Pea",
-   "url": "https://muttville.org/mutt/snow-pea-14764",
-   "sex": "Female",
-   "age_text": "Est. 7 yrs",
-   "age_months": 84,
-   "weight_text": "21 lbs (medium)",
-   "weight_lbs": 21.0,
-   "size": "M",
-   "breed": "Poodle, miniature",
-   "location": "In Foster",
-   "status": "Available",
-   "cat_friendly": "Unknown",
-   "tags": [],
-   "story": [
-    "Snow Pea hasn’t met you (yet), but she thinks you’re really great. She doesn’t know your dog either, but she anticipates a fast friendship. Covered in salt and pepper curls, this youthful senior has a splendid bouffant hairdo and the positivity of your favorite elementary school teacher. She’s mellow and sweet, but also peppy and up for hijinks. If she could talk it would be a lot of “Oh my yes!” and “Bless your heart.” Looking for a bonus grandma with a little spunk and a lot of good vibes? Snow Pea could be your gal.",
-    "Here’s some notes from her foster :",
-    "Snow Pea is a great houseguest! She loves snuggling up to her co-foster, enjoys a short (and sweet) walk, and is excited to snooze the day away in her forever home."
-   ],
-   "details": {
-    "Breed": "Poodle, miniature",
-    "Sex": "Female",
-    "Weight": "21 lbs (medium)",
-    "Est. age": "7 yrs",
-    "Location": "In Foster",
-    "Status": "Available",
-    "Cat friendly": "Unknown"
-   },
-   "listing_card_text": "Snow Pea",
-   "meta": {
-    "og_title": "Snow Pea",
-    "description": "Poodle, miniature | Female | 21 lbs (medium) | Status: Available. Snow Pea hasn’t met you (yet), but she thinks you’re really great. She doesn’t know your dog either, but she anticipates a fast friendship. Covered in salt and pepper curls, this youthful senior has a splendid bouffant hairdo and the positivity..."
-   },
-   "page_text": "All\nAvailable\nMutts\nSnow Pea\nFemale\n21 lbs (medium)\nEst. age: 7 yrs\nLocation: In Foster\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/snow-pea-14764\nSnow Pea hasn’t met you (yet), but she thinks you’re really great. She doesn’t know your dog either, but she anticipates a fast friendship. Covered in salt and pepper curls, this youthful senior has a splendid bouffant hairdo and the positivity of your favorite elementary school teacher. She’s mellow and sweet, but also peppy and up for hijinks. If she could talk it would be a lot of “Oh my yes!” and “Bless your heart.” Looking for a bonus grandma with a little spunk and a lot of good vibes? Snow Pea could be your gal.\nHere’s some notes from her foster :\nSnow Pea is a great houseguest! She loves snuggling up to her co-foster, enjoys a short (and sweet) walk, and is excited to snooze the day away in her forever home.\nHow to Adopt\nDonate",
-   "photo_urls": [
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116308-100008-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116308-100004-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116308-100001-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116308-100002-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116308-100003-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116308-100005-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116308-100006-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116308-100007-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116308-100009-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116308-100010-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116308-100011-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116308-100012-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116308-100013-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116308-100014-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116308-100015-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116308-100016-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116308-100017-lg.jpg"
-   ],
-   "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
-   "record_hash": "9263c3253d21",
-   "photos": [
-    "photos/muttville-snow-pea-14764-1.jpg",
-    "photos/muttville-snow-pea-14764-2.jpg",
-    "photos/muttville-snow-pea-14764-3.jpg",
-    "photos/muttville-snow-pea-14764-4.jpg"
    ]
   },
   {
@@ -650,7 +690,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116338-100009-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "9be040ecdc56",
    "photos": [
     "photos/muttville-honey-14803-1.jpg",
@@ -711,7 +751,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/6/116360-100013-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "5ca00b1e0849",
    "photos": [
     "photos/muttville-alley-oop-14817-1.jpg",
@@ -764,7 +804,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116325-100002-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "5e6fb982891e",
    "photos": [
     "photos/muttville-paisley-14782-1.jpg",
@@ -826,7 +866,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116343-100011-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "146fea21b7da",
    "photos": [
     "photos/muttville-oolong-14800-1.jpg",
@@ -883,7 +923,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116336-100009-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "09162fd4a54e",
    "photos": [
     "photos/muttville-shortbread-14793-1.jpg",
@@ -957,74 +997,13 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116335-100029-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "4e7acbcc4121",
    "photos": [
     "photos/muttville-earl-grey-14791-1.jpg",
     "photos/muttville-earl-grey-14791-2.jpg",
     "photos/muttville-earl-grey-14791-3.jpg",
     "photos/muttville-earl-grey-14791-4.jpg"
-   ]
-  },
-  {
-   "uid": "muttville:biscotti-14790",
-   "source": "muttville",
-   "source_id": "biscotti-14790",
-   "species": "dog",
-   "name": "Biscotti",
-   "url": "https://muttville.org/mutt/biscotti-14790",
-   "sex": "Female",
-   "age_text": "Est. 7 yrs",
-   "age_months": 84,
-   "weight_text": "10 lbs (small)",
-   "weight_lbs": 10.0,
-   "size": "S",
-   "breed": "Terrier, cairn",
-   "location": "In Foster",
-   "status": "Available",
-   "cat_friendly": "Unknown",
-   "tags": [],
-   "story": [
-    "Has something been missing from your daily cup of coffee or tea? Are you looking for something to take your daily cuppa to the next level? Why not try a sweet and tasty treat like Biscotti? A well-mannered black and tan Cairn terrier, Biscotti is a classy lady sporting a pink gingham harness and the politeness of an etiquette master. Biscotti takes treats very gently (she does most things gently) and can often be found curled up on a couch or cozy bed for a snooze. Biscotti is just the perfect gal – we don’t have enough good things to say about this marvelous mutt. Very few things couldn’t be improved with a Biscotti in your cup (or in your lap!), so why not bring some Biscotti to your life?",
-    "Here’s some notes from her foster :",
-    "Biscotti might only have three legs, but she bounces around like a champ. She loves tummy rubs, mealtimes, cheese, and being with her human. Biscotti greets other dogs with a friendly sniff and enjoys getting petted by the people she meets. She has the happiest tail and a sweet personality to go with it. We’ve only been together for a couple of days, but I can already tell how special she is."
-   ],
-   "details": {
-    "Breed": "Terrier, cairn",
-    "Sex": "Female",
-    "Weight": "10 lbs (small)",
-    "Est. age": "7 yrs",
-    "Location": "In Foster",
-    "Status": "Available",
-    "Cat friendly": "Unknown"
-   },
-   "listing_card_text": "Biscotti",
-   "meta": {
-    "og_title": "Biscotti",
-    "description": "Terrier, cairn | Female | 10 lbs (small) | Status: Available. Has something been missing from your daily cup of coffee or tea?  Are you looking for something to take your daily cuppa to the next level?  Why not try a sweet and tasty treat like Biscotti?  A well-mannered black and tan Cairn terrier, Biscotti is..."
-   },
-   "page_text": "All\nAvailable\nMutts\nBiscotti\nFemale\n10 lbs (small)\nEst. age: 7 yrs\nLocation: In Foster\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/biscotti-14790\nHas something been missing from your daily cup of coffee or tea?  Are you looking for something to take your daily cuppa to the next level?  Why not try a sweet and tasty treat like Biscotti?  A well-mannered black and tan Cairn terrier, Biscotti is a classy lady sporting a pink gingham harness and the politeness of an etiquette master.  Biscotti takes treats very gently (she does most things gently) and can often be found curled up on a couch or cozy bed for a snooze.  Biscotti is just the perfect gal – we don’t have enough good things to say about this marvelous mutt.  Very few things couldn’t be improved with a Biscotti in your cup (or in your lap!), so why not bring some Biscotti to your life?\nHere’s some notes from her foster :\nBiscotti might only have three legs, but she bounces around like a champ. She loves tummy rubs, mealtimes, cheese, and being with her human. Biscotti greets other dogs with a friendly sniff and enjoys getting petted by the people she meets. She has the happiest tail and a sweet personality to go with it. We’ve only been together for a couple of days, but I can already tell how special she is.\nHow to Adopt\nDonate",
-   "photo_urls": [
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116330-100013-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116330-100005-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116330-100007-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116330-100001-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116330-100002-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116330-100004-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116330-100006-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116330-100008-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116330-100009-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116330-100010-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116330-100012-lg.jpg"
-   ],
-   "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
-   "record_hash": "a04ff56d4388",
-   "photos": [
-    "photos/muttville-biscotti-14790-1.jpg",
-    "photos/muttville-biscotti-14790-2.jpg",
-    "photos/muttville-biscotti-14790-3.jpg",
-    "photos/muttville-biscotti-14790-4.jpg"
    ]
   },
   {
@@ -1094,7 +1073,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116318-100023-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "1cf513889063",
    "photos": [
     "photos/muttville-carrot-14774-1.jpg",
@@ -1151,74 +1130,13 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/5/116259-100008-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "43d0004dc96a",
    "photos": [
     "photos/muttville-peppercorn-14719-1.jpg",
     "photos/muttville-peppercorn-14719-2.jpg",
     "photos/muttville-peppercorn-14719-3.jpg",
     "photos/muttville-peppercorn-14719-4.jpg"
-   ]
-  },
-  {
-   "uid": "muttville:dunk-14757",
-   "source": "muttville",
-   "source_id": "dunk-14757",
-   "species": "dog",
-   "name": "Dunk",
-   "url": "https://muttville.org/mutt/dunk-14757",
-   "sex": "Male",
-   "age_text": "Est. 10 yrs",
-   "age_months": 120,
-   "weight_text": "13 lbs (small)",
-   "weight_lbs": 13.0,
-   "size": "S",
-   "breed": "Chihuahua, short coat",
-   "location": "HQ",
-   "status": "Available",
-   "cat_friendly": "Yes",
-   "tags": [],
-   "story": [
-    "Dunk is a little cream-colored Chihuahua with a whole lot of game! This round little guy has a big personality, a smile that never seems to leave his face, and a tongue that’s almost always hanging out. He’s a bit of a lovable goofball and a total social butterfly who’s happy to make friends wherever he goes. Dunk may not be the tallest player on the court, but he’s got plenty of heart and knows how to win over a crowd. Consider this little guy your newest MVP!",
-    "Here’s some notes from his foster :",
-    "Dunk loves his people and will happily follow you from room to room just to keep you company. He loves sleeping right next to you (though he’s also completely fine snoozing in his own bed nearby) and might give you a cute little “bork” if you sit too far away!",
-    "Aside from asking for closer cuddles, Dunk rarely barks and sleeps peacefully through the night. He’s polite, friendly, and completely nonchalant around other dogs. Dunk enjoys his meals at a nice, steady pace and loves a good afternoon nap in every comfy sleeping position imaginable."
-   ],
-   "details": {
-    "Breed": "Chihuahua, short coat",
-    "Sex": "Male",
-    "Weight": "13 lbs (small)",
-    "Est. age": "10 yrs",
-    "Location": "HQ",
-    "Status": "Available",
-    "Cat friendly": "Yes"
-   },
-   "listing_card_text": "Dunk",
-   "meta": {
-    "og_title": "Dunk",
-    "description": "Chihuahua, short coat | Male | 13 lbs (small) | Status: Available. Dunk is a little cream-colored Chihuahua with a whole lot of game! This round little guy has a big personality, a smile that never seems to leave his face, and a tongue that’s almost always hanging out. He’s a bit of a lovable goofball and a..."
-   },
-   "page_text": "All\nAvailable\nMutts\nDunk\nMale\n13 lbs (small)\nEst. age: 10 yrs\nLocation: HQ\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/dunk-14757\nDunk is a little cream-colored Chihuahua with a whole lot of game! This round little guy has a big personality, a smile that never seems to leave his face, and a tongue that’s almost always hanging out. He’s a bit of a lovable goofball and a total social butterfly who’s happy to make friends wherever he goes. Dunk may not be the tallest player on the court, but he’s got plenty of heart and knows how to win over a crowd. Consider this little guy your newest MVP!\nHere’s some notes from his foster :\nDunk loves his people and will happily follow you from room to room just to keep you company. He loves sleeping right next to you (though he’s also completely fine snoozing in his own bed nearby) and might give you a cute little “bork” if you sit too far away!\nAside from asking for closer cuddles, Dunk rarely barks and sleeps peacefully through the night. He’s polite, friendly, and completely nonchalant around other dogs. Dunk enjoys his meals at a nice, steady pace and loves a good afternoon nap in every comfy sleeping position imaginable.\nHow to Adopt\nDonate",
-   "photo_urls": [
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116299-100009-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116299-100003-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116299-100002-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116299-100001-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116299-100004-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116299-100005-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116299-100006-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116299-100007-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116299-100008-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116299-100010-lg.jpg"
-   ],
-   "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
-   "record_hash": "aa1c0222fe1e",
-   "photos": [
-    "photos/muttville-dunk-14757-1.jpg",
-    "photos/muttville-dunk-14757-2.jpg",
-    "photos/muttville-dunk-14757-3.jpg",
-    "photos/muttville-dunk-14757-4.jpg"
    ]
   },
   {
@@ -1279,7 +1197,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/5/7/115571-100032-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "0202d8b4963c",
    "photos": [
     "photos/muttville-oxalis-14080-1.jpg",
@@ -1343,7 +1261,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116235-100012-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "dc9fece488f7",
    "photos": [
     "photos/muttville-bianca-14691-1.jpg",
@@ -1394,7 +1312,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/7/116277-100001-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "d17a00ffb2b0",
    "photos": [
     "photos/muttville-shakeys-14734-1.jpg"
@@ -1463,7 +1381,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116239-100017-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "704925515f7a",
    "photos": [
     "photos/muttville-basil-14693-1.jpg",
@@ -1522,77 +1440,21 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/4/116240-100007-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/4/116240-100008-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/4/116240-100009-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/4/116240-100010-lg.jpg"
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/4/116240-100010-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/4/116240-100011-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/4/116240-100012-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/4/116240-100013-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/4/116240-100014-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/4/116240-100015-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
-   "record_hash": "d0f0451a3ccb",
+   "last_seen": "2026-12-05T00:56:49+00:00",
+   "record_hash": "15bb02da0b25",
    "photos": [
     "photos/muttville-cheesy-14696-1.jpg",
     "photos/muttville-cheesy-14696-2.jpg",
     "photos/muttville-cheesy-14696-3.jpg",
     "photos/muttville-cheesy-14696-4.jpg"
-   ]
-  },
-  {
-   "uid": "muttville:avocado-14773",
-   "source": "muttville",
-   "source_id": "avocado-14773",
-   "species": "dog",
-   "name": "Avocado",
-   "url": "https://muttville.org/mutt/avocado-14773",
-   "sex": "Male",
-   "age_text": "Est. 10 yrs",
-   "age_months": 120,
-   "weight_text": "17 lbs (small)",
-   "weight_lbs": 17.0,
-   "size": "S",
-   "breed": "Terrier, jack russell",
-   "location": "Headquarters",
-   "status": "Available",
-   "cat_friendly": "Unknown",
-   "tags": [],
-   "story": [
-    "We say that looks aren’t everything but will admit that Avocado, a trim little Jack Russell lad, is perhaps the handsomest little scruff truffle we’ve ever met. This, among other things, of course. For instance, he’s a charming extrovert who loves people, gets along well with dogs, digs a walk, and climbs stairs. He’s clearly intelligent – probably wouldn’t mind a BritBox subscription if you can swing it – and very affectionate. Looking for a crush-worthy companion with enviable eyebrows who will get your jokes? He’s here!",
-    "Here’s some notes from his foster :",
-    "He’s so smart and sweet, we really enjoyed having him at home with us. He rode well in the car. He was very curious and loved looking out the window. I have two kids, ages 12 and 14, and he was great with them. He loved lying on the couch and snuggling. As soon as they got up in the morning, He would bring them toys.",
-    "He would wag his tail whenever it was time to go for a walk. He’s a slow walker but surprisingly fast when it comes to running after balls and toys. He is potty trained. We take him out frequently and he will do his business in the front as well as the backyard."
-   ],
-   "details": {
-    "Breed": "Terrier, jack russell",
-    "Sex": "Male",
-    "Weight": "17 lbs (small)",
-    "Est. age": "10 yrs",
-    "Location": "Headquarters",
-    "Status": "Available",
-    "Cat friendly": "Unknown"
-   },
-   "listing_card_text": "Avocado",
-   "meta": {
-    "og_title": "Avocado",
-    "description": "Terrier, jack russell | Male | 17 lbs (small) | Status: Available. We say that looks aren’t everything but will admit that Avocado, a trim little Jack Russell lad, is perhaps the handsomest little scruff truffle we’ve ever met. This, among other things, of course. For instance, he’s a charming extrovert who..."
-   },
-   "page_text": "All\nAvailable\nMutts\nAvocado\nMale\n17 lbs (small)\nEst. age: 10 yrs\nLocation: Headquarters\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/avocado-14773\nWe say that looks aren’t everything but will admit that Avocado, a trim little Jack Russell lad, is perhaps the handsomest little scruff truffle we’ve ever met. This, among other things, of course. For instance, he’s a charming extrovert who loves people, gets along well with dogs, digs a walk, and climbs stairs.  He’s clearly intelligent – probably wouldn’t mind a BritBox subscription if you can swing it – and very affectionate. Looking for a crush-worthy companion with enviable eyebrows who will get your jokes? He’s here!\nHere’s some notes from his foster :\nHe’s so smart and sweet, we really enjoyed having him at home with us. He rode well in the car. He was very curious and loved looking out the window. I have two kids, ages 12 and 14, and he was great with them. He loved lying on the couch and snuggling. As soon as they got up in the morning, He would bring them toys.\nHe would wag his tail whenever it was time to go for a walk. He’s a slow walker but surprisingly fast when it comes to running after balls and toys. He is potty trained. We take him out frequently and he will do his business in the front as well as the backyard.\nHow to Adopt\nDonate",
-   "photo_urls": [
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116315-100010-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116315-100001-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116315-100002-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116315-100003-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116315-100004-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116315-100005-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116315-100006-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116315-100007-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116315-100008-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116315-100009-lg.jpg"
-   ],
-   "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
-   "record_hash": "e9d326e5edb2",
-   "photos": [
-    "photos/muttville-avocado-14773-1.jpg",
-    "photos/muttville-avocado-14773-2.jpg",
-    "photos/muttville-avocado-14773-3.jpg",
-    "photos/muttville-avocado-14773-4.jpg"
    ]
   },
   {
@@ -1651,90 +1513,13 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/8/116185-100014-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "6b3ee8dba344",
    "photos": [
     "photos/muttville-bones-14636-1.jpg",
     "photos/muttville-bones-14636-2.jpg",
     "photos/muttville-bones-14636-3.jpg",
     "photos/muttville-bones-14636-4.jpg"
-   ]
-  },
-  {
-   "uid": "muttville:alma-14686",
-   "source": "muttville",
-   "source_id": "alma-14686",
-   "species": "dog",
-   "name": "Alma",
-   "url": "https://muttville.org/mutt/alma-14686",
-   "sex": "Female",
-   "age_text": "Est. 12 yrs",
-   "age_months": 144,
-   "weight_text": "6 lbs (small)",
-   "weight_lbs": 6.0,
-   "size": "S",
-   "breed": "Chihuahua, short coat",
-   "location": "HQ",
-   "status": "",
-   "cat_friendly": "Yes",
-   "tags": [
-    "Hospice"
-   ],
-   "story": [
-    "One look at Alma and you can tell her soul is an old one. This tiny, grey-muzzled girl carries centuries of wisdom in those giant ears, and that little wink of an eye only adds to her mysterious charm. Pull up a chair and let Alma share her secrets—preferably while she’s curled up in your lap.",
-    "Here’s some notes from her foster :",
-    "Alma truly lives up to her name. She has the sweetest, gentlest soul. Because she is blind and mostly deaf, she experiences the world entirely through her nose. My favorite thing is watching her tilt her head up to sniff the air when food is nearby, followed by her signature full-body \"\"reset shake\"\" that ripples from her ears all the way to the tip of her tail.",
-    "Since she can’t see or hear you coming, a gentle tap is all it takes to let her know it’s time to be picked up—and she’ll happily give a little hop right into your hands. She loves riding around in a sling and being carried out to the nearest patch of grass to investigate all the best smells. While she isn’t much of a lap dog or a big cuddler, she loves curling up in a cozy spot right beside you for good ear and neck scratches. Not surprisingly, her snoring is adorable.",
-    "If you are looking for an easygoing, pocket-sized sidekick to bring along on daily outings, Alma is your girl. Her quiet, steady presence and sweet little face will win you over in seconds."
-   ],
-   "details": {
-    "Breed": "Chihuahua, short coat",
-    "Sex": "Female",
-    "Weight": "6 lbs (small)",
-    "Est. age": "12 yrs",
-    "Location": "HQ",
-    "Status": "",
-    "Notes": "Available for; hospice adoption",
-    "Cat friendly": "Yes",
-    "Program": "Hospice"
-   },
-   "listing_card_text": "Alma Hospice",
-   "meta": {
-    "og_title": "Alma",
-    "description": "Chihuahua, short coat | Female | 6 lbs (small) | Status: Available for <a href='/hospice'>hospice adoption</a>. One look at Alma and you can tell her soul is an old one. This tiny, grey-muzzled girl carries centuries of wisdom in those giant ears, and that little wink of an eye only adds to her mysterious..."
-   },
-   "page_text": "All\nAvailable\nMutts\nAlma\nFemale\n6 lbs (small)\nEst. age: 12 yrs\nLocation: HQ\nStatus:\nAvailable for\nhospice adoption\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/alma-14686\nOne look at Alma and you can tell her soul is an old one. This tiny, grey-muzzled girl carries centuries of wisdom in those giant ears, and that little wink of an eye only adds to her mysterious charm. Pull up a chair and let Alma share her secrets—preferably while she’s curled up in your lap.\nHere’s some notes from her foster :\nAlma truly lives up to her name. She has the sweetest, gentlest soul. Because she is blind and mostly deaf, she experiences the world entirely through her nose. My favorite thing is watching her tilt her head up to sniff the air when food is nearby, followed by her signature full-body \"\"reset shake\"\" that ripples from her ears all the way to the tip of her tail.\nSince she can’t see or hear you coming, a gentle tap is all it takes to let her know it’s time to be picked up—and she’ll happily give a little hop right into your hands. She loves riding around in a sling and being carried out to the nearest patch of grass to investigate all the best smells. While she isn’t much of a lap dog or a big cuddler, she loves curling up in a cozy spot right beside you for good ear and neck scratches. Not surprisingly, her snoring is adorable.\nIf you are looking for an easygoing, pocket-sized sidekick to bring along on daily outings, Alma is your girl. Her quiet, steady presence and sweet little face will win you over in seconds.\nHow to Adopt\nDonate",
-   "photo_urls": [
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100010-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100001-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100002-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100005-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100007-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100008-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100009-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100011-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100012-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100015-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100016-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100017-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100018-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100019-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100020-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100021-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100022-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100023-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100024-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100025-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/2/116225-100026-lg.jpg"
-   ],
-   "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
-   "record_hash": "353a648c0448",
-   "photos": [
-    "photos/muttville-alma-14686-1.jpg",
-    "photos/muttville-alma-14686-2.jpg",
-    "photos/muttville-alma-14686-3.jpg",
-    "photos/muttville-alma-14686-4.jpg"
    ]
   },
   {
@@ -1792,7 +1577,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116231-100014-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "50c5914226f7",
    "photos": [
     "photos/muttville-bonito-14687-1.jpg",
@@ -1873,7 +1658,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/0/5/116056-100018-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "43f8e124b3f1",
    "photos": [
     "photos/muttville-stacey-q-14513-1.jpg",
@@ -1929,7 +1714,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/4/116243-100010-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "d032b6f5c496",
    "photos": [
     "photos/muttville-stuffed-crust-14694-1.jpg",
@@ -1997,7 +1782,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/0/9/116091-100021-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "eaa39f621378",
    "photos": [
     "photos/muttville-mickey-14547-1.jpg",
@@ -2064,7 +1849,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/5/116158-100016-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "fcdcc473f0a8",
    "photos": [
     "photos/muttville-pocus-14613-1.jpg",
@@ -2126,7 +1911,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116291-100017-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "6e5495fcc7af",
    "photos": [
     "photos/muttville-wedge-14746-1.jpg",
@@ -2194,7 +1979,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/8/116287-100016-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "e19e1fa4f645",
    "photos": [
     "photos/muttville-sicilian-14741-1.jpg",
@@ -2255,7 +2040,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100009-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "12b0cc4dfede",
    "photos": [
     "photos/muttville-jinx-14655-1.jpg",
@@ -2321,7 +2106,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/5/116257-100013-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "aca66cf63dd5",
    "photos": [
     "photos/muttville-extra-sauce-14718-1.jpg",
@@ -2395,7 +2180,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/8/4/115849-100025-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "3f4d929a575a",
    "photos": [
     "photos/muttville-raj-mathai-14321-1.jpg",
@@ -2418,7 +2203,7 @@
    "weight_lbs": 41.0,
    "size": "M",
    "breed": "Poodle/terrier, jack russell",
-   "location": "In Foster",
+   "location": "HQ",
    "status": "",
    "cat_friendly": "Yes",
    "tags": [
@@ -2438,7 +2223,7 @@
     "Sex": "Male",
     "Weight": "41 lbs (medium)",
     "Est. age": "15 yrs",
-    "Location": "In Foster",
+    "Location": "HQ",
     "Status": "",
     "Notes": "Available for; hospice adoption",
     "Cat friendly": "Yes",
@@ -2449,7 +2234,7 @@
     "og_title": "Bryan",
     "description": "Poodle/terrier, jack russell | Male | 41 lbs (medium) | Status: Available for <a href='/hospice'>hospice adoption</a>. Meet Bryan, the teddy bear of your Halloween dreams! This fluffy older gentleman is as handsome as they come, with a heart just as big as his cuddly appearance. Bryan is a sweet, easygoing old..."
    },
-   "page_text": "All\nAvailable\nMutts\nBryan\nMale\n41 lbs (medium)\nEst. age: 15 yrs\nLocation: In Foster\nStatus:\nAvailable for\nhospice adoption\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/bryan-14657\nMeet Bryan, the teddy bear of your Halloween dreams! This fluffy older gentleman is as handsome as they come, with a heart just as big as his cuddly appearance. Bryan is a sweet, easygoing old soul who takes life in stride and gets along wonderfully with other dogs. He’s not one to get worked up over the little things; he’s got his own pace and a whole lot of goodness to share. Bryan may need a little help finding his way around, but that doesn’t stop this distinguished teddy bear from enjoying life to the fullest. He’s proof that the best treats come in extra fluffy, teddy bear packages!\nHere’s some notes from his foster :\nThis gentleman has two moods—> :D and :|\nBryan, an aloof teddy bear who doesn’t quite realize how big he is, can never deny a warm lap!\nBryan is quite the curious boy and enjoys the occasional exploring but his old man legs do not share the same sense of adventure and cannot tolerate long walks. He is willing to compromise and let you carry him or take him on car/stroller rides!\nWhile he is a good boy and an absolute sweetheart, he does get into antics! Never, and I mean never, let him see you throw chicken away, he will be all over that trash can like white on rice no matter how many times you tell him there’s nothing there.\nBryan is just a dopey rascal who needs someone with a soft heart to support him and love him as he is during his golden years!\nHow to Adopt\nDonate",
+   "page_text": "All\nAvailable\nMutts\nBryan\nMale\n41 lbs (medium)\nEst. age: 15 yrs\nLocation: HQ\nStatus:\nAvailable for\nhospice adoption\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/bryan-14657\nMeet Bryan, the teddy bear of your Halloween dreams! This fluffy older gentleman is as handsome as they come, with a heart just as big as his cuddly appearance. Bryan is a sweet, easygoing old soul who takes life in stride and gets along wonderfully with other dogs. He’s not one to get worked up over the little things; he’s got his own pace and a whole lot of goodness to share. Bryan may need a little help finding his way around, but that doesn’t stop this distinguished teddy bear from enjoying life to the fullest. He’s proof that the best treats come in extra fluffy, teddy bear packages!\nHere’s some notes from his foster :\nThis gentleman has two moods—> :D and :|\nBryan, an aloof teddy bear who doesn’t quite realize how big he is, can never deny a warm lap!\nBryan is quite the curious boy and enjoys the occasional exploring but his old man legs do not share the same sense of adventure and cannot tolerate long walks. He is willing to compromise and let you carry him or take him on car/stroller rides!\nWhile he is a good boy and an absolute sweetheart, he does get into antics! Never, and I mean never, let him see you throw chicken away, he will be all over that trash can like white on rice no matter how many times you tell him there’s nothing there.\nBryan is just a dopey rascal who needs someone with a soft heart to support him and love him as he is during his golden years!\nHow to Adopt\nDonate",
    "photo_urls": [
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100007-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100004-lg.jpg",
@@ -2506,79 +2291,31 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100053-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100054-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100055-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100056-lg.jpg"
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100056-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100057-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100058-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100059-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100060-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100061-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100062-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100063-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100064-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100065-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100066-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100067-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100068-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100069-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100070-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/9/116199-100071-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
-   "record_hash": "a37bfb1e7c62",
+   "last_seen": "2026-12-05T00:56:49+00:00",
+   "record_hash": "061f966481dd",
    "photos": [
     "photos/muttville-bryan-14657-1.jpg",
     "photos/muttville-bryan-14657-2.jpg",
     "photos/muttville-bryan-14657-3.jpg",
     "photos/muttville-bryan-14657-4.jpg"
-   ]
-  },
-  {
-   "uid": "muttville:valkyrie-14752",
-   "source": "muttville",
-   "source_id": "valkyrie-14752",
-   "species": "dog",
-   "name": "Valkyrie",
-   "url": "https://muttville.org/mutt/valkyrie-14752",
-   "sex": "Female",
-   "age_text": "Est. 9 yrs",
-   "age_months": 108,
-   "weight_text": "13 lbs (small)",
-   "weight_lbs": 13.0,
-   "size": "S",
-   "breed": "Pomeranian",
-   "location": "In Foster",
-   "status": "Available",
-   "cat_friendly": "Yes",
-   "tags": [],
-   "story": [
-    "Nothing will make you feel more like a champion than a golden Pomeranian named after a Valkyrie, and this beautiful lady knows that she’s a prize! A spunky senior, Valkyrie has tons of energy and loves surveying her kingdom; while she doesn’t do it from a flying horse, she can cover a lot of ground with her tiny legs. A very friendly gal, Valkyrie regularly walks right up and introduces herself to new people, so she’s sure to be a conversation starter when you take her out on walks. She’ll be a benefit for both your fitness and your social life, in addition to filling your home with love and happiness. What more could you ask for? Come meet Valkyrie and feel like a winner!",
-    "Here’s some notes from her foster :",
-    "The only vocalization I’ve heard from Valkyrie is the cooing sound she makes when she’s near the human that makes her happiest and that is a wonderful thing! As her human foster dad, the only way I can describe it is probably very close to how a beloved baby bird communicates to its mama and or daddy. I talk to Valkerie all the time and it’s super rewarding when she talks back to me and shows me her love",
-    "Valkyrie would love to share this experience with her forever person!"
-   ],
-   "details": {
-    "Breed": "Pomeranian",
-    "Sex": "Female",
-    "Weight": "13 lbs (small)",
-    "Est. age": "9 yrs",
-    "Location": "In Foster",
-    "Status": "Available",
-    "Cat friendly": "Yes"
-   },
-   "listing_card_text": "Valkyrie",
-   "meta": {
-    "og_title": "Valkyrie",
-    "description": "Pomeranian | Female | 13 lbs (small) | Status: Available. Nothing will make you feel more like a champion than a golden Pomeranian named after a Valkyrie, and this beautiful lady knows that she’s a prize!  A spunky senior, Valkyrie has tons of energy and loves surveying her kingdom; while she doesn’t do it from..."
-   },
-   "page_text": "All\nAvailable\nMutts\nValkyrie\nFemale\n13 lbs (small)\nEst. age: 9 yrs\nLocation: In Foster\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/valkyrie-14752\nNothing will make you feel more like a champion than a golden Pomeranian named after a Valkyrie, and this beautiful lady knows that she’s a prize!  A spunky senior, Valkyrie has tons of energy and loves surveying her kingdom; while she doesn’t do it from a flying horse, she can cover a lot of ground with her tiny legs.  A very friendly gal, Valkyrie regularly walks right up and introduces herself to new people, so she’s sure to be a conversation starter when you take her out on walks.  She’ll be a benefit for both your fitness and your social life, in addition to filling your home with love and happiness.  What more could you ask for?  Come meet Valkyrie and feel like a winner!\nHere’s some notes from her foster :\nThe only vocalization I’ve heard from Valkyrie is the cooing sound she makes when she’s near the human that makes her happiest and that is a wonderful thing!  As her human foster dad, the only way I can describe it is probably very close to how a beloved baby bird communicates to its mama and or daddy.  I talk to Valkerie all the time and it’s super rewarding when she talks back to me and shows me her love\nValkyrie would love to share this experience with her forever person!\nHow to Adopt\nDonate",
-   "photo_urls": [
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116297-100008-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116297-100007-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116297-100001-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116297-100002-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116297-100003-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116297-100004-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116297-100005-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116297-100006-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116297-100009-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116297-100011-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116297-100012-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116297-100013-lg.jpg"
-   ],
-   "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
-   "record_hash": "a809bc7a9e52",
-   "photos": [
-    "photos/muttville-valkyrie-14752-1.jpg",
-    "photos/muttville-valkyrie-14752-2.jpg",
-    "photos/muttville-valkyrie-14752-3.jpg",
-    "photos/muttville-valkyrie-14752-4.jpg"
    ]
   },
   {
@@ -2635,7 +2372,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116311-100011-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "d88a8fc6695f",
    "photos": [
     "photos/muttville-crouton-14767-1.jpg",
@@ -2697,7 +2434,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/5/116152-100016-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "8f1973341dfe",
    "photos": [
     "photos/muttville-fester-14605-1.jpg",
@@ -2781,7 +2518,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/3/116136-100030-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "8400bcfbd62d",
    "photos": [
     "photos/muttville-nightfall-14594-1.jpg",
@@ -2852,7 +2589,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/8/116285-100025-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "72a3642e3463",
    "photos": [
     "photos/muttville-parmesan-14743-1.jpg",
@@ -2923,7 +2660,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/7/115972-100014-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "1afd7274ac8f",
    "photos": [
     "photos/muttville-high-heels-14433-1.jpg",
@@ -2983,7 +2720,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116309-100012-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "635e89b5534c",
    "photos": [
     "photos/muttville-mixt-14765-1.jpg",
@@ -3060,7 +2797,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116293-100025-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "db715bf9426e",
    "photos": [
     "photos/muttville-golden-state-14749-1.jpg",
@@ -3140,7 +2877,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/2/8/115289-100030-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "5c6564d2e9df",
    "photos": [
     "photos/muttville-chuck-13845-1.jpg",
@@ -3199,7 +2936,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/9/116292-100012-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "33f91c61b645",
    "photos": [
     "photos/muttville-gabby-williams-14750-1.jpg",
@@ -3269,7 +3006,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116236-100028-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "a0525a62c901",
    "photos": [
     "photos/muttville-zesty-14692-1.jpg",
@@ -3320,171 +3057,12 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116303-100003-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "58dd7d55c064",
    "photos": [
     "photos/muttville-all-star-14754-1.jpg",
     "photos/muttville-all-star-14754-2.jpg",
     "photos/muttville-all-star-14754-3.jpg"
-   ]
-  },
-  {
-   "uid": "muttville:cielo-14688",
-   "source": "muttville",
-   "source_id": "cielo-14688",
-   "species": "dog",
-   "name": "Cielo",
-   "url": "https://muttville.org/mutt/cielo-14688",
-   "sex": "Male",
-   "age_text": "Est. 10 yrs",
-   "age_months": 120,
-   "weight_text": "15 lbs (small)",
-   "weight_lbs": 15.0,
-   "size": "S",
-   "breed": "Terrier/shih tzu",
-   "location": "HQ",
-   "status": "Available",
-   "cat_friendly": "Yes",
-   "tags": [],
-   "story": [
-    "Looking like nothing so much as the canine embodiment of cookies and cream ice cream, Cielo is an affable shih tzu terrier mix who has wandered into Muttville looking for his forever family. He’s a peppy little pup who enjoys a good trot around the neighborhood, and he has excellent manners when taking treats. A companionable fellow, Cielo gets along well with the other mutts, and he’s been capturing hearts left and right with his puppy dog eyes! With the wiry hair of a terrier, all of Cielo’s hair days are good hair days – since he always looks like he woke up from a nap, he figures he should take quite a few, just for appearance’s sake. If you’d like him to be your Cielo, come meet him today!",
-    "Here’s some notes from his foster :",
-    "Cielo is quiet and gentle, but when it comes to food, the little guy has a voracious appetite! He loves to eat and will sniff for hours to find a morsel on the ground in the kitchen. He loves to nap in a doggy bed, and roll around! He’s great to bring along to other places because he won’t bark or do much at all – unless he smells a treat.",
-    "He is very mellow and loves to cozy in his bed. He sleeps well at night up to 10 hours! He doesn’t mind being in the car. He is a good eater. When we take walks which he loves) 3 times a day, he does his business without a problem.",
-    "He is a wonderful dog. Although a little nervous at first, as soon as he got settled into my place, he became very relaxed and comfortable. He has a lot of energy and yet can sleep very soundly. He rests during the day and actually sleeps through the night from 9 PM to 8 AM when I have to wake him up! He does his business outside.",
-    "He loves other dogs and when I bring him on a walk, his tail goes crazy whenever he sees and other small dog. He’s only frustrated because he still has his cone on and tries to get it off. I think once the cone is gone, he will definitely be super friendly to people and to any small dog. He is really a joy, and I hope he finds a wonderful deserving home."
-   ],
-   "details": {
-    "Breed": "Terrier/shih tzu",
-    "Sex": "Male",
-    "Weight": "15 lbs (small)",
-    "Est. age": "10 yrs",
-    "Location": "HQ",
-    "Status": "Available",
-    "Cat friendly": "Yes"
-   },
-   "listing_card_text": "Cielo",
-   "meta": {
-    "og_title": "Cielo",
-    "description": "Terrier/shih tzu | Male | 15 lbs (small) | Status: Available. Looking like nothing so much as the canine embodiment of cookies and cream ice cream, Cielo is an affable shih tzu terrier mix who has wandered into Muttville looking for his forever family.  He’s a peppy little pup who enjoys a good trot around the..."
-   },
-   "page_text": "All\nAvailable\nMutts\nCielo\nMale\n15 lbs (small)\nEst. age: 10 yrs\nLocation: HQ\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/cielo-14688\nLooking like nothing so much as the canine embodiment of cookies and cream ice cream, Cielo is an affable shih tzu terrier mix who has wandered into Muttville looking for his forever family.  He’s a peppy little pup who enjoys a good trot around the neighborhood, and he has excellent manners when taking treats.  A companionable fellow, Cielo gets along well with the other mutts, and he’s been capturing hearts left and right with his puppy dog eyes!  With the wiry hair of a terrier, all of Cielo’s hair days are good hair days – since he always looks like he woke up from a nap, he figures he should take quite a few, just for appearance’s sake.  If you’d like him to be your Cielo, come meet him today!\nHere’s some notes from his foster :\nCielo is quiet and gentle, but when it comes to food, the little guy has a voracious appetite! He loves to eat and will sniff for hours to find a morsel on the ground in the kitchen. He loves to nap in a doggy bed, and roll around! He’s great to bring along to other places because he won’t bark or do much at all – unless he smells a treat.\nHe is very mellow and loves to cozy in his bed. He sleeps well at night up to 10 hours! He doesn’t mind being in the car. He is a good eater. When we take walks which he loves) 3 times a day, he does his business without a problem.\nHe is a wonderful dog. Although a little nervous at first, as soon as he got settled into my place, he became very relaxed and comfortable. He has a lot of energy and yet can sleep very soundly. He rests during the day and actually sleeps through the night from 9 PM to 8 AM when I have to wake him up! He does his business outside.\nHe loves other dogs and when I bring him on a walk, his tail goes crazy whenever he sees and other small dog. He’s only frustrated because he still has his cone on and tries to get it off. I think once the cone is gone, he will definitely be super friendly to people and to any small  dog. He is really a joy, and I hope he finds a wonderful deserving home.\nHow to Adopt\nDonate",
-   "photo_urls": [
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116232-100004-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116232-100001-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116232-100002-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116232-100003-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116232-100005-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116232-100006-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116232-100007-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116232-100008-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116232-100009-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116232-100010-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116232-100011-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116232-100012-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116232-100013-lg.jpg"
-   ],
-   "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
-   "record_hash": "c8b71b0c46c4",
-   "photos": [
-    "photos/muttville-cielo-14688-1.jpg",
-    "photos/muttville-cielo-14688-2.jpg",
-    "photos/muttville-cielo-14688-3.jpg",
-    "photos/muttville-cielo-14688-4.jpg"
-   ]
-  },
-  {
-   "uid": "muttville:hot-tub-14383",
-   "source": "muttville",
-   "source_id": "hot-tub-14383",
-   "species": "dog",
-   "name": "Hot Tub",
-   "url": "https://muttville.org/mutt/hot-tub-14383",
-   "sex": "Male",
-   "age_text": "Est. 13 yrs",
-   "age_months": 156,
-   "weight_text": "11 lbs (small)",
-   "weight_lbs": 11.0,
-   "size": "S",
-   "breed": "Terrier, jack russell/chihuahua",
-   "location": "In Foster",
-   "status": "",
-   "cat_friendly": "Yes",
-   "tags": [
-    "Hospice"
-   ],
-   "story": [
-    "What do you think of when you think of a Hot Tub? Relaxation, unwinding, maybe a moment of Zen? This charming chihuahua has perfected the art of chill, and he’s happiest when snuggled somewhere for a nice afternoon nap. While not hot, Hot Tub certainly emanates a warm, loving presence that will make you feel just as comforted (just minus the bubbles). Hot Tub is a patient and mellow pup who splits his time between bopping around and exploring and cuddling in cozy spots (if your lap is feeling lonely, that might just be the perfect one!). Hot Tub is the perfect pup if you want a steady, warm, and loving presence by your side forever. Are you in the mood to relax with a Hot Tub?",
-    "Here’s some notes from his foster:",
-    "Hot Tub is a great companion and enjoys hanging out near you and cuddling on the couch. He loves his treats and likes getting outside for a walk or ride in the stroller, and is content to snooze in the park as well."
-   ],
-   "details": {
-    "Breed": "Terrier, jack russell/chihuahua",
-    "Sex": "Male",
-    "Weight": "11 lbs (small)",
-    "Est. age": "13 yrs",
-    "Location": "In Foster",
-    "Status": "",
-    "Notes": "Available for; hospice adoption",
-    "Cat friendly": "Yes",
-    "Program": "Hospice"
-   },
-   "listing_card_text": "Hot Tub Hospice",
-   "meta": {
-    "og_title": "Hot Tub",
-    "description": "Terrier, jack russell/chihuahua | Male | 11 lbs (small) | Status: Available for <a href='/hospice'>hospice adoption</a>. What do you think of when you think of a Hot Tub?  Relaxation, unwinding, maybe a moment of Zen?  This charming chihuahua has perfected the art of chill, and he’s happiest when snuggled..."
-   },
-   "page_text": "All\nAvailable\nMutts\nHot Tub\nMale\n11 lbs (small)\nEst. age: 13 yrs\nLocation: In Foster\nStatus:\nAvailable for\nhospice adoption\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/hot-tub-14383\nWhat do you think of when you think of a Hot Tub?  Relaxation, unwinding, maybe a moment of Zen?  This charming chihuahua has perfected the art of chill, and he’s happiest when snuggled somewhere for a nice afternoon nap.  While not hot, Hot Tub certainly emanates a warm, loving presence that will make you feel just as comforted (just minus the bubbles).  Hot Tub is a patient and mellow pup who splits his time between bopping around and exploring and cuddling in cozy spots (if your lap is feeling lonely, that might just be the perfect one!).  Hot Tub is the perfect pup if you want a steady, warm, and loving presence by your side forever.  Are you in the mood to relax with a Hot Tub?\nHere’s some notes from his foster:\nHot Tub is a great companion and enjoys hanging out near you and cuddling on the couch. He loves his treats and likes getting outside for a walk or ride in the stroller, and is content to snooze in the park as well.\nHow to Adopt\nDonate",
-   "photo_urls": [
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100043-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100031-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100004-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100013-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100012-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100005-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100001-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100002-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100003-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100006-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100007-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100010-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100014-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100015-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100018-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100020-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100023-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100024-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100026-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100029-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100032-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100033-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100034-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100035-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100036-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100037-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100038-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100039-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100040-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100041-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100042-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100044-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100045-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100046-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100047-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100048-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100049-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100050-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/9/1/115916-100051-lg.jpg"
-   ],
-   "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
-   "record_hash": "697aa8025a39",
-   "photos": [
-    "photos/muttville-hot-tub-14383-1.jpg",
-    "photos/muttville-hot-tub-14383-2.jpg",
-    "photos/muttville-hot-tub-14383-3.jpg",
-    "photos/muttville-hot-tub-14383-4.jpg"
    ]
   },
   {
@@ -3525,7 +3103,7 @@
    "size": "S",
    "tags": [],
    "first_seen": "2026-12-04T19:00:43+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "192d9ca36b60",
    "photos": [
     "photos/sfspca-62125814-1.jpg",
@@ -3571,7 +3149,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "c9f8df69601b",
    "photos": [
     "photos/sfspca-62137044-1.jpg",
@@ -3616,7 +3194,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "6f7a42273e38",
    "photos": [
     "photos/sfspca-61711927-1.jpg"
@@ -3660,7 +3238,7 @@
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "f85e23d949c1",
    "photos": [
     "photos/sfspca-60245967-1.jpg",
@@ -3705,7 +3283,7 @@
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "7f9c769364a0",
    "photos": [
     "photos/sfspca-59901356-1.jpg"
@@ -3749,7 +3327,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "c21ac1413fc8",
    "photos": [
     "photos/sfspca-61865808-1.jpg",
@@ -3795,7 +3373,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "194d61b80473",
    "photos": [
     "photos/sfspca-62050826-1.jpg",
@@ -3837,7 +3415,7 @@
    "size": "S",
    "tags": [],
    "first_seen": "2026-12-04T19:00:43+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "90906f041ab1",
    "photos": []
   },
@@ -3878,7 +3456,7 @@
    "size": "S",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "61047b03816b",
    "photos": [
     "photos/sfspca-62101319-1.jpg"
@@ -3924,7 +3502,7 @@
    "kid_friendly": "Yes",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "0d7d8e07f79e",
    "photos": [
     "photos/sfspca-58896994-1.jpg"
@@ -3964,7 +3542,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "bb74c2e2bff3",
    "photos": []
   },
@@ -4005,7 +3583,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "05c17d611622",
    "photos": [
     "photos/sfspca-62050721-1.jpg"
@@ -4045,7 +3623,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "eb734d291cf2",
    "photos": []
   },
@@ -4087,7 +3665,7 @@
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "ff689a4d7d65",
    "photos": [
     "photos/sfspca-61879926-1.jpg",
@@ -4132,7 +3710,7 @@
    "size": "S",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "4d802558e089",
    "photos": [
     "photos/sfspca-62114022-1.jpg"
@@ -4176,7 +3754,7 @@
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "d81e78eafecd",
    "photos": [
     "photos/sfspca-61979021-1.jpg",
@@ -4218,7 +3796,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "b72952f77d47",
    "photos": []
   },
@@ -4259,7 +3837,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "8d52d2f4d310",
    "photos": [
     "photos/sfspca-60808090-1.jpg"
@@ -4302,7 +3880,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "29af3d961f05",
    "photos": [
     "photos/sfspca-62079878-1.jpg",
@@ -4346,7 +3924,7 @@
    "size": "S",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "6734fedc16ef",
    "photos": [
     "photos/sfspca-62113979-1.jpg",
@@ -4391,7 +3969,7 @@
    "size": "S",
    "tags": [],
    "first_seen": "2026-12-04T19:00:43+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "974a7a8dc691",
    "photos": [
     "photos/sfspca-62149904-1.jpg",
@@ -4436,7 +4014,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "ead64381f417",
    "photos": [
     "photos/sfspca-62137059-1.jpg",
@@ -4484,7 +4062,7 @@
    "kid_min_age": 10,
    "tags": [],
    "first_seen": "2026-12-04T19:00:43+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "9e226a46df9b",
    "photos": [
     "photos/sfspca-61173442-1.jpg",
@@ -4526,7 +4104,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "83f9aca99eb5",
    "photos": []
   },
@@ -4568,7 +4146,7 @@
    "size": "XL",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "ad388d8a4fe4",
    "photos": [
     "photos/sfspca-49881797-1.jpg",
@@ -4613,7 +4191,7 @@
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "ac9c146d15e2",
    "photos": [
     "photos/sfspca-43298760-1.jpg"
@@ -4655,7 +4233,7 @@
    "dog_friendly": "No",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "44db7393729e",
    "photos": []
   },
@@ -4693,7 +4271,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T19:00:43+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "8aeb7b699ba3",
    "photos": []
   },
@@ -4731,7 +4309,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "0ae132b69434",
    "photos": []
   },
@@ -4769,7 +4347,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T19:00:43+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "0c8e5f4fb3e7",
    "photos": []
   },
@@ -4810,7 +4388,7 @@
    "dog_friendly": "Yes",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "02523c537c81",
    "photos": [
     "photos/sfspca-57762816-1.jpg"
@@ -4853,7 +4431,7 @@
    "size": "S",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "d12ba063b8d8",
    "photos": [
     "photos/sfspca-61993402-1.jpg"
@@ -4899,7 +4477,7 @@
    "kid_friendly": "No",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "50e875014814",
    "photos": [
     "photos/sfspca-60580180-1.jpg"
@@ -4943,7 +4521,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "5c5712634086",
    "photos": [
     "photos/sfspca-50699697-1.jpg",
@@ -4986,7 +4564,7 @@
    "dog_friendly": "Yes",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "ab704184b7ed",
    "photos": []
   },
@@ -5024,7 +4602,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "ed10b5183764",
    "photos": []
   },
@@ -5065,7 +4643,7 @@
    "size": "S",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "1426518396e2",
    "photos": [
     "photos/sfspca-62114009-1.jpg",
@@ -5110,7 +4688,7 @@
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "09bb8fb720b6",
    "photos": [
     "photos/sfspca-59826568-1.jpg",
@@ -5154,7 +4732,7 @@
    "dog_friendly": "Yes",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "9669e1c6ca2e",
    "photos": []
   },
@@ -5192,7 +4770,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "c4ca56c5d00e",
    "photos": []
   },
@@ -5233,7 +4811,7 @@
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "8721c74f298d",
    "photos": [
     "photos/sfspca-59958533-1.jpg"
@@ -5278,7 +4856,7 @@
    "dog_friendly": "No",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "71f8188b0cdb",
    "photos": [
     "photos/sfspca-58080097-1.jpg",
@@ -5320,7 +4898,7 @@
    "size": "S",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "b86a559e861a",
    "photos": []
   },
@@ -5358,7 +4936,7 @@
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "76afbaf6addb",
    "photos": []
   },
@@ -5400,7 +4978,7 @@
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "2a53acc37fee",
    "photos": [
     "photos/sfspca-62144167-1.jpg",
@@ -5446,7 +5024,7 @@
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-05T00:56:49+00:00",
    "record_hash": "1ed131720ab8",
    "photos": [
     "photos/sfspca-59033813-1.jpg",
