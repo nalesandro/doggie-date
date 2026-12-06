@@ -1306,5 +1306,53 @@
   "last_seen": "2026-12-06T00:02:30+00:00",
   "record_hash": "f1d3cf6848fc",
   "departed_seen": "2026-12-06T07:29:53+00:00"
+ },
+ {
+  "uid": "muttville:scone-14788",
+  "source": "muttville",
+  "source_id": "scone-14788",
+  "species": "dog",
+  "name": "Scone",
+  "url": "https://muttville.org/mutt/scone-14788",
+  "sex": "Male",
+  "age_text": "Est. 8 yrs",
+  "age_months": 96,
+  "weight_text": "15 lbs (small)",
+  "weight_lbs": 15.0,
+  "size": "S",
+  "breed": "Shih tzu/poodle",
+  "location": "In Foster",
+  "status": "Available",
+  "cat_friendly": "Unknown",
+  "tags": [],
+  "story": [
+   "Scone believes life’s biggest questions have simple answers. Should we play? Yes. Would he like some pets? Absolutely. Is that a treat? Please submit it for immediate inspection. This very sweet Shih Tzu/poodle mix is a fan of people, other dogs, and any agenda that leaves room for a little fun. He likes to play, enjoys being petted, and considers treats an excellent way to recognize his many contributions to being adorable. Scone is looking for someone who appreciates a balanced lifestyle: some playtime, some affection, and a snack break that somehow becomes the highlight of the afternoon. He doesn’t need an elaborate entertainment budget. Your company and a willingness to fuss over him will do nicely. Any treats can be listed as a signing bonus.",
+   "Here’s some notes from his foster :",
+   "In the house, Scone enjoys following me around everywhere I go. When we go on walks, he loves to smell everything and is very eager!"
+  ],
+  "details": {
+   "Breed": "Shih tzu/poodle",
+   "Sex": "Male",
+   "Weight": "15 lbs (small)",
+   "Est. age": "8 yrs",
+   "Location": "In Foster",
+   "Status": "Available",
+   "Cat friendly": "Unknown"
+  },
+  "listing_card_text": "Scone",
+  "meta": {
+   "og_title": "Scone",
+   "description": "Shih tzu/poodle | Male | 15 lbs (small) | Status: Available. Scone believes life’s biggest questions have simple answers. Should we play? Yes. Would he like some pets? Absolutely. Is that a treat? Please submit it for immediate inspection. This very sweet Shih Tzu/poodle mix is a fan of people, other dogs, and..."
+  },
+  "photo_urls": [
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116333-100003-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116333-100001-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116333-100002-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/3/116333-100004-lg.jpg"
+  ],
+  "first_seen": "2026-12-04T15:51:04+00:00",
+  "last_seen": "2026-12-06T07:29:53+00:00",
+  "record_hash": "f2b5f2dd78db",
+  "departed_seen": "2026-12-06T20:29:41+00:00"
  }
 ]
