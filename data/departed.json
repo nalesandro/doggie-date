@@ -1017,5 +1017,60 @@
   "last_seen": "2026-12-05T15:37:08+00:00",
   "record_hash": "5c5712634086",
   "departed_seen": "2026-12-05T23:21:10+00:00"
+ },
+ {
+  "uid": "muttville:alley-oop-14817",
+  "source": "muttville",
+  "source_id": "alley-oop-14817",
+  "species": "dog",
+  "name": "Alley-Oop",
+  "url": "https://muttville.org/mutt/alley-oop-14817",
+  "sex": "Female",
+  "age_text": "Est. 9 yrs",
+  "age_months": 108,
+  "weight_text": "11 lbs (small)",
+  "weight_lbs": 11.0,
+  "size": "S",
+  "breed": "Terrier, yorkshire, yorkie/chihuahua, short coat",
+  "location": "Headquarters",
+  "status": "Available",
+  "cat_friendly": "Unknown",
+  "tags": [],
+  "story": [
+   "Some dogs just look like they belong in commercials, and Alley Oop is one such photogenic pup. A classic Yorkie, she has striking black and tan, wiry fur, perfectly pointed ears, and an alert, inquisitive gaze. Is she looking if you have treats in your pocket? Maybe so, but the expression? Gorgeous! Alley Oop is sweet and patient with the other dogs; she gets along fine but respects their boundaries (as one must, in basketball, as she wouldn’t want to be out of bounds!). She’s a great little walker and the consummate cuddle companion – she has it all! Alley Oop knows the best things in life come through teamwork, so she wants to know if you’d like to help her score a forever family?"
+  ],
+  "details": {
+   "Breed": "Terrier, yorkshire, yorkie/chihuahua, short coat",
+   "Sex": "Female",
+   "Weight": "11 lbs (small)",
+   "Est. age": "9 yrs",
+   "Location": "Headquarters",
+   "Status": "Available",
+   "Cat friendly": "Unknown"
+  },
+  "listing_card_text": "Alley-Oop",
+  "meta": {
+   "og_title": "Alley-Oop",
+   "description": "Terrier, yorkshire, yorkie/chihuahua, short coat | Female | 11 lbs (small) | Status: Available. Some dogs just look like they belong in commercials, and Alley Oop is one such photogenic pup.  A classic Yorkie, she has striking black and tan, wiry fur, perfectly pointed ears, and an alert, inquisitive gaze.  Is..."
+  },
+  "photo_urls": [
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/6/116360-100008-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/6/116360-100001-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/6/116360-100002-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/6/116360-100003-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/6/116360-100004-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/6/116360-100005-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/6/116360-100006-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/6/116360-100007-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/6/116360-100009-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/6/116360-100010-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/6/116360-100011-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/6/116360-100012-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/6/116360-100013-lg.jpg"
+  ],
+  "first_seen": "2026-12-04T15:51:04+00:00",
+  "last_seen": "2026-12-05T23:25:17+00:00",
+  "record_hash": "5ca00b1e0849",
+  "departed_seen": "2026-12-06T00:02:30+00:00"
  }
 ]
