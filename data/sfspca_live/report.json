@@ -1,8 +1,8 @@
 {
- "retrieved": "20261210T030037Z",
+ "retrieved": "20261210T224134Z",
  "source": "live API",
- "expected_roster_count": 35,
- "records": 35,
- "complete_profiles": 35,
+ "expected_roster_count": 41,
+ "records": 41,
+ "complete_profiles": 41,
  "failed_profiles": 0
 }
