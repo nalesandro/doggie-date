@@ -3372,5 +3372,394 @@
   "last_seen": "2026-12-10T22:40:52+00:00",
   "record_hash": "bc1709ec2493",
   "departed_seen": "2026-12-11T15:04:25+00:00"
+ },
+ {
+  "uid": "muttville:ramen-11095",
+  "source": "muttville",
+  "source_id": "ramen-11095",
+  "species": "dog",
+  "name": "Ramen",
+  "url": "https://muttville.org/mutt/ramen-11095",
+  "sex": "Male",
+  "age_text": "Est. 11 yrs",
+  "age_months": 132,
+  "weight_text": "14 lbs (small)",
+  "weight_lbs": 14.0,
+  "size": "S",
+  "breed": "Poodle/mix",
+  "location": null,
+  "status": "Available",
+  "cat_friendly": "Unknown",
+  "tags": [],
+  "story": [
+   "Meet Ramen, a handsome little Poodle with a curious mind and a nose that always seems to have somewhere interesting to go! He enjoys taking the scenic route through life, stopping to investigate the little things and explore the world at his own leisurely pace. While he’s perfectly happy doing his own thing, Ramen also knows the value of good company. He’s a fan of gentle pets, spending time with his favorite person, and sharing his space with other dogs. A little explorer with a soft spot for affection, Ramen is ready to find someone who appreciates his easygoing, independent charm and all the little moments in between."
+  ],
+  "details": {
+   "Breed": "Poodle/mix",
+   "Sex": "Male",
+   "Weight": "14 lbs (small)",
+   "Est. age": "11 yrs",
+   "Status": "Available",
+   "Cat friendly": "Unknown"
+  },
+  "listing_card_text": "Ramen",
+  "meta": {
+   "og_title": "Ramen",
+   "description": "Poodle/mix | Male | 14 lbs (small) | Status: Available. Meet Ramen, a handsome little Poodle with a curious mind and a nose that always seems to have somewhere interesting to go! He enjoys taking the scenic route through life, stopping to investigate the little things and explore the world at his own leisurely..."
+  },
+  "photo_urls": [
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/111/9/6/111964-100017-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/111/9/6/111964-100008-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/111/9/6/111964-100009-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/111/9/6/111964-100010-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/111/9/6/111964-100011-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/111/9/6/111964-100012-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/111/9/6/111964-100013-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/111/9/6/111964-100014-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/111/9/6/111964-100015-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/111/9/6/111964-100016-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/111/9/6/111964-100018-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/111/9/6/111964-100019-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/111/9/6/111964-100020-lg.jpg"
+  ],
+  "first_seen": "2026-12-11T15:04:25+00:00",
+  "last_seen": "2026-12-11T15:04:25+00:00",
+  "record_hash": "2fce86913595",
+  "departed_seen": "2026-12-12T09:33:30+00:00"
+ },
+ {
+  "uid": "muttville:frosty-14847",
+  "source": "muttville",
+  "source_id": "frosty-14847",
+  "species": "dog",
+  "name": "Frosty",
+  "url": "https://muttville.org/mutt/frosty-14847",
+  "sex": "Male",
+  "age_text": "Est. 7 yrs",
+  "age_months": 84,
+  "weight_text": "8 lbs (small)",
+  "weight_lbs": 8.0,
+  "size": "S",
+  "breed": "Poodle, toy",
+  "location": null,
+  "status": "Available",
+  "cat_friendly": "Unknown",
+  "tags": [],
+  "story": [
+   "We have a jolly, happy soul who has wandered into Muttville – Frosty! You might expect a toy poodle bearing such a classic name to be white, but this handsome boy has some striking black and white coloring that marks him as truly one-of-a-kind! Frosty may not have any teeth, but that’s not going to stop him from enjoying all of the treats life has to offer! Where there’s a will, there’s a way, and Frosty WILL enjoy some seasonal favorites this holiday season. Despite his snowy namesake, Frosty is not cold at all – he’s a bit shy but when he warms up, he’ll melt your heart like a snowman in summer. What do you say, do you want to build a snowman?"
+  ],
+  "details": {
+   "Breed": "Poodle, toy",
+   "Sex": "Male",
+   "Weight": "8 lbs (small)",
+   "Est. age": "7 yrs",
+   "Status": "Available",
+   "Cat friendly": "Unknown"
+  },
+  "listing_card_text": "Frosty",
+  "meta": {
+   "og_title": "Frosty",
+   "description": "Poodle, toy | Male | 8 lbs (small) | Status: Available. We have a jolly, happy soul who has wandered into Muttville – Frosty!  You might expect a toy poodle bearing such a classic name to be white, but this handsome boy has some striking black and white coloring that marks him as truly one-of-a-kind!  Frosty..."
+  },
+  "photo_urls": [
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116388-100003-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116388-100005-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116388-100004-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116388-100001-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116388-100002-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116388-100006-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116388-100007-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116388-100008-lg.jpg"
+  ],
+  "first_seen": "2026-12-11T15:04:25+00:00",
+  "last_seen": "2026-12-11T15:04:25+00:00",
+  "record_hash": "1e4ae2e8a091",
+  "departed_seen": "2026-12-12T09:33:30+00:00"
+ },
+ {
+  "uid": "muttville:paisley-14782",
+  "source": "muttville",
+  "source_id": "paisley-14782",
+  "species": "dog",
+  "name": "Paisley",
+  "url": "https://muttville.org/mutt/paisley-14782",
+  "sex": "Female",
+  "age_text": "Est. 9 yrs",
+  "age_months": 108,
+  "weight_text": "39 lbs (medium)",
+  "weight_lbs": 39.0,
+  "size": "M",
+  "breed": "Griffon, petit basset vendeen/terrier, pit bull",
+  "location": null,
+  "status": "Available",
+  "cat_friendly": "Unknown",
+  "tags": [],
+  "story": [
+   "Paisley is a shy, delicate little flower encased inside the body of a medium-sized dog, and she’s looking to find her forever home! This low-slung little lady has a long body and short, stubby legs, making her look a bit like a dachshund hit with a grow ray and an adorable black and white pattern vaguely reminiscent of a cow. To complete the look, she’s got floppy ears and sweet soulful eyes. She’s been a bit of an introvert since coming to Muttville, but we’re seeing signs that she’ll be coming out of her shell (with perhaps a love for squeaky toys!). Paisley just needs someone to plant her in their garden of love and watch her blossom – could it be you?",
+   "Here’s some notes from her foster:",
+   "Paisley is ready to be loved and find her next person! She loves pets, belly rubs and laying near wherever you are! Her energy is contagious and she absolutely loves being outdoors and walking! She is not afraid to stretch out and make herself at home. She is completely potty trained and fairly obedient. She already sits for treats and with a little encouragement I’m sure there are more tricks up her sleeve!"
+  ],
+  "details": {
+   "Breed": "Griffon, petit basset vendeen/terrier, pit bull",
+   "Sex": "Female",
+   "Weight": "39 lbs (medium)",
+   "Est. age": "9 yrs",
+   "Status": "Available",
+   "Cat friendly": "Unknown"
+  },
+  "listing_card_text": "Paisley",
+  "meta": {
+   "og_title": "Paisley",
+   "description": "Griffon, petit basset vendeen/terrier, pit bull | Female | 39 lbs (medium) | Status: Available. Paisley is a shy, delicate little flower encased inside the body of a medium-sized dog, and she’s looking to find her forever home!  This low-slung little lady has a long body and short, stubby legs, making her look..."
+  },
+  "photo_urls": [
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116325-100003-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116325-100001-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116325-100002-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116325-100004-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116325-100005-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116325-100006-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116325-100007-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116325-100008-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116325-100009-lg.jpg"
+  ],
+  "first_seen": "2026-12-04T15:51:04+00:00",
+  "last_seen": "2026-12-11T15:04:25+00:00",
+  "record_hash": "6238ddc1249d",
+  "departed_seen": "2026-12-12T09:33:30+00:00"
+ },
+ {
+  "uid": "sfspca:60834916",
+  "source": "sfspca",
+  "source_id": "60834916",
+  "species": "dog",
+  "name": "Ritter",
+  "url": "https://www.sfspca.org/sfspca-adoption/60834916/",
+  "sex": "Male",
+  "age_text": "9 months",
+  "age_months": 9,
+  "weight_text": "53 lbs; 6 oz",
+  "weight_lbs": 53.38,
+  "breed": "Retriever",
+  "location": null,
+  "story": [
+   "Ritter is a charming nine-month-old Lab mix with a face you can't say no to and lots of energy. He's always ready for tug or chase, and he treats every new person as a new friend.",
+   "He loves other dogs and always wants to say hello, though he's learning that not every dog wants him in their space. He adores group walks with his dog friends, followed by pool time. He's still a growing boy looking for a pal who loves the beach as much as he does."
+  ],
+  "details": {
+   "Age": "9 months old",
+   "Sex": "Male",
+   "Weight": "53 lbs; 6 oz",
+   "Breed": "Retriever"
+  },
+  "photo_urls": [],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261211T150459Z",
+   "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
+  },
+  "size": "L",
+  "dog_friendly": "Yes",
+  "tags": [],
+  "first_seen": "2026-12-04T15:51:04+00:00",
+  "last_seen": "2026-12-11T15:04:25+00:00",
+  "record_hash": "ab704184b7ed",
+  "departed_seen": "2026-12-12T09:33:30+00:00"
+ },
+ {
+  "uid": "sfspca:62169808",
+  "source": "sfspca",
+  "source_id": "62169808",
+  "species": "dog",
+  "name": null,
+  "url": "https://www.sfspca.org/sfspca-adoption/62169808/",
+  "sex": "Male",
+  "age_text": "2 months",
+  "age_months": 2,
+  "weight_text": "5 lbs; 3 oz",
+  "weight_lbs": 5.19,
+  "breed": "Terrier",
+  "location": null,
+  "story": [
+   "This confident pup is ready to strut their stuff with a new family. They might be a little mischievous, so they’ll be counting on you to teach them what to do instead through patience and love. Puzzle toys, training, and playtime will help keep their mind and body engaged. They’re looking for adopters who will commit to continuing their puppy education and socialization. They can’t wait to meet you!"
+  ],
+  "details": {
+   "Age": "2 months old",
+   "Sex": "Male",
+   "Weight": "5 lbs; 3 oz",
+   "Breed": "Terrier"
+  },
+  "photo_urls": [],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261211T150459Z"
+  },
+  "size": "XS",
+  "tags": [],
+  "first_seen": "2026-12-09T11:19:26+00:00",
+  "last_seen": "2026-12-11T15:04:25+00:00",
+  "record_hash": "6c73dfcb6043",
+  "departed_seen": "2026-12-12T09:33:30+00:00"
+ },
+ {
+  "uid": "sfspca:61758708",
+  "source": "sfspca",
+  "source_id": "61758708",
+  "species": "dog",
+  "name": "Lulu",
+  "url": "https://www.sfspca.org/sfspca-adoption/61758708/",
+  "sex": "Female",
+  "age_text": "4 months",
+  "age_months": 4,
+  "weight_text": "29 lbs; 1 oz",
+  "weight_lbs": 29.06,
+  "breed": "Shepherd",
+  "location": null,
+  "story": [
+   "Lulu is a confident four-month-old shepherd pup with a bit of a mischievous streak. She'll need someone to teach her what to do instead with patience and love.",
+   "Puzzle toys, training and playtime keep her busy, and she needs a family committed to continuing her puppy training and socialization."
+  ],
+  "details": {
+   "Age": "4 months old",
+   "Sex": "Female",
+   "Weight": "29 lbs; 1 oz",
+   "Breed": "Shepherd"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/12/01872776-5d26-4029-9bf5-72f1e7ec0511-1.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/e86a9a85-bc91-4e3d-a412-7d461f0c0138-1.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/739f2d6b-3806-485e-b00e-10cf6ec7cfb7-1.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261211T150459Z",
+   "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
+  },
+  "size": "M",
+  "tags": [],
+  "first_seen": "2026-12-10T22:40:52+00:00",
+  "last_seen": "2026-12-11T15:04:25+00:00",
+  "record_hash": "71d465d3340e",
+  "departed_seen": "2026-12-12T09:33:30+00:00"
+ },
+ {
+  "uid": "sfspca:62050814",
+  "source": "sfspca",
+  "source_id": "62050814",
+  "species": "dog",
+  "name": null,
+  "url": "https://www.sfspca.org/sfspca-adoption/62050814/",
+  "sex": "Male",
+  "age_text": "3 months",
+  "age_months": 3,
+  "weight_text": "22 lbs; 11 oz",
+  "weight_lbs": 22.69,
+  "breed": "Plott Hound",
+  "location": null,
+  "story": [
+   "This curious pup is ready to explore what the world has to offer. They might chew or eat weird things as they learn what to do instead, so they’ll be counting on you to teach them through patience and puppy love. They’re looking for adopters who will commit to continuing their puppy education and socialization. They can’t wait to meet you!"
+  ],
+  "details": {
+   "Age": "3 months old",
+   "Sex": "Male",
+   "Weight": "22 lbs; 11 oz",
+   "Breed": "Plott Hound"
+  },
+  "photo_urls": [],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261211T150459Z"
+  },
+  "size": "M",
+  "tags": [],
+  "first_seen": "2026-12-06T20:29:41+00:00",
+  "last_seen": "2026-12-11T15:04:25+00:00",
+  "record_hash": "9b3b6954b35b",
+  "departed_seen": "2026-12-12T09:33:30+00:00"
+ },
+ {
+  "uid": "sfspca:62117619",
+  "source": "sfspca",
+  "source_id": "62117619",
+  "species": "dog",
+  "name": "Knowledge",
+  "url": "https://www.sfspca.org/sfspca-adoption/62117619/",
+  "sex": "Female",
+  "age_text": "7 months",
+  "age_months": 7,
+  "weight_text": "36 lbs; 6 oz",
+  "weight_lbs": 36.38,
+  "breed": "Terrier",
+  "location": null,
+  "story": [
+   "Knowledge is a seven-month-old terrier mix and a true survivor: she came through one of the hardest illnesses a puppy can have and is just so happy. She adores people, squeaky toys and exploring.",
+   "The outside world is new and exciting to her, and she's looking for someone to teach her how to be a grown-up dog and give her all the snuggles, kisses and pets she wants. She also has a unique haircut that she's rocking."
+  ],
+  "details": {
+   "Age": "7 months old",
+   "Sex": "Female",
+   "Weight": "36 lbs; 6 oz",
+   "Breed": "Terrier"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/11/677d0bc4-dfb9-42b2-a9e0-3254dd13fd4c.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/11/7e755383-fc36-4df3-a14c-95555eac80a1.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/11/0ae79ed2-b865-4afe-ab72-3147159aa98c.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261211T150459Z",
+   "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
+  },
+  "size": "M",
+  "tags": [],
+  "first_seen": "2026-12-04T15:51:04+00:00",
+  "last_seen": "2026-12-11T15:04:25+00:00",
+  "record_hash": "29f17953f886",
+  "departed_seen": "2026-12-12T09:33:30+00:00"
+ },
+ {
+  "uid": "sfspca:61993400",
+  "source": "sfspca",
+  "source_id": "61993400",
+  "species": "dog",
+  "name": null,
+  "url": "https://www.sfspca.org/sfspca-adoption/61993400/",
+  "sex": "Female",
+  "age_text": "2 months",
+  "age_months": 2,
+  "weight_text": "7 lbs; 6 oz",
+  "weight_lbs": 7.38,
+  "breed": "Terrier",
+  "location": null,
+  "story": [
+   "Meet la-la-la-la-Lavender!",
+   "This little lady is outgoing, lively, and ready to make your acquaintance. Hailing from Fresno Humane Animal Services, Lavender has shown no signs of nervousness about city life. While she hasn’t gone outside much due to her puppy status, when she does go on an in-arm exploration, she’s just as wiggly and joyful as ever.",
+   "As a young puppy, Lavender is still figuring out what’s considered rude by human standards. Mouthing on things like clothes or hands seems fun to her but she just needs someone to show her that toys are where the action is!",
+   "Lavender loves treats, smiles, and learning. You don’t want to miss this pup. Meet her today!"
+  ],
+  "details": {
+   "Age": "2 months old",
+   "Sex": "Female",
+   "Weight": "7 lbs; 6 oz",
+   "Breed": "Terrier"
+  },
+  "photo_urls": [],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261211T150459Z"
+  },
+  "size": "S",
+  "tags": [],
+  "first_seen": "2026-12-09T11:19:26+00:00",
+  "last_seen": "2026-12-11T15:04:25+00:00",
+  "record_hash": "d261930f992e",
+  "departed_seen": "2026-12-12T09:33:30+00:00"
  }
 ]
