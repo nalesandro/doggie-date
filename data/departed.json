@@ -5375,5 +5375,114 @@
   "last_seen": "2026-12-15T13:56:09+00:00",
   "record_hash": "cb1163e80d9f",
   "departed_seen": "2026-12-16T08:32:30+00:00"
+ },
+ {
+  "uid": "muttville:beetnik-14779",
+  "source": "muttville",
+  "source_id": "beetnik-14779",
+  "species": "dog",
+  "name": "Beetnik",
+  "url": "https://muttville.org/mutt/beetnik-14779",
+  "sex": "Female",
+  "age_text": "Est. 15 yrs",
+  "age_months": 180,
+  "weight_text": "7 lbs (small)",
+  "weight_lbs": 7.0,
+  "size": "S",
+  "breed": "Chihuahua",
+  "location": null,
+  "status": "",
+  "cat_friendly": "Unknown",
+  "tags": [
+   "Hospice"
+  ],
+  "story": [
+   "Beetnik has arrived at Muttville like a diminutive angel sent down from Heaven to bring light to the lives of all she encounters. A snuggly senior, she enjoys hunkering down in a cozy bed or getting close to a volunteer for some cuddles, and she’s a laid-back gal who just want a happy home for her golden years. You can always tell what kind of mood she’s in from her antenna ears – this tan and black beauty perks them up for sentinel mode and they flop back to the sides when relaxed. She’s tiny and precious, and she deserves to be spoiled like the petite princess she is. If you have a Beetnik shaped whole in your heart, come meet her today!",
+   "Here’s some notes from her foster :",
+   "Beetnik is a cute little girl who spends most of her day blanket burrito-ing herself. She loves to be cozy and sleep under the covers with you. She is fast, confident walker who seems like she knows exactly where she’s going (she doesn’t). She is potty trained, comfortable home alone in her blanket fort, and quiet in the house.",
+   "When she first got here, she spent a lot of time tucked under her blankie. By day two or three, she was coming up to me on her own and making it very clear she wanted more pets. Eventually, she decided her overnight sleep spot was under the comforter, snuggled right up against me. Just wait until she gives you that look with those big brown eyes. It’s so worth the wait!",
+   "I call her a straight shooter, which makes her a very easy little girl. When she wants a walk, she runs straight to the door and is delighted to see her harness. When she’d rather stay in, she takes one look at the harness and ducks under the bed. On chilly days, she pees and power walks straight home. If it’s sunny and she’s in a walky mood, she’s happy to take the scenic route. She likes to be in charge of the walks!",
+   "Beetnik still has a lot of pep in her step. She’s quick and agile, hops right up onto the couch and the bed, and handles stairs like a pro. That little power walk is no joke!",
+   "She may bark when someone new comes into the home. I ask visitors to sit a comfortable distance away and let her make the first move. Within about ten minutes, she went over to my neighbor and let her pet her. When my neighbor came back a few days later, Beetnik barked at first, then realized it was her friend and stopped barking. Smart girl. When she’s scared, gently draping her blankie over her helps her settle. She stayed quiet when she heard noises outside the apartment, and on walks I only heard her bark when another dog barked first.",
+   "She was totally fine with alone time at my place. Most of the time, I found her right where I’d left her, or maybe under a different blanket. She’s so small and takes her burrowing so seriously that sometimes finding her was a bit of a scavenger hunt.",
+   "When she’s overwhelmed, she barely notices the food in front of her. I hand-fed her under the covers on day one, and she was soon scarfing down meals all on her own.",
+   "Once this girl feels secure and comfortable, her sweet personality really shines!"
+  ],
+  "details": {
+   "Breed": "Chihuahua",
+   "Sex": "Female",
+   "Weight": "7 lbs (small)",
+   "Est. age": "15 yrs",
+   "Status": "",
+   "Notes": "Available for; hospice adoption",
+   "Cat friendly": "Unknown",
+   "Program": "Hospice"
+  },
+  "listing_card_text": "Beetnik Hospice",
+  "meta": {
+   "og_title": "Beetnik",
+   "description": "Chihuahua | Female | 7 lbs (small) | Status: Available for <a href='/hospice'>hospice adoption</a>. Beetnik has arrived at Muttville like a diminutive angel sent down from Heaven to bring light to the lives of all she encounters.  A snuggly senior, she enjoys hunkering down in a cozy bed or getting close to a..."
+  },
+  "photo_urls": [
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116322-100001-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116322-100003-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116322-100002-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116322-100004-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116322-100005-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116322-100006-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116322-100007-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/2/116322-100008-lg.jpg"
+  ],
+  "first_seen": "2026-12-15T13:56:09+00:00",
+  "last_seen": "2026-12-16T21:03:23+00:00",
+  "record_hash": "24aeea6a8394",
+  "departed_seen": "2026-12-17T05:50:26+00:00"
+ },
+ {
+  "uid": "muttville:ice-skate-14843",
+  "source": "muttville",
+  "source_id": "ice-skate-14843",
+  "species": "dog",
+  "name": "Ice Skate",
+  "url": "https://muttville.org/mutt/ice-skate-14843",
+  "sex": "Female",
+  "age_text": "Est. 12 yrs",
+  "age_months": 144,
+  "weight_text": "8 lbs (small)",
+  "weight_lbs": 8.0,
+  "size": "S",
+  "breed": "Chihuahua, short coat/mix",
+  "location": null,
+  "status": "Available",
+  "cat_friendly": "Yes",
+  "tags": [],
+  "story": [
+   "Ice Skate is a little sweetheart who knows that the best way to enjoy winter is bundled up close to the ones you love! This darling Chihuahua has a beautiful white coat sprinkled with brindle spots and a gentle nature as soft as freshly fallen snow. She’s happiest curled up in a cozy lap, soaking up affection from her favorite humans or snuggling alongside her canine friends. Ice Skate isn’t one for racing around the rink—she prefers a slower pace, plenty of cuddles, and gliding through life one cozy moment at a time. She’s ready to skate her way right into your heart!"
+  ],
+  "details": {
+   "Breed": "Chihuahua, short coat/mix",
+   "Sex": "Female",
+   "Weight": "8 lbs (small)",
+   "Est. age": "12 yrs",
+   "Status": "Available",
+   "Cat friendly": "Yes"
+  },
+  "listing_card_text": "Ice Skate",
+  "meta": {
+   "og_title": "Ice Skate",
+   "description": "Chihuahua, short coat/mix | Female | 8 lbs (small) | Status: Available. Ice Skate is a little sweetheart who knows that the best way to enjoy winter is bundled up close to the ones you love! This darling Chihuahua has a beautiful white coat sprinkled with brindle spots and a gentle nature as soft as freshly..."
+  },
+  "photo_urls": [
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116389-100003-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116389-100004-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116389-100005-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116389-100006-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116389-100007-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116389-100008-lg.jpg"
+  ],
+  "first_seen": "2026-12-12T09:33:30+00:00",
+  "last_seen": "2026-12-16T21:03:23+00:00",
+  "record_hash": "333c177a075b",
+  "departed_seen": "2026-12-17T05:50:26+00:00"
  }
 ]
