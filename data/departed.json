@@ -5484,5 +5484,66 @@
   "last_seen": "2026-12-16T21:03:23+00:00",
   "record_hash": "333c177a075b",
   "departed_seen": "2026-12-17T05:50:26+00:00"
+ },
+ {
+  "uid": "muttville:christmas-miracle-14860",
+  "source": "muttville",
+  "source_id": "christmas-miracle-14860",
+  "species": "dog",
+  "name": "Christmas Miracle",
+  "url": "https://muttville.org/mutt/christmas-miracle-14860",
+  "sex": "Female",
+  "age_text": "Est. 7 yrs",
+  "age_months": 84,
+  "weight_text": "11 lbs (small)",
+  "weight_lbs": 11.0,
+  "size": "S",
+  "breed": "Terrier, yorkshire, yorkie",
+  "location": null,
+  "status": "Available",
+  "cat_friendly": "Yes",
+  "tags": [],
+  "story": [
+   "It’s that time of year where we’re all hoping for a Christmas miracle – maybe your shopping list is too long, you’ve got too many social engagements, the weather is too cold and it’s dark at five. This little lady can’t exactly make all of that go away, but she can make you forget all about it! Christmas Miracle is a charming Yorkie who is very polite and respectful of other dogs – when she sees them, she politely wags her tail but is willing to engage on their terms. She’s happy to cuddle people, too, and she even knows how to sit! She’s pretty much the perfect pup, and have you seen those ears? Epic! It’s not often you get to see a miracle, so grab Christmas Miracle while you can!",
+   "Here’s some notes from her foster :",
+   "Meet your new best friend! In just 48 hours, this sweet girl has already shown what a loving, playful companion she can be. She enjoys long walks, chasing and catching a ball, and spending time with other dogs.",
+   "She’s great at letting you know how she feels: a happy tail wag means she’s ready to say hello, while turning her back or moving to the edge of the sidewalk means she’d like a little space. On BART, she’ll appreciate staying close to you and hearing a few reassuring words that she’s safe.",
+   "She could be happy as your one-and-only pup or in a home with other dogs. We will have an update on how she does with cats. If you’re looking for a sweetheart to share walks, playtime, and lots of affection, come meet her-she’s ready to find her forever home."
+  ],
+  "details": {
+   "Breed": "Terrier, yorkshire, yorkie",
+   "Sex": "Female",
+   "Weight": "11 lbs (small)",
+   "Est. age": "7 yrs",
+   "Status": "Available",
+   "Cat friendly": "Yes"
+  },
+  "listing_card_text": "Christmas Miracle",
+  "meta": {
+   "og_title": "Christmas Miracle",
+   "description": "Terrier, yorkshire, yorkie | Female | 11 lbs (small) | Status: Available. It’s that time of year where we’re all hoping for a Christmas miracle – maybe your shopping list is too long, you’ve got too many social engagements, the weather is too cold and it’s dark at five.  This little lady can’t exactly make all..."
+  },
+  "photo_urls": [
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/0/116403-100007-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/0/116403-100010-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/0/116403-100003-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/0/116403-100001-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/0/116403-100002-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/0/116403-100004-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/0/116403-100005-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/0/116403-100006-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/0/116403-100008-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/0/116403-100009-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/0/116403-100011-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/0/116403-100012-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/0/116403-100013-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/0/116403-100014-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/0/116403-100015-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/0/116403-100016-lg.jpg"
+  ],
+  "first_seen": "2026-12-16T08:32:30+00:00",
+  "last_seen": "2026-12-17T13:01:37+00:00",
+  "record_hash": "c1853cc24b37",
+  "departed_seen": "2026-12-17T22:03:35+00:00"
  }
 ]
