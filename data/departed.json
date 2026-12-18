@@ -5762,5 +5762,57 @@
   "last_seen": "2026-12-17T22:03:35+00:00",
   "record_hash": "ae5126da0ac8",
   "departed_seen": "2026-12-18T05:20:56+00:00"
+ },
+ {
+  "uid": "muttville:shakeys-14734",
+  "source": "muttville",
+  "source_id": "shakeys-14734",
+  "species": "dog",
+  "name": "Shakey's",
+  "url": "https://muttville.org/mutt/shakeys-14734",
+  "sex": "Male",
+  "age_text": "Est. 12 yrs",
+  "age_months": 144,
+  "weight_text": "9 lbs (small)",
+  "weight_lbs": 9.0,
+  "size": "S",
+  "breed": "Chihuahua, short coat",
+  "location": null,
+  "status": "Available",
+  "cat_friendly": "Yes",
+  "tags": [],
+  "story": [
+   "We know two things about this gorgeous, golden-brown chihuahua – 1. He looks a bit like a fox with a great doggy grin and a blazing white racing stripe down his back, and 2. If he ran a pizza parlor, we’d definitely go! Shakey’s is a super sweet boy who enjoys cuddles and chicken, and he’s pretty spry for a senior! He enjoys a good walk now and again, so he’d love to explore all of the different paths in your neighborhood, and he’ll definitely help you get your steps in! If you stop for a slice of pizza or two after, he won’t tell…as long as he gets one too! We can’t imagine a better plus one for a pizza date, so come on down and join him for a slice!",
+   "Here’s some notes from his foster :",
+   "My favorite thing about Shakey’s is they way he greets me in the morning or when I come home – he wags his tail, his whole body is wiggling with excitement, and he’s ears are set back making him look very sweet.",
+   "Shakey’s will make a great companion because he is so loyal, patient, and sweet. He absolutely loves to cuddle, and loves getting scratches on his neck and rump. He will walk with me for any amount of time, he will patiently accompany me to shop (being carried or walking on leash). He is also very smart; when I direct him to, he will stay off the furniture and sit in his dog bed instead.",
+   "I was really endeared to Shakey’s when he asked to be allowed under my bed covers to sleep for the night. He likes to sleep under the blanket, and cuddle all night.",
+   "A perfect day for Shakey’s would be sleeping in until 8:30am; going on a walk to potty and sniff and trot; having a solid breakfast; taking a nap; going out for an afternoon stroll to potty and get fresh air; getting scratches and cuddles; an early evening walk for potty and sniffing; a hearty dinner; a relaxed evening at home before burrowing under the blankets and cuddling to sleep for the night."
+  ],
+  "details": {
+   "Breed": "Chihuahua, short coat",
+   "Sex": "Male",
+   "Weight": "9 lbs (small)",
+   "Est. age": "12 yrs",
+   "Status": "Available",
+   "Cat friendly": "Yes"
+  },
+  "listing_card_text": "Shakey's",
+  "meta": {
+   "og_title": "Shakey's",
+   "description": "Chihuahua, short coat | Male | 9 lbs (small) | Status: Available. We know two things about this gorgeous, golden-brown chihuahua – 1. He looks a bit like a fox with a great doggy grin and a blazing white racing stripe down his back, and 2.  If he ran a pizza parlor, we’d definitely go!  Shakey’s is a super..."
+  },
+  "photo_urls": [
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/7/116277-100001-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/7/116277-100002-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/7/116277-100003-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/7/116277-100004-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/7/116277-100005-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/7/116277-100006-lg.jpg"
+  ],
+  "first_seen": "2026-12-04T15:51:04+00:00",
+  "last_seen": "2026-12-18T05:20:56+00:00",
+  "record_hash": "bd6657d143a2",
+  "departed_seen": "2026-12-18T12:43:16+00:00"
  }
 ]
