@@ -6210,5 +6210,46 @@
   "last_seen": "2026-12-18T21:58:13+00:00",
   "record_hash": "69718c722d9e",
   "departed_seen": "2026-12-19T05:10:12+00:00"
+ },
+ {
+  "uid": "sfspca:62079878",
+  "source": "sfspca",
+  "source_id": "62079878",
+  "species": "dog",
+  "name": "Hecate",
+  "url": "https://www.sfspca.org/sfspca-adoption/62079878/",
+  "sex": "Female",
+  "age_text": "5 years 1 month",
+  "age_months": 61,
+  "weight_text": "42 lbs; 12 oz",
+  "weight_lbs": 42.75,
+  "breed": "Terrier",
+  "location": null,
+  "story": [
+   "Hecate is a five-year-old terrier mix with a friendly, easygoing personality and a can-do attitude.",
+   "She's very food-motivated, very smart and easy to train. She loves toys but hasn't figured out fetch or how to play yet, so she'd love someone to teach her how to have fun."
+  ],
+  "details": {
+   "Age": "5 years 1 month old",
+   "Sex": "Female",
+   "Weight": "42 lbs; 12 oz",
+   "Breed": "Terrier"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/11/16bbce19-b832-48dc-ac60-162ef396b7fc.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/11/f7c8c183-7ccd-4c06-a2fe-3df487879de5.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261219T120404Z",
+   "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
+  },
+  "size": "M",
+  "tags": [],
+  "first_seen": "2026-12-04T15:51:04+00:00",
+  "last_seen": "2026-12-19T12:03:23+00:00",
+  "record_hash": "769ac43c1033",
+  "departed_seen": "2026-12-19T17:03:08+00:00"
  }
 ]
