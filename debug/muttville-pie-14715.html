@@ -1,27 +1,51 @@
 <!DOCTYPE html>
 <html lang="en-US">
   <head>
-    <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() { dataLayer.push(arguments); }
+
+    (function() {
+        var savedConsent = null;
+        try {
+            savedConsent = JSON.parse(localStorage.getItem('muttville_cookie_consent'));
+        } catch (e) {}
+
+        var serverGpc = false;
+        var gpcEnabled = Boolean(navigator.globalPrivacyControl) || serverGpc;
+
+        var state = 'granted';
+        if (savedConsent !== null && typeof savedConsent.allowed === 'boolean') {
+            state = savedConsent.allowed ? 'granted' : 'denied';
+        } else if (gpcEnabled) {
+            state = 'denied';
+        }
+
+        gtag('consent', 'default', {
+            'ad_storage': state,
+            'ad_user_data': state,
+            'ad_personalization': state,
+            'analytics_storage': state
+        });
+    })();
+  </script>
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
         new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
     j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-NZ93HPW');</script>
-<!-- End Google Tag Manager -->
+  })(window,document,'script','dataLayer','GTM-NZ93HPW');</script>
+  <!-- End Google Tag Manager -->
 
-<!-- GA4 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-291Z1XREB9"></script>
-<script>
-    window.dataLayer = window.dataLayer || [];
-
-    function gtag() {
-        dataLayer.push(arguments);
-    }
-
+  <!-- GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-291Z1XREB9"></script>
+  <script>
     gtag('js', new Date());
     gtag('config', 'G-291Z1XREB9');
-</script>
-<!-- End GA4 -->
+  </script>
+  <!-- End GA4 -->
 
 
   <script src="https://www.freewill.com/widget.js"></script>
@@ -64,19 +88,37 @@
   <meta property="og:site_name" content="Muttville Senior Dog Rescue">
   <meta property="fb:app_id" content="205874809452907" />
 
-  <link rel="stylesheet" href="/assets/application-15f28ed849eecdc67786134ae9e1101431d2e27668dbdf414010eae379181315.css" media="all" data-turbolinks-track="false" />
+  <link rel="stylesheet" href="/assets/application-7fa9b769d73f2434a65b10a2cabb7125e73b3b0c27c24766cdde9997f55970bf.css" media="all" data-turbolinks-track="false" />
   <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600;800&display=swap" rel="stylesheet">
-  <script src="/assets/application-db49ee3edc38841fec50036d0b9a8c7f363a26f76bc9381c5deaf28882e6b12b.js" data-turbolinks-track="false"></script>
+  <script src="/assets/application-01264c771176a4ab74a832b0c1dd89db94efaa02fd3ad14b7a1f73cb435e53b1.js" data-turbolinks-track="false"></script>
   <meta name="csrf-param" content="authenticity_token" />
-<meta name="csrf-token" content="sASpEN-iWg49bmGXCDEuNLjpEhJXlBCcs5I9VBFAKetk4OProRAhbhkeZ_K-Nf8dlId_3Y5wCS5_lsbmjPFouQ" />
+<meta name="csrf-token" content="9UbGUPEHyXXZ5WsXeAVD6aC5g4ChblzAfFRyjUCQr7jBJ_GrK-iHdh4KsJUb06gEf2wX57XarScb51ovdgdcJw" />
 </head>
 
 
   <body>
-      <!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NZ93HPW"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
+        <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NZ93HPW"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+
+      
+<div id="cookie-consent-modal"
+     class="cookie-consent-modal"
+     data-server-gpc="false">
+
+  <h3>We Value Your Privacy</h3><p>Muttville uses cookies and other similar online technologies (such as Meta and Google pixels) to help our website function, understand visitor engagement and share future Muttville updates. You can opt out of third-party sharing at any time.</p>
+
+  <div class="cookie-consent-modal__actions">
+    <button type="button" id="cookie-consent-opt-out-btn" class="cookie-consent-modal__btn cookie-consent-modal__btn--opt-out">
+      Opt Out
+    </button>
+    <button type="button" id="cookie-consent-accept-btn" class="cookie-consent-modal__btn cookie-consent-modal__btn--accept">
+      Accept
+    </button>
+  </div>
+</div>
 
 
     
@@ -391,7 +433,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="footer-copyright">
     <div class="row px-md-20px">
       <div class="col col-12 px-lg-5px px-md-0">
-        <div class="copyright">&copy; Muttville. All rights reserved.<br/>MUTTVILLE, IT'S NEVER TOO LATE FOR A NEW BEGINNING and the DOG AND CANE logo are registered trademarks&nbsp;of&nbsp;Muttville.<br/>Muttville is a 501(c)(3) nonprofit organization. Tax&nbsp;ID&nbsp;26&#8209;0416747.</div>
+        <div class="copyright">
+          &copy; Muttville. All rights reserved.<br/>
+          MUTTVILLE, IT'S NEVER TOO LATE FOR A NEW BEGINNING and the DOG AND CANE logo are registered trademarks&nbsp;of&nbsp;Muttville.<br/>
+          Muttville is a 501(c)(3) nonprofit organization. Tax&nbsp;ID&nbsp;26&#8209;0416747.
+
+          
+<a id="privacy-policy-doc" target="_blank" href="https://muttville-craft-media.sfo2.digitaloceanspaces.com/dev/Privacy/Muttville-Privacy-Policy-updated-12-2026.pdf">Privacy Policy</a>
+
+    &nbsp;|&nbsp;
+    <a href="#" id="cookie-consent-open-link">Your Privacy Choices</a>
+
+        </div>
 
         <div class="social">
           <div class="grid-social">
