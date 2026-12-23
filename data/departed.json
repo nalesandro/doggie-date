@@ -8150,5 +8150,321 @@
   "last_seen": "2026-12-22T13:58:47+00:00",
   "record_hash": "d9c5082b2e5e",
   "departed_seen": "2026-12-22T23:05:20+00:00"
+ },
+ {
+  "uid": "sfspca:62237247",
+  "source": "sfspca",
+  "source_id": "62237247",
+  "species": "dog",
+  "name": null,
+  "url": "https://www.sfspca.org/sfspca-adoption/62237247/",
+  "sex": "Female",
+  "age_text": "3 months",
+  "age_months": 3,
+  "weight_text": "5 lbs; 8 oz",
+  "weight_lbs": 5.5,
+  "breed": "Chihuahua",
+  "location": null,
+  "story": [
+   "This confident pup is ready to strut their stuff with a new family. They might be a little mischievous, so they’ll be counting on you to teach them what to do instead through patience and love. Puzzle toys, training, and playtime will help keep their mind and body engaged. They’re looking for adopters who will commit to continuing their puppy education and socialization. They can’t wait to meet you!"
+  ],
+  "details": {
+   "Age": "3 months old",
+   "Sex": "Female",
+   "Weight": "5 lbs; 8 oz",
+   "Breed": "Chihuahua"
+  },
+  "photo_urls": [],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261222T230545Z"
+  },
+  "size": "XS",
+  "tags": [],
+  "first_seen": "2026-12-22T00:34:31+00:00",
+  "last_seen": "2026-12-22T23:05:20+00:00",
+  "record_hash": "1b2c6aef37fe",
+  "departed_seen": "2026-12-23T05:59:11+00:00"
+ },
+ {
+  "uid": "sfspca:62237240",
+  "source": "sfspca",
+  "source_id": "62237240",
+  "species": "dog",
+  "name": "Tinsel",
+  "url": "https://www.sfspca.org/sfspca-adoption/62237240/",
+  "sex": "Female",
+  "age_text": "3 months",
+  "age_months": 3,
+  "weight_text": "5 lbs; 11 oz",
+  "weight_lbs": 5.69,
+  "breed": "Chihuahua",
+  "location": null,
+  "story": [
+   "This curious pup is ready to explore what the world has to offer. They might chew or eat weird things as they learn what to do instead, so they’ll be counting on you to teach them through patience and puppy love. They’re looking for adopters who will commit to continuing their puppy education and socialization. They can’t wait to meet you!"
+  ],
+  "details": {
+   "Age": "3 months old",
+   "Sex": "Female",
+   "Weight": "5 lbs; 11 oz",
+   "Breed": "Chihuahua"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/12/9ec20ae6-0b89-41e7-b263-4756e02361f3.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/350d9ca4-29d9-4997-9cad-5bdb385bf1e4.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/47e547ad-3a02-4cbd-bb77-4d746b6f4066.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261222T230545Z"
+  },
+  "size": "XS",
+  "tags": [],
+  "first_seen": "2026-12-22T00:34:31+00:00",
+  "last_seen": "2026-12-22T23:05:20+00:00",
+  "record_hash": "215811e96eff",
+  "departed_seen": "2026-12-23T05:59:11+00:00"
+ },
+ {
+  "uid": "sfspca:61244129",
+  "source": "sfspca",
+  "source_id": "61244129",
+  "species": "dog",
+  "name": null,
+  "url": "https://www.sfspca.org/sfspca-adoption/61244129/",
+  "sex": "Male",
+  "age_text": "8 months",
+  "age_months": 8,
+  "weight_text": "74 lbs; 6 oz",
+  "weight_lbs": 74.38,
+  "breed": "Terrier",
+  "location": null,
+  "story": [
+   "This may be the handsomest big pittie baby ever to grace our halls.",
+   "Say hello to Dice, a gorgeous boy with a perfect personality to boot. In his short time with us, Dice has already proven himself to be an affectionate and social boy. He wants to make friends with everyone (dogs and humans alike!), he loooves leaning in for pets, and he’s just too darn sweet to say no to.",
+   "Dice is still a young boy, which means he’ll need some help in becoming his best self. No one can go through life on their own so Dice would love an adopter who’s ready to give him time, attention, and some good training to get down his foundational behaviors. He already knows the concept of a crate and loves his treats; now he just needs a consistent human to help.",
+   "This handsome boy is ready to see you."
+  ],
+  "details": {
+   "Age": "8 months old",
+   "Sex": "Male",
+   "Weight": "74 lbs; 6 oz",
+   "Breed": "Terrier"
+  },
+  "photo_urls": [],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261222T230545Z"
+  },
+  "size": "L",
+  "tags": [],
+  "first_seen": "2026-12-22T00:34:31+00:00",
+  "last_seen": "2026-12-22T23:05:20+00:00",
+  "record_hash": "318839a0e43f",
+  "departed_seen": "2026-12-23T05:59:11+00:00"
+ },
+ {
+  "uid": "sfspca:61173442",
+  "source": "sfspca",
+  "source_id": "61173442",
+  "species": "dog",
+  "name": "Arlo",
+  "url": "https://www.sfspca.org/sfspca-adoption/61173442/",
+  "sex": "Male",
+  "age_text": "8 months",
+  "age_months": 8,
+  "weight_text": "17 lbs; 3 oz",
+  "weight_lbs": 17.19,
+  "breed": "Chihuahua",
+  "location": null,
+  "story": [
+   "Arlo is a seven-month-old Chihuahua mix who's learning to be brave in the big, wide world. He's still a puppy, with plenty of time to grow in confidence.",
+   "He shines in small-dog playgroups, where he bounds out to play with his friends, and he'd love a dog sibling or local dog pals. He's not suited to a home with young children, whose unpredictability makes him nervous. With time and treats, he's bound to blossom."
+  ],
+  "details": {
+   "Age": "8 months old",
+   "Sex": "Male",
+   "Weight": "17 lbs; 3 oz",
+   "Breed": "Chihuahua"
+  },
+  "photo_urls": [],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261222T230545Z",
+   "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
+  },
+  "size": "S",
+  "dog_friendly": "Yes",
+  "kid_friendly": "No",
+  "kid_min_age": 10,
+  "tags": [],
+  "first_seen": "2026-12-04T19:00:43+00:00",
+  "last_seen": "2026-12-22T23:05:20+00:00",
+  "record_hash": "9b4c3d891024",
+  "departed_seen": "2026-12-23T05:59:11+00:00"
+ },
+ {
+  "uid": "sfspca:62235991",
+  "source": "sfspca",
+  "source_id": "62235991",
+  "species": "dog",
+  "name": "Christmas",
+  "url": "https://www.sfspca.org/sfspca-adoption/62235991/",
+  "sex": "Female",
+  "age_text": "7 months",
+  "age_months": 7,
+  "weight_text": "13 lbs; 11 oz",
+  "weight_lbs": 13.69,
+  "breed": "Chihuahua",
+  "location": null,
+  "story": [
+   "Christmas(time) is here! Happiness and cheer!",
+   "Meet Christmas, a little dog who actually does not know what Christmas is or who Christ is, but she’s happy to be here! This little lady is full of mirth and joy. She adores going for jogs, chasing around toys, and showing you a good time!",
+   "Christmas would love a home for the holidays, no matter what you celebrate. She is open to changing her name (partially because she does not know it at all) and eager to make new friends. Plus, she thinks she may enjoy the benefits that all of these holidays bring… treats anyone?"
+  ],
+  "details": {
+   "Age": "7 months old",
+   "Sex": "Female",
+   "Weight": "13 lbs; 11 oz",
+   "Breed": "Chihuahua"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/12/d06f924e-5d2a-43d3-9404-b194d886777f.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/3858abb0-6a96-4b36-881e-912597c20960.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261222T230545Z"
+  },
+  "size": "S",
+  "tags": [],
+  "first_seen": "2026-12-22T23:05:20+00:00",
+  "last_seen": "2026-12-22T23:05:20+00:00",
+  "record_hash": "5a4705d31acb",
+  "departed_seen": "2026-12-23T05:59:11+00:00"
+ },
+ {
+  "uid": "sfspca:62237236",
+  "source": "sfspca",
+  "source_id": "62237236",
+  "species": "dog",
+  "name": null,
+  "url": "https://www.sfspca.org/sfspca-adoption/62237236/",
+  "sex": "Male",
+  "age_text": "3 years",
+  "age_months": 36,
+  "weight_text": "18 lbs; 8 oz",
+  "weight_lbs": 18.5,
+  "breed": "Chihuahua",
+  "location": null,
+  "story": [
+   "KEVIN!",
+   "While Kevin may have a particularly human name, he’s actually 100% good boy! Kevin came to us from Tulare County Animal Services and he’s settling into the city. He’s still getting the swing of things but boy, oh boy, does he love his treats!",
+   "Kevin is settling in to shelter life but why do that when he can settle into home life instead? He may be somewhat tentative right now but with consistency and patience, he’s sure to bloom.",
+   "We don’t want Kevin to be home alone for the holidays; come adopt him!"
+  ],
+  "details": {
+   "Age": "3 years old",
+   "Sex": "Male",
+   "Weight": "18 lbs; 8 oz",
+   "Breed": "Chihuahua"
+  },
+  "photo_urls": [],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261222T230545Z"
+  },
+  "size": "S",
+  "tags": [],
+  "first_seen": "2026-12-18T21:58:13+00:00",
+  "last_seen": "2026-12-22T23:05:20+00:00",
+  "record_hash": "38dafa953bcf",
+  "departed_seen": "2026-12-23T05:59:11+00:00"
+ },
+ {
+  "uid": "sfspca:62113979",
+  "source": "sfspca",
+  "source_id": "62113979",
+  "species": "dog",
+  "name": "Nina",
+  "url": "https://www.sfspca.org/sfspca-adoption/62113979/",
+  "sex": "Female",
+  "age_text": "4 months",
+  "age_months": 4,
+  "weight_text": "19 lbs; 3 oz",
+  "weight_lbs": 19.19,
+  "breed": "Terrier",
+  "location": null,
+  "story": [
+   "Nina is a confident four-month-old terrier pup who may be a little mischievous. She'll need someone to teach her what to do instead with patience and love.",
+   "Puzzle toys, training and playtime keep her mind and body busy, and she needs a family committed to continuing her puppy training and socialization."
+  ],
+  "details": {
+   "Age": "4 months old",
+   "Sex": "Female",
+   "Weight": "19 lbs; 3 oz",
+   "Breed": "Terrier"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/12/1b68496a-f7ad-4425-b19b-bb7866e2977e-1.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/6f7b410f-1fd6-4384-a1de-682d6a868fee-2.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261222T230545Z",
+   "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
+  },
+  "size": "S",
+  "tags": [],
+  "first_seen": "2026-12-20T21:35:48+00:00",
+  "last_seen": "2026-12-22T23:05:20+00:00",
+  "record_hash": "5f12d069c042",
+  "departed_seen": "2026-12-23T05:59:11+00:00"
+ },
+ {
+  "uid": "sfspca:62086791",
+  "source": "sfspca",
+  "source_id": "62086791",
+  "species": "dog",
+  "name": null,
+  "url": "https://www.sfspca.org/sfspca-adoption/62086791/",
+  "sex": "Female",
+  "age_text": "4 years 1 month",
+  "age_months": 49,
+  "weight_text": "31 lbs; 11 oz",
+  "weight_lbs": 31.69,
+  "breed": "Terrier",
+  "location": null,
+  "story": [
+   "It’s a good girl and she looks somewhat like a bat or a bird of some kind.",
+   "Bristol is a beautiful 4-year-old girl with a perfect personality. She’s gentle and adoring. She likes to lead the way on her walks but will go where you wish if you have chicken and a nice presence.",
+   "This dog is the definition of a quiet, calm, and peaceful presence that is just wonderful to be around. She makes life feel less stressful. She’s the canine equivalent of having a nice, scented candle burning as it snows outside. She’s a wonder.",
+   "Want a good girl?"
+  ],
+  "details": {
+   "Age": "4 years 1 month old",
+   "Sex": "Female",
+   "Weight": "31 lbs; 11 oz",
+   "Breed": "Terrier"
+  },
+  "photo_urls": [],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261222T230545Z"
+  },
+  "size": "M",
+  "tags": [],
+  "first_seen": "2026-12-16T08:32:30+00:00",
+  "last_seen": "2026-12-22T23:05:20+00:00",
+  "record_hash": "e334a1d8b31e",
+  "departed_seen": "2026-12-23T05:59:11+00:00"
  }
 ]
