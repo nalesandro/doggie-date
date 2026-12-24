@@ -8633,5 +8633,196 @@
   "last_seen": "2026-12-23T13:46:58+00:00",
   "record_hash": "a2c29b3a384b",
   "departed_seen": "2026-12-23T22:55:20+00:00"
+ },
+ {
+  "uid": "sfspca:54882238",
+  "source": "sfspca",
+  "source_id": "54882238",
+  "species": "dog",
+  "name": null,
+  "url": "https://www.sfspca.org/sfspca-adoption/54882238/",
+  "sex": "Male",
+  "age_text": "3 years 7 months",
+  "age_months": 43,
+  "weight_text": "32 lbs; 3 oz",
+  "weight_lbs": 32.19,
+  "breed": "Chihuahua",
+  "location": null,
+  "story": [
+   "Are. You. Ready??? to rumble with Davey? Trick question, he is ready to run with you! This delightful little guy, with a gusto for life (and treats!) is ready to go, go, go home with you. Despite some nervousness with new people, this pint-sized fellow is able to bounce back the way only a young pup can – with play and goofiness! Davey has even mastered fetch and is pretty confused why people keep throwing the ball away, but he will go get it for you (again!). Although the city comes with some challenges, skateboards and speedy bikes are a bit scary, Davey has also learned that his city friends will offer treats, cool smelly walks, and lots of fun opportunities to play and be petted.",
+   "If you are hoping for more play in your day, come in in to meet Davey today!"
+  ],
+  "details": {
+   "Age": "3 years 7 months old",
+   "Sex": "Male",
+   "Weight": "32 lbs; 3 oz",
+   "Breed": "Chihuahua"
+  },
+  "photo_urls": [],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261223T225549Z"
+  },
+  "size": "M",
+  "tags": [],
+  "first_seen": "2026-12-14T14:02:16+00:00",
+  "last_seen": "2026-12-23T22:55:20+00:00",
+  "record_hash": "b83034138745",
+  "departed_seen": "2026-12-24T06:01:49+00:00"
+ },
+ {
+  "uid": "sfspca:62237255",
+  "source": "sfspca",
+  "source_id": "62237255",
+  "species": "dog",
+  "name": null,
+  "url": "https://www.sfspca.org/sfspca-adoption/62237255/",
+  "sex": "Female",
+  "age_text": "2 months",
+  "age_months": 2,
+  "weight_text": "10 lbs; 9 oz",
+  "weight_lbs": 10.56,
+  "breed": "Shepherd",
+  "location": null,
+  "story": [
+   "This curious pup is ready to explore what the world has to offer. They might chew or eat weird things as they learn what to do instead, so they’ll be counting on you to teach them through patience and puppy love. They’re looking for adopters who will commit to continuing their puppy education and socialization. They can’t wait to meet you!"
+  ],
+  "details": {
+   "Age": "2 months old",
+   "Sex": "Female",
+   "Weight": "10 lbs; 9 oz",
+   "Breed": "Shepherd"
+  },
+  "photo_urls": [],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261223T225549Z"
+  },
+  "size": "S",
+  "tags": [],
+  "first_seen": "2026-12-22T23:05:20+00:00",
+  "last_seen": "2026-12-23T22:55:20+00:00",
+  "record_hash": "4b92c0360ea7",
+  "departed_seen": "2026-12-24T06:01:49+00:00"
+ },
+ {
+  "uid": "sfspca:62230324",
+  "source": "sfspca",
+  "source_id": "62230324",
+  "species": "dog",
+  "name": "Lumi",
+  "url": "https://www.sfspca.org/sfspca-adoption/62230324/",
+  "sex": "Female",
+  "age_text": "2 months",
+  "age_months": 2,
+  "weight_text": "11 lbs; 3 oz",
+  "weight_lbs": 11.19,
+  "breed": "Doberman Pinscher",
+  "location": null,
+  "story": [
+   "This confident pup is ready to strut their stuff with a new family. They might be a little mischievous, so they’ll be counting on you to teach them what to do instead through patience and love. Puzzle toys, training, and playtime will help keep their mind and body engaged. They’re looking for adopters who will commit to continuing their puppy education and socialization. They can’t wait to meet you!"
+  ],
+  "details": {
+   "Age": "2 months old",
+   "Sex": "Female",
+   "Weight": "11 lbs; 3 oz",
+   "Breed": "Doberman Pinscher"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/12/f2611ac7-72ca-4e0b-8bcf-eba589a78f08.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/f79e6f85-8ae3-462c-8c60-d00ee240f4d5.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/259bb284-5c5b-487c-8443-398b57e438a7.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261223T225549Z"
+  },
+  "size": "S",
+  "tags": [],
+  "first_seen": "2026-12-21T05:38:57+00:00",
+  "last_seen": "2026-12-23T22:55:20+00:00",
+  "record_hash": "94e2ed99b3a8",
+  "departed_seen": "2026-12-24T06:01:49+00:00"
+ },
+ {
+  "uid": "sfspca:61711927",
+  "source": "sfspca",
+  "source_id": "61711927",
+  "species": "dog",
+  "name": "Natty Gann",
+  "url": "https://www.sfspca.org/sfspca-adoption/61711927/",
+  "sex": "Female",
+  "age_text": "3 years 3 months",
+  "age_months": 39,
+  "weight_text": "43 lbs; 3 oz",
+  "weight_lbs": 43.19,
+  "breed": "Terrier",
+  "location": null,
+  "story": [
+   "Natty Gann is a terrier and pit bull mix with a city dog's spirit who likes to take on the world at her own pace.",
+   "She's shy at first, then very loving, and she'd love to learn and play with her new people. Her ideal days include long walks, treats, some quiet weekend time together and the occasional trip to the toy store."
+  ],
+  "details": {
+   "Age": "3 years 3 months old",
+   "Sex": "Female",
+   "Weight": "43 lbs; 3 oz",
+   "Breed": "Terrier"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/11/941d3fe8-50af-4b04-acfc-ec5a13c5449e.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/11/63162493-8477-40f8-8b25-73f07e57a6e6.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/11/174743b0-2e82-4e77-970f-68e36f51718b.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261223T225549Z",
+   "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
+  },
+  "size": "M",
+  "tags": [],
+  "first_seen": "2026-12-04T15:51:04+00:00",
+  "last_seen": "2026-12-23T22:55:20+00:00",
+  "record_hash": "6c9f04aa1971",
+  "departed_seen": "2026-12-24T06:01:49+00:00"
+ },
+ {
+  "uid": "sfspca:62237259",
+  "source": "sfspca",
+  "source_id": "62237259",
+  "species": "dog",
+  "name": null,
+  "url": "https://www.sfspca.org/sfspca-adoption/62237259/",
+  "sex": "Male",
+  "age_text": "2 months",
+  "age_months": 2,
+  "weight_text": "9 lbs; 8 oz",
+  "weight_lbs": 9.5,
+  "breed": "Shepherd",
+  "location": null,
+  "story": [
+   "This curious pup is ready to explore what the world has to offer. They might chew or eat weird things as they learn what to do instead, so they’ll be counting on you to teach them through patience and puppy love. They’re looking for adopters who will commit to continuing their puppy education and socialization. They can’t wait to meet you!"
+  ],
+  "details": {
+   "Age": "2 months old",
+   "Sex": "Male",
+   "Weight": "9 lbs; 8 oz",
+   "Breed": "Shepherd"
+  },
+  "photo_urls": [],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261223T225549Z"
+  },
+  "size": "S",
+  "tags": [],
+  "first_seen": "2026-12-22T23:05:20+00:00",
+  "last_seen": "2026-12-23T22:55:20+00:00",
+  "record_hash": "db45e333e35f",
+  "departed_seen": "2026-12-24T06:01:49+00:00"
  }
 ]
