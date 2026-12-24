@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:51:17+00:00",
+ "updated": "2026-12-24T22:52:54+00:00",
  "shelters": {
   "muttville": {
    "name": "Muttville Senior Dog Rescue",
@@ -16,8 +16,809 @@
    "how_to_adopt": "https://www.sfspca.org/adoptions/#process"
   }
  },
- "count": 60,
+ "count": 74,
  "pets": [
+  {
+   "uid": "muttville:jinx-14655",
+   "source": "muttville",
+   "source_id": "jinx-14655",
+   "species": "dog",
+   "name": "Jinx",
+   "url": "https://muttville.org/mutt/jinx-14655",
+   "sex": "Male",
+   "age_text": "Est. 8 yrs",
+   "age_months": 96,
+   "weight_text": "18 lbs (small)",
+   "weight_lbs": 18.0,
+   "size": "S",
+   "breed": "Terrier",
+   "location": null,
+   "status": "Available",
+   "cat_friendly": "Yes",
+   "tags": [],
+   "story": [
+    "Bad luck? Not with Jinx around! This scruffy little sweetheart has the cutest face and the kind of charm that’s impossible to resist. He’s a quiet, shy guy at first, but bring out the treats and watch him start to come around! Jinx gets along just fine with other dogs and has a gentle, easygoing nature that makes him such a special little guy. Now he’s ready for a little Halloween magic of his own: a home where he can feel safe, build his confidence, and show the world just how much sweetness is hiding behind that precious face. Who knew getting Jinxed could be such a good thing?",
+    "Here’s some notes from his foster :",
+    "Jinx is a special, sweet boy who is blossoming more and more each day! When he first arrived at Muttville, he was a little nervous and preferred to take in the world from a comfortable distance. It’s been so lovely watching his confidence grow! Jinx enjoys gentle pets and spending time with his people, and these days, you’ll often find him following me around or putting his front paws in my lap to ask for some affection. He’s even started discovering his playful side, joining in on a few play sessions and chase games! I think having other social, confident dogs around has been wonderful for him and helped show him just how fun the world can be.",
+    "Jinx has been an absolute breeze to introduce to our pack of four resident dogs. He occasionally joins in with them but is generally happy to do his own thing and peacefully coexist with his canine companions. Having come from the Central Valley, city life was a whole new experience for Jinx and initially a little intimidating. He’s made wonderful progress, though, and is becoming much more confident enjoying walks and exploring the world around him. He also loves having the freedom to wander out into the backyard, find a sunny spot, and enjoy some independent sunbathing. Jinx would make a wonderful companion for someone who appreciates a gentle, easygoing pup who is happy to share in life’s little moments, whether that’s a leisurely walk, a little playtime, or simply keeping you company on a sunny afternoon. He’s a lovely boy with so much sweetness to share!"
+   ],
+   "details": {
+    "Breed": "Terrier",
+    "Sex": "Male",
+    "Weight": "18 lbs (small)",
+    "Est. age": "8 yrs",
+    "Status": "Available",
+    "Cat friendly": "Yes"
+   },
+   "listing_card_text": "Jinx",
+   "meta": {
+    "og_title": "Jinx",
+    "description": "Terrier | Male | 18 lbs (small) | Status: Available. Bad luck? Not with Jinx around! This scruffy little sweetheart has the cutest face and the kind of charm that’s impossible to resist. He’s a quiet, shy guy at first, but bring out the treats and watch him start to come around! Jinx gets along just fine with..."
+   },
+   "page_text": "All\nAvailable\nMutts\nJinx\nMale\n18 lbs (small)\nEst. age: 8 yrs\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/jinx-14655\nBad luck? Not with Jinx around! This scruffy little sweetheart has the cutest face and the kind of charm that’s impossible to resist. He’s a quiet, shy guy at first, but bring out the treats and watch him start to come around! Jinx gets along just fine with other dogs and has a gentle, easygoing nature that makes him such a special little guy. Now he’s ready for a little Halloween magic of his own: a home where he can feel safe, build his confidence, and show the world just how much sweetness is hiding behind that precious face. Who knew getting Jinxed could be such a good thing?\nHere’s some notes from his foster :\nJinx is a special, sweet boy who is blossoming more and more each day! When he first arrived at Muttville, he was a little nervous and preferred to take in the world from a comfortable distance. It’s been so lovely watching his confidence grow! Jinx enjoys gentle pets and spending time with his people, and these days, you’ll often find him following me around or putting his front paws in my lap to ask for some affection. He’s even started discovering his playful side, joining in on a few play sessions and chase games! I think having other social, confident dogs around has been wonderful for him and helped show him just how fun the world can be.\nJinx has been an absolute breeze to introduce to our pack of four resident dogs. He occasionally joins in with them but is generally happy to do his own thing and peacefully coexist with his canine companions. Having come from the Central Valley, city life was a whole new experience for Jinx and initially a little intimidating. He’s made wonderful progress, though, and is becoming much more confident enjoying walks and exploring the world around him. He also loves having the freedom to wander out into the backyard, find a sunny spot, and enjoy some independent sunbathing. Jinx would make a wonderful companion for someone who appreciates a gentle, easygoing pup who is happy to share in life’s little moments, whether that’s a leisurely walk, a little playtime, or simply keeping you company on a sunny afternoon. He’s a lovely boy with so much sweetness to share!\nHow to Adopt\nDonate",
+   "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100005-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100011-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100010-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100008-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100004-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100001-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100002-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100006-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100007-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100009-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100012-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100013-lg.jpg"
+   ],
+   "first_seen": "2026-12-24T22:52:54+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "9d157a2eb5af",
+   "photos": [
+    "photos/muttville-jinx-14655-1.jpg",
+    "photos/muttville-jinx-14655-2.jpg",
+    "photos/muttville-jinx-14655-3.jpg",
+    "photos/muttville-jinx-14655-4.jpg"
+   ]
+  },
+  {
+   "uid": "muttville:welford-park-14883",
+   "source": "muttville",
+   "source_id": "welford-park-14883",
+   "species": "dog",
+   "name": "Welford Park",
+   "url": "https://muttville.org/mutt/welford-park-14883",
+   "sex": "Male",
+   "age_text": "Est. 8 yrs",
+   "age_months": 96,
+   "weight_text": "12 lbs (small)",
+   "weight_lbs": 12.0,
+   "size": "S",
+   "breed": "Shih tzu",
+   "location": null,
+   "status": "Available",
+   "cat_friendly": "Yes",
+   "tags": [],
+   "story": [
+    "Welford Park is ready to bake his way right into your heart! This adorable senior Shih Tzu may not have a full set of teeth, but he certainly has a whole lot of personality! With his irresistible cuteness and silly charm, he’s sure to bring a smile to your face. He’s a friendly fellow who gets along with both people and other dogs, making him a wonderful little companion. He has clearly mastered the art of being adorable without even trying. If you’re looking for a lovable companion with plenty of charm, Welford Park is ready for his next big adventure: finding a forever home!"
+   ],
+   "details": {
+    "Breed": "Shih tzu",
+    "Sex": "Male",
+    "Weight": "12 lbs (small)",
+    "Est. age": "8 yrs",
+    "Status": "Available",
+    "Cat friendly": "Yes"
+   },
+   "listing_card_text": "Welford Park",
+   "meta": {
+    "og_title": "Welford Park",
+    "description": "Shih tzu | Male | 12 lbs (small) | Status: Available. Welford Park is ready to bake his way right into your heart! This adorable senior Shih Tzu may not have a full set of teeth, but he certainly has a whole lot of personality! With his irresistible cuteness and silly charm, he’s sure to bring a smile to your..."
+   },
+   "page_text": "All\nAvailable\nMutts\nWelford Park\nMale\n12 lbs (small)\nEst. age: 8 yrs\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/welford-park-14883\nWelford Park is ready to bake his way right into your heart! This adorable senior Shih Tzu may not have a full set of teeth, but he certainly has a whole lot of personality! With his irresistible cuteness and silly charm, he’s sure to bring a smile to your face. He’s a friendly fellow who gets along with both people and other dogs, making him a wonderful little companion. He has clearly mastered the art of being adorable without even trying. If you’re looking for a lovable companion with plenty of charm, Welford Park is ready for his next big adventure: finding a forever home!\nHow to Adopt\nDonate",
+   "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116430-100007-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116430-100001-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116430-100002-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116430-100003-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116430-100004-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116430-100005-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116430-100006-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116430-100008-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116430-100009-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116430-100010-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116430-100011-lg.jpg"
+   ],
+   "first_seen": "2026-12-24T22:52:54+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "6742df371055",
+   "photos": [
+    "photos/muttville-welford-park-14883-1.jpg",
+    "photos/muttville-welford-park-14883-2.jpg",
+    "photos/muttville-welford-park-14883-3.jpg",
+    "photos/muttville-welford-park-14883-4.jpg"
+   ]
+  },
+  {
+   "uid": "muttville:madeleine-14802",
+   "source": "muttville",
+   "source_id": "madeleine-14802",
+   "species": "dog",
+   "name": "Madeleine",
+   "url": "https://muttville.org/mutt/madeleine-14802",
+   "sex": "Female",
+   "age_text": "Est. 9 yrs",
+   "age_months": 108,
+   "weight_text": "18 lbs (small)",
+   "weight_lbs": 18.0,
+   "size": "S",
+   "breed": "Chihuahua",
+   "location": null,
+   "status": "Available",
+   "cat_friendly": "Unknown",
+   "tags": [],
+   "story": [
+    "Madeleine has amazing eyebrows, and we need you to be ready for that. They do a lot of the talking, whether she’s looking surprised, judgy, or hinting that a snack would be nice. She’s a pretty mixed-breed Chihuahua girl who’s just plain happy to be here, and even happier when she’s in a lap. Once she’s settled in, she looks like she found the best seat in the house and sees no reason to discuss it. Her good mood is contagious, and her face will keep you entertained for hours. If you’ve got a warm lap and a good sense of humor, she’s ready to move in and quietly question all your life choices.",
+    "Here’s some notes from her foster :",
+    "She’s cute, playful, calm at home. Excited to see you come back home. When you put your hand out to her, she puts her head out to encourage you to pet her. She snores sometimes, which can be cute."
+   ],
+   "details": {
+    "Breed": "Chihuahua",
+    "Sex": "Female",
+    "Weight": "18 lbs (small)",
+    "Est. age": "9 yrs",
+    "Status": "Available",
+    "Cat friendly": "Unknown"
+   },
+   "listing_card_text": "Madeleine",
+   "meta": {
+    "og_title": "Madeleine",
+    "description": "Chihuahua | Female | 18 lbs (small) | Status: Available. Madeleine has amazing eyebrows, and we need you to be ready for that. They do a lot of the talking, whether she's looking surprised, judgy, or hinting that a snack would be nice. She's a pretty mixed-breed Chihuahua girl who's just plain happy to be here,..."
+   },
+   "page_text": "All\nAvailable\nMutts\nMadeleine\nFemale\n18 lbs (small)\nEst. age: 9 yrs\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/madeleine-14802\nMadeleine has amazing eyebrows, and we need you to be ready for that. They do a lot of the talking, whether she’s looking surprised, judgy, or hinting that a snack would be nice. She’s a pretty mixed-breed Chihuahua girl who’s just plain happy to be here, and even happier when she’s in a lap. Once she’s settled in, she looks like she found the best seat in the house and sees no reason to discuss it. Her good mood is contagious, and her face will keep you entertained for hours. If you’ve got a warm lap and a good sense of humor, she’s ready to move in and quietly question all your life choices.\nHere’s some notes from her foster :\nShe’s cute, playful, calm at home. Excited to see you come back home. When you put your hand out to her, she puts her head out to encourage you to pet her. She snores sometimes, which can be cute.\nHow to Adopt\nDonate",
+   "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116341-100008-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116341-100001-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116341-100004-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116341-100002-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116341-100003-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116341-100005-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116341-100006-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116341-100007-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116341-100009-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116341-100010-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116341-100011-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116341-100012-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116341-100013-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116341-100014-lg.jpg"
+   ],
+   "first_seen": "2026-12-24T22:52:54+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "ade50d490342",
+   "photos": [
+    "photos/muttville-madeleine-14802-1.jpg",
+    "photos/muttville-madeleine-14802-2.jpg",
+    "photos/muttville-madeleine-14802-3.jpg",
+    "photos/muttville-madeleine-14802-4.jpg"
+   ]
+  },
+  {
+   "uid": "muttville:malt-14894",
+   "source": "muttville",
+   "source_id": "malt-14894",
+   "species": "dog",
+   "name": "Malt",
+   "url": "https://muttville.org/mutt/malt-14894",
+   "sex": "Male",
+   "age_text": "Est. 7 yrs",
+   "age_months": 84,
+   "weight_text": "23 lbs (medium)",
+   "weight_lbs": 23.0,
+   "size": "M",
+   "breed": "Pug",
+   "location": null,
+   "status": "Available",
+   "cat_friendly": "Unknown",
+   "tags": [],
+   "story": [
+    "Welcome to Muttville, and have we got a sweet treat for you! Malt is a perfect pug with a simply stunning underbite who has traveled far and wide to make it to Muttville. His goal? Find a forever family that is just as sweet as he is. If we had to guess the flavor of this Malt, we’d say chocolate – he’s got dark, floppy ears and the sable snoot that makes his white underbite pop. Throw in his dapper orange harness and Malt is ready to party! He’s a strong advocate for eating dessert first and enjoying life’s simple pleasures, which is something most of us could do more of. If you need a reminder that life can be sweet, why don’t you come try a Malt?"
+   ],
+   "details": {
+    "Breed": "Pug",
+    "Sex": "Male",
+    "Weight": "23 lbs (medium)",
+    "Est. age": "7 yrs",
+    "Status": "Available",
+    "Cat friendly": "Unknown"
+   },
+   "listing_card_text": "Malt",
+   "meta": {
+    "og_title": "Malt",
+    "description": "Pug | Male | 23 lbs (medium) | Status: Available. Welcome to Muttville, and have we got a sweet treat for you!  Malt is a perfect pug with a simply stunning underbite who has traveled far and wide to make it to Muttville.  His goal?  Find a forever family that is just as sweet as he is.  If we had to guess the..."
+   },
+   "page_text": "All\nAvailable\nMutts\nMalt\nMale\n23 lbs (medium)\nEst. age: 7 yrs\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/malt-14894\nWelcome to Muttville, and have we got a sweet treat for you!  Malt is a perfect pug with a simply stunning underbite who has traveled far and wide to make it to Muttville.  His goal?  Find a forever family that is just as sweet as he is.  If we had to guess the flavor of this Malt, we’d say chocolate – he’s got dark, floppy ears and the sable snoot that makes his white underbite pop.  Throw in his dapper orange harness and Malt is ready to party!  He’s a strong advocate for eating dessert first and enjoying life’s simple pleasures, which is something most of us could do more of.  If you need a reminder that life can be sweet, why don’t you come try a Malt?\nHow to Adopt\nDonate",
+   "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116437-100001-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116437-100002-lg.jpg"
+   ],
+   "first_seen": "2026-12-24T22:52:54+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "44b5d1e5780f",
+   "photos": [
+    "photos/muttville-malt-14894-1.jpg",
+    "photos/muttville-malt-14894-2.jpg"
+   ]
+  },
+  {
+   "uid": "muttville:custard-cream-14889",
+   "source": "muttville",
+   "source_id": "custard-cream-14889",
+   "species": "dog",
+   "name": "Custard Cream",
+   "url": "https://muttville.org/mutt/custard-cream-14889",
+   "sex": "Male",
+   "age_text": "Est. 10 yrs",
+   "age_months": 120,
+   "weight_text": "11 lbs (small)",
+   "weight_lbs": 11.0,
+   "size": "S",
+   "breed": "Chihuahua, short coat",
+   "location": null,
+   "status": "Available",
+   "cat_friendly": "Unknown",
+   "tags": [],
+   "story": [
+    "Custard Cream is an adorable chihuahua boy who comes to us from the Good Dog Ranch, which makes sense because he’s a very good boy! A lovely gent the color of custard, he wants to let you know that a Custard Cream is essentially a sandwich cookie, and he’s looking for a family that can sandwich him in their love. Like all the pups this week, Custard Cream is a treat aficionado who would like to sample all the offerings we have during Bake-Off week, but he knows that nothing tastes as good as a meal that’s home cooked. He just needs a home first, hint hint. If you think you can help him out, he’s taking appointments at Muttville HQ and he hopes to see you there!"
+   ],
+   "details": {
+    "Breed": "Chihuahua, short coat",
+    "Sex": "Male",
+    "Weight": "11 lbs (small)",
+    "Est. age": "10 yrs",
+    "Status": "Available",
+    "Cat friendly": "Unknown"
+   },
+   "listing_card_text": "Custard Cream",
+   "meta": {
+    "og_title": "Custard Cream",
+    "description": "Chihuahua, short coat | Male | 11 lbs (small) | Status: Available. Custard Cream is an adorable chihuahua boy who comes to us from the Good Dog Ranch, which makes sense because he’s a very good boy!  A lovely gent the color of custard, he wants to let you know that a Custard Cream is essentially a sandwich..."
+   },
+   "page_text": "All\nAvailable\nMutts\nCustard Cream\nMale\n11 lbs (small)\nEst. age: 10 yrs\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/custard-cream-14889\nCustard Cream is an adorable chihuahua boy who comes to us from the Good Dog Ranch, which makes sense because he’s a very good boy!  A lovely gent the color of custard, he wants to let you know that a Custard Cream is essentially a sandwich cookie, and he’s looking for a family that can sandwich him in their love.  Like all the pups this week, Custard Cream is a treat aficionado who would like to sample all the offerings we have during Bake-Off week, but he knows that nothing tastes as good as a meal that’s home cooked.  He just needs a home first, hint hint.  If you think you can help him out, he’s taking appointments at Muttville HQ and he hopes to see you there!\nHow to Adopt\nDonate",
+   "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116432-100003-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116432-100001-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116432-100002-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116432-100004-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116432-100005-lg.jpg"
+   ],
+   "first_seen": "2026-12-24T22:52:54+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "a7823f6653c0",
+   "photos": [
+    "photos/muttville-custard-cream-14889-1.jpg",
+    "photos/muttville-custard-cream-14889-2.jpg",
+    "photos/muttville-custard-cream-14889-3.jpg",
+    "photos/muttville-custard-cream-14889-4.jpg"
+   ]
+  },
+  {
+   "uid": "muttville:pavlova-14887",
+   "source": "muttville",
+   "source_id": "pavlova-14887",
+   "species": "dog",
+   "name": "Pavlova",
+   "url": "https://muttville.org/mutt/pavlova-14887",
+   "sex": "Female",
+   "age_text": "Est. 10 yrs",
+   "age_months": 120,
+   "weight_text": "8 lbs (small)",
+   "weight_lbs": 8.0,
+   "size": "S",
+   "breed": "Poodle, miniature",
+   "location": null,
+   "status": "Available",
+   "cat_friendly": "Yes",
+   "tags": [],
+   "story": [
+    "The first thing you’ll notice about Pavlova is her lovely smile – this little lady has quite the impressive underbite! The next is that she’s a mini poodle as light and airy as her namesake suggests – you might think she’d float away on a cloud of meringue. And talk about sweetness – this sweet senior is very cuddly and enjoys snuggling with volunteers and a good scratch behind the ears. She takes treats oh so gently (being a treat herself, maybe she knows how they feel?), and she’s just a polite, well-manner gal who is looking for a comfy place to spend her golden years. If your sweet tooth feels like something has been missing, why not add a Pavlova to your family?",
+    "Here’s some notes from her foster :",
+    "This sweet little lady is as light, gentle, and easy to love as her namesake dessert.",
+    "Pavlova has wonderful house manners and walks well on the leash. She’s social and gentle with everyone she meets—humans and other dogs alike—making her a happy, adaptable match for just about any loving home. When she’s not out enjoying a stroll, her favorite pastimes are curling up for a cuddle and catching up on her beauty rest.",
+    "Pavlova only wants to love and be loved. She is headed in for her “Muttville Makeover” dental cleaning on Tuesday, and she can’t wait to show off her fresh new smile to her forever family, just in time for Christmas!"
+   ],
+   "details": {
+    "Breed": "Poodle, miniature",
+    "Sex": "Female",
+    "Weight": "8 lbs (small)",
+    "Est. age": "10 yrs",
+    "Status": "Available",
+    "Cat friendly": "Yes"
+   },
+   "listing_card_text": "Pavlova",
+   "meta": {
+    "og_title": "Pavlova",
+    "description": "Poodle, miniature | Female | 8 lbs (small) | Status: Available. The first thing you’ll notice about Pavlova is her lovely smile – this little lady has quite the impressive underbite!  The next is that she’s a mini poodle as light and airy as her namesake suggests – you might think she’d float away on a cloud of..."
+   },
+   "page_text": "All\nAvailable\nMutts\nPavlova\nFemale\n8 lbs (small)\nEst. age: 10 yrs\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/pavlova-14887\nThe first thing you’ll notice about Pavlova is her lovely smile – this little lady has quite the impressive underbite!  The next is that she’s a mini poodle as light and airy as her namesake suggests – you might think she’d float away on a cloud of meringue.  And talk about sweetness – this sweet senior is very cuddly and enjoys snuggling with volunteers and a good scratch behind the ears.  She takes treats oh so gently (being a treat herself, maybe she knows how they feel?), and she’s just a polite, well-manner gal who is looking for a comfy place to spend her golden years.  If your sweet tooth feels like something has been missing, why not add a Pavlova to your family?\nHere’s some notes from her foster :\nThis sweet little lady is as light, gentle, and easy to love as her namesake dessert.\nPavlova has wonderful house manners and walks well on the leash. She’s social and gentle with everyone she meets—humans and other dogs alike—making her a happy, adaptable match for just about any loving home. When she’s not out enjoying a stroll, her favorite pastimes are curling up for a cuddle and catching up on her beauty rest.\nPavlova only wants to love and be loved. She is headed in for her “Muttville Makeover” dental cleaning on Tuesday, and she can’t wait to show off her fresh new smile to her forever family, just in time for Christmas!\nHow to Adopt\nDonate",
+   "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116428-100009-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116428-100003-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116428-100001-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116428-100002-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116428-100004-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116428-100005-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116428-100006-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116428-100007-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116428-100008-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116428-100010-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116428-100011-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116428-100012-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116428-100013-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116428-100014-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116428-100015-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116428-100016-lg.jpg"
+   ],
+   "first_seen": "2026-12-24T22:52:54+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "82db8127e61c",
+   "photos": [
+    "photos/muttville-pavlova-14887-1.jpg",
+    "photos/muttville-pavlova-14887-2.jpg",
+    "photos/muttville-pavlova-14887-3.jpg",
+    "photos/muttville-pavlova-14887-4.jpg"
+   ]
+  },
+  {
+   "uid": "muttville:showstopper-14888",
+   "source": "muttville",
+   "source_id": "showstopper-14888",
+   "species": "dog",
+   "name": "Showstopper",
+   "url": "https://muttville.org/mutt/showstopper-14888",
+   "sex": "Female",
+   "age_text": "Est. 8 yrs",
+   "age_months": 96,
+   "weight_text": "21 lbs (medium)",
+   "weight_lbs": 21.0,
+   "size": "M",
+   "breed": "Mixed breed (small)",
+   "location": null,
+   "status": "Available",
+   "cat_friendly": "Unknown",
+   "tags": [],
+   "story": [
+    "Just like a showstopper on The Great British Bake Off, this beautiful girl is sure to steal the spotlight and win your heart! Showstopper is a senior mixed-breed lady with a gentle personality. This easygoing girl has perfected the art of enjoying life’s simple pleasures and sharing affection with those around her. She may be a little older, but she still enjoys getting out for walks and some exercise before settling in for some well-deserved relaxation. She’s the kind of companion who reminds us that sometimes the best things in life are the quiet moments, a little affection, a leisurely stroll, and having a loving friend by your side. If you’re looking for a gentle, laid-back companion who enjoys a nice balance of activity and relaxation, Showstopper might just be the perfect recipe for happiness."
+   ],
+   "details": {
+    "Breed": "Mixed breed (small)",
+    "Sex": "Female",
+    "Weight": "21 lbs (medium)",
+    "Est. age": "8 yrs",
+    "Status": "Available",
+    "Cat friendly": "Unknown"
+   },
+   "listing_card_text": "Showstopper",
+   "meta": {
+    "og_title": "Showstopper",
+    "description": "Mixed breed (small) | Female | 21 lbs (medium) | Status: Available. Just like a showstopper on The Great British Bake Off, this beautiful girl is sure to steal the spotlight and win your heart! Showstopper is a senior mixed-breed lady with a gentle personality. This easygoing girl has perfected the art of..."
+   },
+   "page_text": "All\nAvailable\nMutts\nShowstopper\nFemale\n21 lbs (medium)\nEst. age: 8 yrs\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/showstopper-14888\nJust like a showstopper on The Great British Bake Off, this beautiful girl is sure to steal the spotlight and win your heart! Showstopper is a senior mixed-breed lady with a gentle personality. This easygoing girl has perfected the art of enjoying life’s simple pleasures and sharing affection with those around her. She may be a little older, but she still enjoys getting out for walks and some exercise before settling in for some well-deserved relaxation. She’s the kind of companion who reminds us that sometimes the best things in life are the quiet moments, a little affection, a leisurely stroll, and having a loving friend by your side. If you’re looking for a gentle, laid-back companion who enjoys a nice balance of activity and relaxation, Showstopper might just be the perfect recipe for happiness.\nHow to Adopt\nDonate",
+   "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116431-100008-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116431-100002-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116431-100001-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116431-100003-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116431-100004-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116431-100005-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116431-100006-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116431-100007-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116431-100009-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116431-100010-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116431-100011-lg.jpg"
+   ],
+   "first_seen": "2026-12-24T22:52:54+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "1a55d26e28ca",
+   "photos": [
+    "photos/muttville-showstopper-14888-1.jpg",
+    "photos/muttville-showstopper-14888-2.jpg",
+    "photos/muttville-showstopper-14888-3.jpg",
+    "photos/muttville-showstopper-14888-4.jpg"
+   ]
+  },
+  {
+   "uid": "muttville:nigella-14891",
+   "source": "muttville",
+   "source_id": "nigella-14891",
+   "species": "dog",
+   "name": "Nigella",
+   "url": "https://muttville.org/mutt/nigella-14891",
+   "sex": "Female",
+   "age_text": "Est. 12 yrs",
+   "age_months": 144,
+   "weight_text": "9 lbs (small)",
+   "weight_lbs": 9.0,
+   "size": "S",
+   "breed": "Chihuahua",
+   "location": null,
+   "status": "Available",
+   "cat_friendly": "Unknown",
+   "tags": [],
+   "story": [
+    "“On your marks, get set, bake!” The epitome of discernment, charming chihuahua Nigella is here to test all of your baked goods … or savory dishes…or anything you’d care to share, really. As an added bonus, she’s not too picky and is an easy judge – she thinks everything is just wonderful! This cream-colored cutie may seem a little shy at first, but when she warms up, her personality expands just like bread rising in the oven. Nigella has a sweet face and golden-brown ears designed to hear every comment in the kitchen, so she knows how your dish will turn out even before you do. But she’s always ready with some handy advice and some suggestions to help you improve!"
+   ],
+   "details": {
+    "Breed": "Chihuahua",
+    "Sex": "Female",
+    "Weight": "9 lbs (small)",
+    "Est. age": "12 yrs",
+    "Status": "Available",
+    "Cat friendly": "Unknown"
+   },
+   "listing_card_text": "Nigella",
+   "meta": {
+    "og_title": "Nigella",
+    "description": "Chihuahua | Female | 9 lbs (small) | Status: Available. “On your marks, get set, bake!”  The epitome of discernment, charming chihuahua Nigella is here to test all of your baked goods … or savory dishes…or anything you’d care to share, really.  As an added bonus, she’s not too picky and is an easy judge – she..."
+   },
+   "page_text": "All\nAvailable\nMutts\nNigella\nFemale\n9 lbs (small)\nEst. age: 12 yrs\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/nigella-14891\n“On your marks, get set, bake!”  The epitome of discernment, charming chihuahua Nigella is here to test all of your baked goods … or savory dishes…or anything you’d care to share, really.  As an added bonus, she’s not too picky and is an easy judge – she thinks everything is just wonderful!  This cream-colored cutie may seem a little shy at first, but when she warms up, her personality expands just like bread rising in the oven.  Nigella has a sweet face and golden-brown ears designed to hear every comment in the kitchen, so she knows how your dish will turn out even before you do.  But she’s always ready with some handy advice and some suggestions to help you improve!\nHow to Adopt\nDonate",
+   "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116434-100012-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116434-100010-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116434-100001-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116434-100002-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116434-100003-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116434-100004-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116434-100005-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116434-100006-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116434-100007-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116434-100008-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116434-100009-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116434-100011-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116434-100013-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116434-100014-lg.jpg"
+   ],
+   "first_seen": "2026-12-24T22:52:54+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "b49d0c8b4803",
+   "photos": [
+    "photos/muttville-nigella-14891-1.jpg",
+    "photos/muttville-nigella-14891-2.jpg",
+    "photos/muttville-nigella-14891-3.jpg",
+    "photos/muttville-nigella-14891-4.jpg"
+   ]
+  },
+  {
+   "uid": "muttville:klondike-14901",
+   "source": "muttville",
+   "source_id": "klondike-14901",
+   "species": "dog",
+   "name": "Klondike",
+   "url": "https://muttville.org/mutt/klondike-14901",
+   "sex": "Male",
+   "age_text": "Est. 9 yrs",
+   "age_months": 108,
+   "weight_text": "50 lbs (large)",
+   "weight_lbs": 50.0,
+   "size": "L",
+   "breed": "Poodle, standard/mix",
+   "location": null,
+   "status": "Available",
+   "cat_friendly": "Unknown",
+   "tags": [],
+   "story": [
+    "What would you do for a Klondike bar? Or in this case, a Klondike standard poodle? His poodly heritage may not be immediately apparent, as he thought he’d try a buzz cut this holiday season (hey, we’ve all made questionable hairstyle choices), but when it grows back, we’re sure it’ll be as gray and fluffy as you’d expect. An affable chap, Klondike gets along well with other dogs and is pretty easygoing with the people, although he turns on the charm when he wants to separate you from your treats. Although he’s a little chubby, so he can’t have TOO many treats (which doesn’t mean that he won’t try!). And he can work off the extra calories on his walks, which he loves, so it’s a win-win!"
+   ],
+   "details": {
+    "Breed": "Poodle, standard/mix",
+    "Sex": "Male",
+    "Weight": "50 lbs (large)",
+    "Est. age": "9 yrs",
+    "Status": "Available",
+    "Cat friendly": "Unknown"
+   },
+   "listing_card_text": "Klondike",
+   "meta": {
+    "og_title": "Klondike",
+    "description": "Poodle, standard/mix | Male | 50 lbs (large) | Status: Available. What would you do for a Klondike bar?  Or in this case, a Klondike standard poodle?  His poodly heritage may not be immediately apparent, as he thought he’d try a buzz cut this holiday season (hey, we’ve all made questionable hairstyle choices),..."
+   },
+   "page_text": "All\nAvailable\nMutts\nKlondike\nMale\n50 lbs (large)\nEst. age: 9 yrs\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/klondike-14901\nWhat would you do for a Klondike bar?  Or in this case, a Klondike standard poodle?  His poodly heritage may not be immediately apparent, as he thought he’d try a buzz cut this holiday season (hey, we’ve all made questionable hairstyle choices), but when it grows back, we’re sure it’ll be as gray and fluffy as you’d expect.  An affable chap, Klondike gets along well with other dogs and is pretty easygoing with the people, although he turns on the charm when he wants to separate you from your treats.  Although he’s a little chubby, so he can’t have TOO many treats (which doesn’t mean that he won’t try!).   And he can work off the extra calories on his walks, which he loves, so it’s a win-win!\nHow to Adopt\nDonate",
+   "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116441-100006-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116441-100002-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116441-100001-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116441-100003-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116441-100004-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116441-100005-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116441-100007-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116441-100008-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116441-100009-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116441-100010-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116441-100011-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116441-100012-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116441-100013-lg.jpg"
+   ],
+   "first_seen": "2026-12-24T22:52:54+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "71e3dafc9a07",
+   "photos": [
+    "photos/muttville-klondike-14901-1.jpg",
+    "photos/muttville-klondike-14901-2.jpg",
+    "photos/muttville-klondike-14901-3.jpg",
+    "photos/muttville-klondike-14901-4.jpg"
+   ]
+  },
+  {
+   "uid": "muttville:bake-off-14881",
+   "source": "muttville",
+   "source_id": "bake-off-14881",
+   "species": "dog",
+   "name": "Bake Off",
+   "url": "https://muttville.org/mutt/bake-off-14881",
+   "sex": "Male",
+   "age_text": "Est. 7 yrs",
+   "age_months": 84,
+   "weight_text": "12 lbs (small)",
+   "weight_lbs": 12.0,
+   "size": "S",
+   "breed": "Chihuahua, short coat",
+   "location": null,
+   "status": "Available",
+   "cat_friendly": "Unknown",
+   "tags": [],
+   "story": [
+    "Bake Off is quite the catch, and we think he’s got all the right ingredients! This handsome brown-and-rust Chihuahua is a little showstopper with a big personality and a knack for making friends wherever he goes. He’s a social fellow who loves a good adventure, a few laughs, and sharing the fun with his canine pals. When the weather turns chilly, Bake Off is just the fellow to warm up your lap and add a little sweetness to your day. He’s ready to leave the soggy bottoms behind and find his forever home—one that’s sure to be a winning recipe!"
+   ],
+   "details": {
+    "Breed": "Chihuahua, short coat",
+    "Sex": "Male",
+    "Weight": "12 lbs (small)",
+    "Est. age": "7 yrs",
+    "Status": "Available",
+    "Cat friendly": "Unknown"
+   },
+   "listing_card_text": "Bake Off",
+   "meta": {
+    "og_title": "Bake Off",
+    "description": "Chihuahua, short coat | Male | 12 lbs (small) | Status: Available. Bake Off is quite the catch, and we think he's got all the right ingredients! This handsome brown-and-rust Chihuahua is a little showstopper with a big personality and a knack for making friends wherever he goes. He's a social fellow who loves a..."
+   },
+   "page_text": "All\nAvailable\nMutts\nBake Off\nMale\n12 lbs (small)\nEst. age: 7 yrs\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/bake-off-14881\nBake Off is quite the catch, and we think he’s got all the right ingredients! This handsome brown-and-rust Chihuahua is a little showstopper with a big personality and a knack for making friends wherever he goes. He’s a social fellow who loves a good adventure, a few laughs, and sharing the fun with his canine pals. When the weather turns chilly, Bake Off is just the fellow to warm up your lap and add a little sweetness to your day. He’s ready to leave the soggy bottoms behind and find his forever home—one that’s sure to be a winning recipe!\nHow to Adopt\nDonate",
+   "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116424-100004-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116424-100001-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116424-100002-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116424-100003-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116424-100005-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116424-100006-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116424-100007-lg.jpg"
+   ],
+   "first_seen": "2026-12-24T22:52:54+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "9a28480b7d40",
+   "photos": [
+    "photos/muttville-bake-off-14881-1.jpg",
+    "photos/muttville-bake-off-14881-2.jpg",
+    "photos/muttville-bake-off-14881-3.jpg",
+    "photos/muttville-bake-off-14881-4.jpg"
+   ]
+  },
+  {
+   "uid": "muttville:meringue-14879",
+   "source": "muttville",
+   "source_id": "meringue-14879",
+   "species": "dog",
+   "name": "Meringue",
+   "url": "https://muttville.org/mutt/meringue-14879",
+   "sex": "Female",
+   "age_text": "Est. 8 yrs",
+   "age_months": 96,
+   "weight_text": "9 lbs (small)",
+   "weight_lbs": 9.0,
+   "size": "S",
+   "breed": "Maltese",
+   "location": null,
+   "status": "Available",
+   "cat_friendly": "Unknown",
+   "tags": [],
+   "story": [
+    "As light and fluffy as her namesake suggests, Meringue is a tiny Maltese who is destined to fill your life with sweetness. She also has a bit of a sweet tooth, as Meringue is focused on the treats and will employ all sorts of acrobatics to try and obtain them. This cuddly cutie loves some scratches, and, although her hairstyle may be a bit unconventional at the moment, she is sure her fur will grow back even more white and luxurious than before. It’s hard to keep such an airy treat down for long, so Meringue is full of positivity and good vibes, from her floppy ears to skinny little tail. Meringue loves attention, so she’d love for you to pay her a visit! Would you like to meet Meringue?"
+   ],
+   "details": {
+    "Breed": "Maltese",
+    "Sex": "Female",
+    "Weight": "9 lbs (small)",
+    "Est. age": "8 yrs",
+    "Status": "Available",
+    "Cat friendly": "Unknown"
+   },
+   "listing_card_text": "Meringue",
+   "meta": {
+    "og_title": "Meringue",
+    "description": "Maltese | Female | 9 lbs (small) | Status: Available. As light and fluffy as her namesake suggests, Meringue is a tiny Maltese who is destined to fill your life with sweetness.  She also has a bit of a sweet tooth, as Meringue is focused on the treats and will employ all sorts of acrobatics to try and obtain..."
+   },
+   "page_text": "All\nAvailable\nMutts\nMeringue\nFemale\n9 lbs (small)\nEst. age: 8 yrs\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/meringue-14879\nAs light and fluffy as her namesake suggests, Meringue is a tiny Maltese who is destined to fill your life with sweetness.  She also has a bit of a sweet tooth, as Meringue is focused on the treats and will employ all sorts of acrobatics to try and obtain them.  This cuddly cutie loves some scratches, and, although her hairstyle may be a bit unconventional at the moment, she is sure her fur will grow back even more white and luxurious than before.  It’s hard to keep such an airy treat down for long, so Meringue is full of positivity and good vibes, from her floppy ears to skinny little tail.  Meringue loves attention, so she’d love for you to pay her a visit!  Would you like to meet Meringue?\nHow to Adopt\nDonate",
+   "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116420-100006-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116420-100001-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116420-100002-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116420-100003-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116420-100004-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116420-100005-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116420-100007-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116420-100008-lg.jpg"
+   ],
+   "first_seen": "2026-12-24T22:52:54+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "2bcb7d4dd279",
+   "photos": [
+    "photos/muttville-meringue-14879-1.jpg",
+    "photos/muttville-meringue-14879-2.jpg",
+    "photos/muttville-meringue-14879-3.jpg",
+    "photos/muttville-meringue-14879-4.jpg"
+   ]
+  },
+  {
+   "uid": "muttville:affogato-14909",
+   "source": "muttville",
+   "source_id": "affogato-14909",
+   "species": "dog",
+   "name": "Affogato",
+   "url": "https://muttville.org/mutt/affogato-14909",
+   "sex": "Female",
+   "age_text": "Est. 7 yrs",
+   "age_months": 84,
+   "weight_text": "24 lbs (medium)",
+   "weight_lbs": 24.0,
+   "size": "M",
+   "breed": "Bulldog, french",
+   "location": null,
+   "status": "Available",
+   "cat_friendly": "Unknown",
+   "tags": [],
+   "story": [
+    "Who needs a white noise machine when you can have a companion like Affogato? Like a true Frenchie, Affogato abounds with all sorts of breathing, grunting, chewing, and snoring noises, so you’ll never have to sit in complete silence again. She’s the perfect cure for being lonely, because with a gal like Affogato, you’ll never have to wonder if you’re alone. And she’ll never sneak up on you! Her name is very appropriate, because, like someone who has drunk a shot of espresso, Affogato has tons of energy and a lot of spunk. She’d love to waddle through the neighborhood with you, exploring all of the sites (and, perhaps, a pleasant Affogato that she can eat), but she also lives for the cuddles. We think you and Affogato would make a perfect pair!"
+   ],
+   "details": {
+    "Breed": "Bulldog, french",
+    "Sex": "Female",
+    "Weight": "24 lbs (medium)",
+    "Est. age": "7 yrs",
+    "Status": "Available",
+    "Cat friendly": "Unknown"
+   },
+   "listing_card_text": "Affogato",
+   "meta": {
+    "og_title": "Affogato",
+    "description": "Bulldog, french | Female | 24 lbs (medium) | Status: Available. Who needs a white noise machine when you can have a companion like Affogato?  Like a true Frenchie, Affogato abounds with all sorts of breathing, grunting, chewing, and snoring noises, so you’ll never have to sit in complete silence again.  She’s..."
+   },
+   "page_text": "All\nAvailable\nMutts\nAffogato\nFemale\n24 lbs (medium)\nEst. age: 7 yrs\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/affogato-14909\nWho needs a white noise machine when you can have a companion like Affogato?  Like a true Frenchie, Affogato abounds with all sorts of breathing, grunting, chewing, and snoring noises, so you’ll never have to sit in complete silence again.  She’s the perfect cure for being lonely, because with a gal like Affogato, you’ll never have to wonder if you’re alone.  And she’ll never sneak up on you!  Her name is very appropriate, because, like someone who has drunk a shot of espresso, Affogato has tons of energy and a lot of spunk.  She’d love to waddle through the neighborhood with you, exploring all of the sites (and, perhaps, a pleasant Affogato that she can eat), but she also lives for the cuddles.  We think you and Affogato would make a perfect pair!\nHow to Adopt\nDonate",
+   "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116449-100001-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116449-100002-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116449-100003-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116449-100004-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116449-100005-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116449-100006-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116449-100007-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/4/116449-100008-lg.jpg"
+   ],
+   "first_seen": "2026-12-24T22:52:54+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "51b5be16890a",
+   "photos": [
+    "photos/muttville-affogato-14909-1.jpg",
+    "photos/muttville-affogato-14909-2.jpg",
+    "photos/muttville-affogato-14909-3.jpg",
+    "photos/muttville-affogato-14909-4.jpg"
+   ]
+  },
+  {
+   "uid": "muttville:moyin-14884",
+   "source": "muttville",
+   "source_id": "moyin-14884",
+   "species": "dog",
+   "name": "Moyin",
+   "url": "https://muttville.org/mutt/moyin-14884",
+   "sex": "Male",
+   "age_text": "Est. 10 yrs",
+   "age_months": 120,
+   "weight_text": "21 lbs (medium)",
+   "weight_lbs": 21.0,
+   "size": "M",
+   "breed": "Corgi, cardigan welsh/chihuahua, long coat",
+   "location": null,
+   "status": "Available",
+   "cat_friendly": "Unknown",
+   "tags": [],
+   "story": [
+    "We’d like to introduce you to a splendid corgi chihuahua mix (a corg-chi, if you will) called Moyin – he’s already won the Great British Bake-Off and is sure to win your heart! Moyin actually looks a bit like a golden retriever going incorgnito, with a very fluffy blonde coat and fuzzy, floppy ears. Moyin is the life of the party and can be found eagerly introducing himself to every human and canine. He didn’t get to be such a good baker by NOT trying lots of treats, so it’s no surprise that this fluffy doggo is highly food-motived. We think he’s absolutely perfect, though, and he’ll be winning you over in no time at all. One look and you’ll be hooked – come meet Moyin today!"
+   ],
+   "details": {
+    "Breed": "Corgi, cardigan welsh/chihuahua, long coat",
+    "Sex": "Male",
+    "Weight": "21 lbs (medium)",
+    "Est. age": "10 yrs",
+    "Status": "Available",
+    "Cat friendly": "Unknown"
+   },
+   "listing_card_text": "Moyin",
+   "meta": {
+    "og_title": "Moyin",
+    "description": "Corgi, cardigan welsh/chihuahua, long coat | Male | 21 lbs (medium) | Status: Available. We’d like to introduce you to a splendid corgi chihuahua mix (a corg-chi, if you will) called Moyin – he’s already won the Great British Bake-Off and is sure to win your heart!  Moyin actually looks a bit like a golden..."
+   },
+   "page_text": "All\nAvailable\nMutts\nMoyin\nMale\n21 lbs (medium)\nEst. age: 10 yrs\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/moyin-14884\nWe’d like to introduce you to a splendid corgi chihuahua mix (a corg-chi, if you will) called Moyin – he’s already won the Great British Bake-Off and is sure to win your heart!  Moyin actually looks a bit like a golden retriever going incorgnito, with a very fluffy blonde coat and fuzzy, floppy ears.  Moyin is the life of the party and can be found eagerly introducing himself to every human and canine.  He didn’t get to be such a good baker by NOT trying lots of treats, so it’s no surprise that this fluffy doggo is highly food-motived.  We think he’s absolutely perfect, though, and he’ll be winning you over in no time at all.  One look and you’ll be hooked – come meet Moyin today!\nHow to Adopt\nDonate",
+   "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116429-100002-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116429-100001-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116429-100003-lg.jpg"
+   ],
+   "first_seen": "2026-12-24T22:52:54+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "b1582438a497",
+   "photos": [
+    "photos/muttville-moyin-14884-1.jpg",
+    "photos/muttville-moyin-14884-2.jpg",
+    "photos/muttville-moyin-14884-3.jpg"
+   ]
+  },
+  {
+   "uid": "muttville:craquelin-14890",
+   "source": "muttville",
+   "source_id": "craquelin-14890",
+   "species": "dog",
+   "name": "Craquelin",
+   "url": "https://muttville.org/mutt/craquelin-14890",
+   "sex": "Male",
+   "age_text": "Est. 9 yrs",
+   "age_months": 108,
+   "weight_text": "23 lbs (medium)",
+   "weight_lbs": 23.0,
+   "size": "M",
+   "breed": "Queensland heeler",
+   "location": null,
+   "status": "Available",
+   "cat_friendly": "Unknown",
+   "tags": [],
+   "story": [
+    "Craquelin looks like a big dog that was shrunk down into a small dog’s body – he’s a Queensland heeler which is a breed we don’t see a lot of at Muttville. But we’re glad that we did, as Craquelin has some really striking chiaroscuro coloring with a two-tone face, big black ears, and long brown legs. He looks like a mismatch of patterns, but somehow it all works – we know it’s Bake-Off week but this mutt looks like he’d be more at home on Project Runway with his striking fashion sense. One thing he has in common with the other mutts this week (and baked goods!) is that he is just the right level of sweet, and he’s sure to bring delight to any family. He’d love to meet you!"
+   ],
+   "details": {
+    "Breed": "Queensland heeler",
+    "Sex": "Male",
+    "Weight": "23 lbs (medium)",
+    "Est. age": "9 yrs",
+    "Status": "Available",
+    "Cat friendly": "Unknown"
+   },
+   "listing_card_text": "Craquelin",
+   "meta": {
+    "og_title": "Craquelin",
+    "description": "Queensland heeler | Male | 23 lbs (medium) | Status: Available. Craquelin looks like a big dog that was shrunk down into a small dog’s body – he’s a Queensland heeler which is a breed we don’t see a lot of at Muttville.  But we’re glad that we did, as Craquelin has some really striking chiaroscuro coloring with..."
+   },
+   "page_text": "All\nAvailable\nMutts\nCraquelin\nMale\n23 lbs (medium)\nEst. age: 9 yrs\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/craquelin-14890\nCraquelin looks like a big dog that was shrunk down into a small dog’s body – he’s a Queensland heeler which is a breed we don’t see a lot of at Muttville.  But we’re glad that we did, as Craquelin has some really striking chiaroscuro coloring with a two-tone face, big black ears, and long brown legs.  He looks like a mismatch of patterns, but somehow it all works – we know it’s Bake-Off week but this mutt looks like he’d be more at home on Project Runway with his striking fashion sense.  One thing he has in common with the other mutts this week (and baked goods!) is that he is just the right level of sweet, and he’s sure to bring delight to any family.  He’d love to meet you!\nHow to Adopt\nDonate",
+   "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116433-100012-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116433-100005-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116433-100001-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116433-100002-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116433-100003-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116433-100004-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116433-100006-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116433-100007-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116433-100008-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116433-100009-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116433-100010-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116433-100011-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/3/116433-100013-lg.jpg"
+   ],
+   "first_seen": "2026-12-24T22:52:54+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "73ecbededdd1",
+   "photos": [
+    "photos/muttville-craquelin-14890-1.jpg",
+    "photos/muttville-craquelin-14890-2.jpg",
+    "photos/muttville-craquelin-14890-3.jpg",
+    "photos/muttville-craquelin-14890-4.jpg"
+   ]
+  },
   {
    "uid": "muttville:whistle-14816",
    "source": "muttville",
@@ -64,7 +865,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/5/116359-100006-lg.jpg"
    ],
    "first_seen": "2026-12-24T06:01:49+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "6eb7537ad54d",
    "photos": [
     "photos/muttville-whistle-14816-1.jpg",
@@ -124,7 +925,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116380-100013-lg.jpg"
    ],
    "first_seen": "2026-12-23T22:55:20+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "71b88820182b",
    "photos": [
     "photos/muttville-tinsel-town-14838-1.jpg",
@@ -196,7 +997,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/0/116303-100011-lg.jpg"
    ],
    "first_seen": "2026-12-23T13:46:58+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "bc1709ec2493",
    "photos": [
     "photos/muttville-all-star-14754-1.jpg",
@@ -247,6 +1048,7 @@
    },
    "page_text": "All\nAvailable\nMutts\nBasketball\nMale\n13 lbs (small)\nEst. age: 14 yrs\nStatus:\nAvailable for\nhospice adoption\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/basketball-14815\nBasketball is a game that requires a lot of agility, focus, and coordination, and we are delighted to inform you that this charming senior chihuahua has got all of those in spades!  He’s been practicing for his time on the court, so you can often spot him doing some drills at Muttville, but Basketball also always has time for a cheese break.  He’s pretty spry for his age, so don’t be shocked if you see him zipping around, and, while he does it for the love of the game, Basketball also enjoys his adoring fans.  He’s more than willing to sign autographs (especially if you have the aforementioned cheese), and this guy loves a good photo op!  Are you ready to play (with) Basketball?\nHere’s some notes from his foster :\nHold the phone! This foxy guy has come out of his shell and now wants all the walks, all the hiking, and even the occasional zoomies chase game! Of course, once that’s done he still wants to cuddle next to you on the couch. He’s got a quiet presence inside and is a velcro dog who follows you from room to room, but don’t let that fool you. He’s got a clever mind and enjoys outdoor adventures with his person.\nHow to Adopt\nDonate",
    "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/5/116356-100014-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/5/116356-100005-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/5/116356-100010-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/5/116356-100003-lg.jpg",
@@ -260,13 +1062,12 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/5/116356-100011-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/5/116356-100012-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/5/116356-100013-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/5/116356-100014-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/5/116356-100015-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/5/116356-100016-lg.jpg"
    ],
    "first_seen": "2026-12-22T13:58:47+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "7e9220a7a729",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "0c07bb48faac",
    "photos": [
     "photos/muttville-basketball-14815-1.jpg",
     "photos/muttville-basketball-14815-2.jpg",
@@ -339,7 +1140,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/8/4/115849-100026-lg.jpg"
    ],
    "first_seen": "2026-12-22T13:58:47+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "b009b5591f1c",
    "photos": [
     "photos/muttville-raj-mathai-14321-1.jpg",
@@ -407,7 +1208,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/0/0/116004-100018-lg.jpg"
    ],
    "first_seen": "2026-12-17T13:01:37+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "6dde64f036fa",
    "photos": [
     "photos/muttville-freshman-14461-1.jpg",
@@ -470,7 +1271,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/6/116160-100019-lg.jpg"
    ],
    "first_seen": "2026-12-05T15:37:08+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "548e64726e96",
    "photos": [
     "photos/muttville-myers-14617-1.jpg",
@@ -548,7 +1349,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/8/4/115848-100026-lg.jpg"
    ],
    "first_seen": "2026-12-09T11:19:26+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "26f5879f120d",
    "photos": [
     "photos/muttville-garvin-thomas-14320-1.jpg",
@@ -612,7 +1413,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/1/116416-100010-lg.jpg"
    ],
    "first_seen": "2026-12-19T21:16:24+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "14be2c353257",
    "photos": [
     "photos/muttville-souffle-14872-1.jpg",
@@ -676,7 +1477,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/1/8/116185-100014-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "b2f4e9917761",
    "photos": [
     "photos/muttville-bones-14636-1.jpg",
@@ -736,7 +1537,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116340-100013-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "28f67d0651fc",
    "photos": [
     "photos/muttville-chaps-14794-1.jpg",
@@ -805,7 +1606,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/0/116407-100019-lg.jpg"
    ],
    "first_seen": "2026-12-19T12:03:23+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "043aaa300487",
    "photos": [
     "photos/muttville-paul-hollywood-14863-1.jpg",
@@ -877,7 +1678,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116383-100021-lg.jpg"
    ],
    "first_seen": "2026-12-10T22:40:52+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "8bcb9da30b0d",
    "photos": [
     "photos/muttville-bunny-slope-14841-1.jpg",
@@ -948,7 +1749,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116384-100017-lg.jpg"
    ],
    "first_seen": "2026-12-17T22:03:35+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "bf5cb2d5bf7e",
    "photos": [
     "photos/muttville-kris-kringle-14840-1.jpg",
@@ -1002,7 +1803,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116391-100007-lg.jpg"
    ],
    "first_seen": "2026-12-12T09:33:30+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "c4138a5a917b",
    "photos": [
     "photos/muttville-candy-cane-14849-1.jpg",
@@ -1089,7 +1890,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/2/116422-100037-lg.jpg"
    ],
    "first_seen": "2026-12-18T12:43:16+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "be4404d8bb5f",
    "photos": [
     "photos/muttville-chelsea-buns-14877-1.jpg",
@@ -1160,7 +1961,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116343-100020-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "8ed28b083c4e",
    "photos": [
     "photos/muttville-oolong-14800-1.jpg",
@@ -1226,7 +2027,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/5/7/115571-100032-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "e6720034a40a",
    "photos": [
     "photos/muttville-oxalis-14080-1.jpg",
@@ -1319,13 +2120,73 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116231-100040-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "2515acde4bb3",
    "photos": [
     "photos/muttville-bonito-14687-1.jpg",
     "photos/muttville-bonito-14687-2.jpg",
     "photos/muttville-bonito-14687-3.jpg",
     "photos/muttville-bonito-14687-4.jpg"
+   ]
+  },
+  {
+   "uid": "muttville:kalamata-14771",
+   "source": "muttville",
+   "source_id": "kalamata-14771",
+   "species": "dog",
+   "name": "Kalamata",
+   "url": "https://muttville.org/mutt/kalamata-14771",
+   "sex": "Female",
+   "age_text": "Est. 13 yrs",
+   "age_months": 156,
+   "weight_text": "16 lbs (small)",
+   "weight_lbs": 16.0,
+   "size": "S",
+   "breed": "Poodle/terrier",
+   "location": null,
+   "status": "Available",
+   "cat_friendly": "Yes",
+   "tags": [],
+   "story": [
+    "With a name like Kalamata, you might think this lovely lady is a little bit salty, but that couldn’t be further from the truth! A beautiful poodle princess, Kalamata is a super sweet senior who loves cuddling up with another dog. If you’re trying to spot her at Muttville, look for a bed occupied by two, she’ll be the one with the snowy white curls. She’s a sturdy gal who enjoys a nice walk for a few blocks, so if you were looking for some motivation to get those steps in, Kalamata volunteers to be your fitness buddy! Of course, she can be persuaded to stay at home and have some snacks on the couch, making her the very best kind of fitness buddy. You can’t go wrong with Kalamata!",
+    "Here’s some notes from her foster :",
+    "Kalamata is an easygoing, happy puppy who loves walks, midday snoozes, and snuggling with her person. She’s been happily living in an urban apartment with another dog, and she’s always up for tagging along as your errand partner. Mealtime and belly rubs are her happy place!"
+   ],
+   "details": {
+    "Breed": "Poodle/terrier",
+    "Sex": "Female",
+    "Weight": "16 lbs (small)",
+    "Est. age": "13 yrs",
+    "Status": "Available",
+    "Cat friendly": "Yes"
+   },
+   "listing_card_text": "Kalamata",
+   "meta": {
+    "og_title": "Kalamata",
+    "description": "Poodle/terrier | Female | 16 lbs (small) | Status: Available. With a name like Kalamata, you might think this lovely lady is a little bit salty, but that couldn’t be further from the truth!  A beautiful poodle princess, Kalamata is a super sweet senior who loves cuddling up with another dog.  If you’re trying..."
+   },
+   "page_text": "All\nAvailable\nMutts\nKalamata\nFemale\n16 lbs (small)\nEst. age: 13 yrs\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/kalamata-14771\nWith a name like Kalamata, you might think this lovely lady is a little bit salty, but that couldn’t be further from the truth!  A beautiful poodle princess, Kalamata is a super sweet senior who loves cuddling up with another dog.  If you’re trying to spot her at Muttville, look for a bed occupied by two, she’ll be the one with the snowy white curls.  She’s a sturdy gal who enjoys a nice walk for a few blocks, so if you were looking for some motivation to get those steps in, Kalamata volunteers to be your fitness buddy!  Of course, she can be persuaded to stay at home and have some snacks on the couch, making her the very best kind of fitness buddy.  You can’t go wrong with Kalamata!\nHere’s some notes from her foster :\nKalamata is an easygoing, happy puppy who loves walks, midday snoozes, and snuggling with her person. She’s been happily living in an urban apartment with another dog, and she’s always up for tagging along as your errand partner. Mealtime and belly rubs are her happy place!\nHow to Adopt\nDonate",
+   "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100006-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100008-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100001-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100004-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100002-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100003-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100005-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100007-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100009-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100010-lg.jpg",
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100011-lg.jpg"
+   ],
+   "first_seen": "2026-12-05T00:56:49+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "2ccb5ffc92a7",
+   "photos": [
+    "photos/muttville-kalamata-14771-1.jpg",
+    "photos/muttville-kalamata-14771-2.jpg",
+    "photos/muttville-kalamata-14771-3.jpg",
+    "photos/muttville-kalamata-14771-4.jpg"
    ]
   },
   {
@@ -1387,73 +2248,13 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/4/116344-100017-lg.jpg"
    ],
    "first_seen": "2026-12-15T13:56:09+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "71f4a6ca29eb",
    "photos": [
     "photos/muttville-oski-14801-1.jpg",
     "photos/muttville-oski-14801-2.jpg",
     "photos/muttville-oski-14801-3.jpg",
     "photos/muttville-oski-14801-4.jpg"
-   ]
-  },
-  {
-   "uid": "muttville:kalamata-14771",
-   "source": "muttville",
-   "source_id": "kalamata-14771",
-   "species": "dog",
-   "name": "Kalamata",
-   "url": "https://muttville.org/mutt/kalamata-14771",
-   "sex": "Female",
-   "age_text": "Est. 13 yrs",
-   "age_months": 156,
-   "weight_text": "16 lbs (small)",
-   "weight_lbs": 16.0,
-   "size": "S",
-   "breed": "Poodle/terrier",
-   "location": null,
-   "status": "Available",
-   "cat_friendly": "Yes",
-   "tags": [],
-   "story": [
-    "With a name like Kalamata, you might think this lovely lady is a little bit salty, but that couldn’t be further from the truth! A beautiful poodle princess, Kalamata is a super sweet senior who loves cuddling up with another dog. If you’re trying to spot her at Muttville, look for a bed occupied by two, she’ll be the one with the snowy white curls. She’s a sturdy gal who enjoys a nice walk for a few blocks, so if you were looking for some motivation to get those steps in, Kalamata volunteers to be your fitness buddy! Of course, she can be persuaded to stay at home and have some snacks on the couch, making her the very best kind of fitness buddy. You can’t go wrong with Kalamata!",
-    "Here’s some notes from her foster :",
-    "Kalamata is an easygoing, happy puppy who loves walks, midday snoozes, and snuggling with her person. She’s been happily living in an urban apartment with another dog, and she’s always up for tagging along as your errand partner. Mealtime and belly rubs are her happy place!"
-   ],
-   "details": {
-    "Breed": "Poodle/terrier",
-    "Sex": "Female",
-    "Weight": "16 lbs (small)",
-    "Est. age": "13 yrs",
-    "Status": "Available",
-    "Cat friendly": "Yes"
-   },
-   "listing_card_text": "Kalamata",
-   "meta": {
-    "og_title": "Kalamata",
-    "description": "Poodle/terrier | Female | 16 lbs (small) | Status: Available. With a name like Kalamata, you might think this lovely lady is a little bit salty, but that couldn’t be further from the truth!  A beautiful poodle princess, Kalamata is a super sweet senior who loves cuddling up with another dog.  If you’re trying..."
-   },
-   "page_text": "All\nAvailable\nMutts\nKalamata\nFemale\n16 lbs (small)\nEst. age: 13 yrs\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/kalamata-14771\nWith a name like Kalamata, you might think this lovely lady is a little bit salty, but that couldn’t be further from the truth!  A beautiful poodle princess, Kalamata is a super sweet senior who loves cuddling up with another dog.  If you’re trying to spot her at Muttville, look for a bed occupied by two, she’ll be the one with the snowy white curls.  She’s a sturdy gal who enjoys a nice walk for a few blocks, so if you were looking for some motivation to get those steps in, Kalamata volunteers to be your fitness buddy!  Of course, she can be persuaded to stay at home and have some snacks on the couch, making her the very best kind of fitness buddy.  You can’t go wrong with Kalamata!\nHere’s some notes from her foster :\nKalamata is an easygoing, happy puppy who loves walks, midday snoozes, and snuggling with her person. She’s been happily living in an urban apartment with another dog, and she’s always up for tagging along as your errand partner. Mealtime and belly rubs are her happy place!\nHow to Adopt\nDonate",
-   "photo_urls": [
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100006-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100008-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100001-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100004-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100002-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100003-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100005-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100007-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100009-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100010-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/1/116316-100011-lg.jpg"
-   ],
-   "first_seen": "2026-12-05T00:56:49+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "2ccb5ffc92a7",
-   "photos": [
-    "photos/muttville-kalamata-14771-1.jpg",
-    "photos/muttville-kalamata-14771-2.jpg",
-    "photos/muttville-kalamata-14771-3.jpg",
-    "photos/muttville-kalamata-14771-4.jpg"
    ]
   },
   {
@@ -1508,7 +2309,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/111/9/6/111964-100021-lg.jpg"
    ],
    "first_seen": "2026-12-13T21:32:43+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "9a1271c97229",
    "photos": [
     "photos/muttville-ramen-11095-1.jpg",
@@ -1589,7 +2390,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116390-100034-lg.jpg"
    ],
    "first_seen": "2026-12-16T08:32:30+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "9a280a041c5e",
    "photos": [
     "photos/muttville-jingle-bell-14848-1.jpg",
@@ -1649,7 +2450,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/7/116370-100008-lg.jpg"
    ],
    "first_seen": "2026-12-16T08:32:30+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "8763c814cd07",
    "photos": [
     "photos/muttville-rocket-14826-1.jpg",
@@ -1723,7 +2524,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/3/116235-100024-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "80888a49b495",
    "photos": [
     "photos/muttville-bianca-14691-1.jpg",
@@ -1785,7 +2586,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/1/116417-100015-lg.jpg"
    ],
    "first_seen": "2026-12-17T22:03:35+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "911266d664c9",
    "photos": [
     "photos/muttville-bread-week-14874-1.jpg",
@@ -1861,7 +2662,7 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/6/116366-100026-lg.jpg"
    ],
    "first_seen": "2026-12-10T22:40:52+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "a4c59000adaa",
    "photos": [
     "photos/muttville-williams-14822-1.jpg",
@@ -1912,11 +2713,11 @@
    },
    "page_text": "All\nAvailable\nMutts\nChuck\nMale\n26 lbs (medium)\nEst. age: 10 yrs\nStatus: Available\nHow to Adopt\nDonate\nHow to Adopt\nDonate\nhttps://muttville.org/mutt/chuck-13845\nChuck is a distinguished gentleman who is always fully charged and ready to roll!  He’s a dachshund/beagle mix with big big energy who is looking for an active forever home that will keep him feeling young on many adventures.  If you want a senior pup to accompany you on long walks or more active excursions, Chuck is the mutt for you.  In fact, his constant wiggling and positive energy will work as a battery to supercharge you.  Chuck is a bigger energy boost than three cups of caffeine – if you are still looking to keep your New Year’s resolution to be more active, Chuck would be a great motivator!\nHere’s some notes from his foster:\nChuck is a distinguished dachshund/beagle pup. He’s an affectionate, social guy who enjoys welcoming visitors just as much as he enjoys being a guest. Take him along to visit a friend and he’ll happily soak up some attention. Spend the evening at home and he’ll keep you company in the kitchen, then join you on the couch for what he considers the most important part of the day: a good cuddle.\nChuck has plenty of energy for a long walk, especially if you share his belief that a good sniff is worth stopping for. At home, his playful side comes out the moment a ball starts rolling where he hops after his ball. He’s quite fond of his stuffed animals, too, and likes to carry one from room to room as he goes about his day. After all that activity, a sunny spot on the couch and a couple of hours to snooze suit him just fine. Chuck is the perfect balance of chill and playful throughout the day.\nThere’s something comforting about sharing an ordinary day with Chuck. He likes knowing what comes next: a morning stroll, breakfast, a little play, and a nap while his people go about their day. He enjoys quiet time to himself when someone is home like sleeping on a nearby chair while his foster takes meetings. At bedtime, he’s doing well sleeping in his crate and rests best when his people are close by.\nChuck’s biggest challenge is being left home alone. How quickly he settles can vary. Some days he barks for a bit and then falls asleep. Other days he struggles to settle. He has been improving, but he would be the best fit for people who are home often, enjoy bringing a dog along on outings, and have the patience to help him gradually feel more comfortable on his own.\nIf your idea of a good Saturday includes a leisurely walk, a visit with friends, and an evening on the couch with a dog curled up beside you, you and Chuck already have a lot in common.\nHow to Adopt\nDonate",
    "photo_urls": [
+    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/2/8/115289-100007-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/2/8/115289-100030-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/2/8/115289-100023-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/2/8/115289-100001-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/2/8/115289-100014-lg.jpg",
-    "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/2/8/115289-100007-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/2/8/115289-100008-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/2/8/115289-100002-lg.jpg",
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/2/8/115289-100004-lg.jpg",
@@ -1940,367 +2741,13 @@
     "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/115/2/8/115289-100029-lg.jpg"
    ],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "fff126b5b8d5",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "715aada06b56",
    "photos": [
     "photos/muttville-chuck-13845-1.jpg",
     "photos/muttville-chuck-13845-2.jpg",
     "photos/muttville-chuck-13845-3.jpg",
     "photos/muttville-chuck-13845-4.jpg"
-   ]
-  },
-  {
-   "uid": "sfspca:59755434",
-   "source": "sfspca",
-   "source_id": "59755434",
-   "species": "dog",
-   "name": "Maggie",
-   "url": "https://www.sfspca.org/sfspca-adoption/59755434/",
-   "sex": "Female",
-   "age_text": "1 year 6 months",
-   "age_months": 18,
-   "weight_text": "51 lbs; 9 oz",
-   "weight_lbs": 51.56,
-   "breed": "Terrier",
-   "location": null,
-   "story": [
-    "Meet Maggie. This little lass has a sweet and bubbly personality. Full of life, Maggie jumps into every situation with joy and a big smile on her face!",
-    "Any young adult dog can tell you that they think it’s very fun to jump, skip, and hop, but Maggie’s learning how to approach people and dogs in a calmer way — way to go, Maggie! She’s picked up so many skills already and she’s ready to learn even more.",
-    "At 1.5 years, Maggie is still learning how to be the best dog she can be! Socialization, enrichments, and toys are great ways to help her use her mind."
-   ],
-   "details": {
-    "Age": "1 year 6 months old",
-    "Sex": "Female",
-    "Weight": "51 lbs; 9 oz",
-    "Breed": "Terrier"
-   },
-   "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/12/7327b7b3-567c-4c2b-8629-1a166c23e8f2-1.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/8bc2aa92-1023-42b8-9350-866b15ee4ef3-1.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/32491684-ffd5-4363-911f-976f3053247c-1.jpg"
-   ],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z"
-   },
-   "size": "L",
-   "tags": [],
-   "first_seen": "2026-12-09T11:19:26+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "67705de43ead",
-   "photos": [
-    "photos/sfspca-59755434-1.jpg",
-    "photos/sfspca-59755434-2.jpg",
-    "photos/sfspca-59755434-3.jpg"
-   ]
-  },
-  {
-   "uid": "sfspca:62208641",
-   "source": "sfspca",
-   "source_id": "62208641",
-   "species": "dog",
-   "name": "Lilypad",
-   "url": "https://www.sfspca.org/sfspca-adoption/62208641/",
-   "sex": "Female",
-   "age_text": "1 year 6 months",
-   "age_months": 18,
-   "weight_text": "34 lbs; 1 oz",
-   "weight_lbs": 34.06,
-   "breed": "Shepherd",
-   "location": null,
-   "story": [
-    "Meet the resident tripod, Lilypad!",
-    "Lilypad is a recent amputee, but you wouldn’t know it based on her can-do personality. She’s friendly and eager to make new people’s acquaintance. She’ll always run up to say hello and then lean into you for pets. She wants to make as much contact as possible with you and will always throw in some kisses for good measure. Adorable!",
-    "Lilypad is getting better and better on her three legs every day. She’s ready to teach you how to fall in love with a little German Shepherd girlie."
-   ],
-   "details": {
-    "Age": "1 year 6 months old",
-    "Sex": "Female",
-    "Weight": "34 lbs; 1 oz",
-    "Breed": "Shepherd"
-   },
-   "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/12/572203df-0cf7-4962-af03-e10a8fb24e9c.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/4bebf622-dea0-4fee-bb5f-cc9b71741b53.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/4a745cd9-d14a-469d-8c6a-184cfbce380f.jpg"
-   ],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z"
-   },
-   "size": "M",
-   "tags": [],
-   "first_seen": "2026-12-15T13:56:09+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "ef229477a2e6",
-   "photos": [
-    "photos/sfspca-62208641-1.jpg",
-    "photos/sfspca-62208641-2.jpg",
-    "photos/sfspca-62208641-3.jpg"
-   ]
-  },
-  {
-   "uid": "sfspca:62243088",
-   "source": "sfspca",
-   "source_id": "62243088",
-   "species": "dog",
-   "name": "Vixen",
-   "url": "https://www.sfspca.org/sfspca-adoption/62243088/",
-   "sex": "Female",
-   "age_text": "2 months",
-   "age_months": 2,
-   "weight_text": "5 lbs; 8 oz",
-   "weight_lbs": 5.5,
-   "breed": "Chihuahua",
-   "location": null,
-   "story": [
-    "This confident pup is ready to strut their stuff with a new family. They might be a little mischievous, so they’ll be counting on you to teach them what to do instead through patience and love. Puzzle toys, training, and playtime will help keep their mind and body engaged. They’re looking for adopters who will commit to continuing their puppy education and socialization. They can’t wait to meet you!"
-   ],
-   "details": {
-    "Age": "2 months old",
-    "Sex": "Female",
-    "Weight": "5 lbs; 8 oz",
-    "Breed": "Chihuahua"
-   },
-   "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/12/d52ce904-3484-47dd-8b79-e4615fbd0481.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/353e7199-391e-496a-9b0f-81ff6e0e145d.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/b40130b2-6763-4e27-885f-247de4665ea6.jpg"
-   ],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z"
-   },
-   "size": "XS",
-   "tags": [],
-   "first_seen": "2026-12-22T23:05:20+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "311b0cb028d4",
-   "photos": [
-    "photos/sfspca-62243088-1.jpg",
-    "photos/sfspca-62243088-2.jpg",
-    "photos/sfspca-62243088-3.jpg"
-   ]
-  },
-  {
-   "uid": "sfspca:60078189",
-   "source": "sfspca",
-   "source_id": "60078189",
-   "species": "dog",
-   "name": null,
-   "url": "https://www.sfspca.org/sfspca-adoption/60078189/",
-   "sex": "Female",
-   "age_text": "1 year 1 month",
-   "age_months": 13,
-   "weight_text": "45 lbs; 6 oz",
-   "weight_lbs": 45.38,
-   "breed": "Rottweiler",
-   "location": null,
-   "story": [
-    "Oh, ye of little faith… let’s get you some more Faith!",
-    "Say hello to the wiggle queen a.k.a. Faith. Faith is a darling little lady figuring out her place in this world. Faith is quite nervous with new people and may take her time to make your acquaintance. Once she trusts you though, she blossoms into the goofball she was meant to be. She’s all wiggles, smiles, and play!",
-    "Faith is a smart girl. Despite her eager nature and her bunny rabbit-esque behavior, she has great impulse control and listens well to her people and the cues they give her. She adores her friends and all it takes is a few treats to earn her trust.",
-    "Do you like to watch a dog bloom? Faith is the perfect girl for you!"
-   ],
-   "details": {
-    "Age": "1 year 1 month old",
-    "Sex": "Female",
-    "Weight": "45 lbs; 6 oz",
-    "Breed": "Rottweiler"
-   },
-   "photo_urls": [],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z"
-   },
-   "size": "M",
-   "tags": [],
-   "first_seen": "2026-12-16T08:32:30+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "2c37db49a0f8",
-   "photos": []
-  },
-  {
-   "uid": "sfspca:61865808",
-   "source": "sfspca",
-   "source_id": "61865808",
-   "species": "dog",
-   "name": "Aspen",
-   "url": "https://www.sfspca.org/sfspca-adoption/61865808/",
-   "sex": "Female",
-   "age_text": "1 year 2 months",
-   "age_months": 14,
-   "weight_text": "49 lbs; 9 oz",
-   "weight_lbs": 49.56,
-   "breed": "Siberian Husky",
-   "location": null,
-   "story": [
-    "Aspen is a striking husky mix with heterochromatic eyes and an enthusiastic, adventurous spirit. She's always ready for a hike or a trip to the beach.",
-    "Her curiosity extends to her stomach: she has a history of eating soft and plush toys, which makes her sick, so she needs hard toys only. Keeping her engaged on walks helps, and out and about she's confident, sniffing everything and practicing her cues."
-   ],
-   "details": {
-    "Age": "1 year 2 months old",
-    "Sex": "Female",
-    "Weight": "49 lbs; 9 oz",
-    "Breed": "Siberian Husky"
-   },
-   "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/12/f72a1f79-8cc2-47b7-888b-84d3e427d356.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/f72a1f79-8cc2-47b7-888b-84d3e427d356.jpg"
-   ],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z",
-    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
-   },
-   "size": "M",
-   "tags": [],
-   "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "ccfe8dac3fbe",
-   "photos": [
-    "photos/sfspca-61865808-1.jpg",
-    "photos/sfspca-61865808-2.jpg"
-   ]
-  },
-  {
-   "uid": "sfspca:59033813",
-   "source": "sfspca",
-   "source_id": "59033813",
-   "species": "dog",
-   "name": "Charlotte",
-   "url": "https://www.sfspca.org/sfspca-adoption/59033813/",
-   "sex": "Female",
-   "age_text": "1 year 7 months",
-   "age_months": 19,
-   "weight_text": "65 lbs",
-   "weight_lbs": 65.0,
-   "breed": "Doberman Pinscher",
-   "location": null,
-   "story": [
-    "Charlotte is a year-and-a-half-old Doberman mix from right here in San Francisco. She can be timid at first, but she warms up quickly.",
-    "Out and about, she's the talk of the town: she prances, she dances, and her smile is sure to melt your heart."
-   ],
-   "details": {
-    "Age": "1 year 7 months old",
-    "Sex": "Female",
-    "Weight": "65 lbs",
-    "Breed": "Doberman Pinscher"
-   },
-   "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/11/fb20152d-61cd-49aa-8a2e-5a2637332d3f.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/11/54b1189b-aa34-4956-be2f-90d3c6fe24bf.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/11/77db7ac4-59bf-4c9d-b1c5-1b1a5d5ebc5b.jpg"
-   ],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z",
-    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
-   },
-   "size": "L",
-   "tags": [],
-   "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "bdbda291371b",
-   "photos": [
-    "photos/sfspca-59033813-1.jpg",
-    "photos/sfspca-59033813-2.jpg",
-    "photos/sfspca-59033813-3.jpg"
-   ]
-  },
-  {
-   "uid": "sfspca:61979021",
-   "source": "sfspca",
-   "source_id": "61979021",
-   "species": "dog",
-   "name": "Tigre",
-   "url": "https://www.sfspca.org/sfspca-adoption/61979021/",
-   "sex": "Male",
-   "age_text": "4 years 1 month",
-   "age_months": 49,
-   "weight_text": "62 lbs; 12 oz",
-   "weight_lbs": 62.75,
-   "breed": "Terrier",
-   "location": null,
-   "story": [
-    "Tigre is a sweet, gentle dog who has been through a lot and never stopped loving people. He has recovered from his earlier injuries and is ready for a fresh start.",
-    "He's in no rush: he loves to sniff, stop and watch the world, and sometimes take a break from walking. He'd love to sit beside you in the park, at an outdoor brunch or in a sunny yard. Treats, belly rubs and patience are all he needs."
-   ],
-   "details": {
-    "Age": "4 years 1 month old",
-    "Sex": "Male",
-    "Weight": "62 lbs; 12 oz",
-    "Breed": "Terrier"
-   },
-   "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/12/c279f0d6-c61c-41b1-bc47-c03cb3435898.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/c279f0d6-c61c-41b1-bc47-c03cb3435898.jpg"
-   ],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z",
-    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
-   },
-   "size": "L",
-   "tags": [],
-   "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "a06598ad2d8d",
-   "photos": [
-    "photos/sfspca-61979021-1.jpg",
-    "photos/sfspca-61979021-2.jpg"
-   ]
-  },
-  {
-   "uid": "sfspca:57762816",
-   "source": "sfspca",
-   "source_id": "57762816",
-   "species": "dog",
-   "name": "Theo",
-   "url": "https://www.sfspca.org/sfspca-adoption/57762816/",
-   "sex": "Male",
-   "age_text": "2 years 1 month",
-   "age_months": 25,
-   "weight_text": "69 lbs; 11 oz",
-   "weight_lbs": 69.69,
-   "breed": "Terrier",
-   "location": null,
-   "story": [
-    "Theo is a sweet, sensitive two-year-old pit bull mix from Merced. He loves a good sniff outside, time with his people and leaning in for affection. Once he's comfortable, his playful side comes out with happy jumps and goofy bursts of energy.",
-    "He's an attentive walking buddy who checks in with his person, and he has enjoyed playing with other dogs whose play style matches his. Once he feels at home, he seeks out laps, hugs and plenty of attention."
-   ],
-   "details": {
-    "Age": "2 years 1 month old",
-    "Sex": "Male",
-    "Weight": "69 lbs; 11 oz",
-    "Breed": "Terrier"
-   },
-   "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/12/4a36a1a1-6a85-427a-871c-f15e097682aa.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/4a36a1a1-6a85-427a-871c-f15e097682aa.jpg"
-   ],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z",
-    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
-   },
-   "size": "L",
-   "dog_friendly": "Yes",
-   "tags": [],
-   "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "9a326081721d",
-   "photos": [
-    "photos/sfspca-57762816-1.jpg",
-    "photos/sfspca-57762816-2.jpg"
    ]
   },
   {
@@ -2327,22 +2774,18 @@
     "Weight": "60 lbs; 9 oz",
     "Breed": "Shepherd"
    },
-   "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/11/0286da96-8d0f-4610-b175-858123101cbc-1.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/11/f913555d-9f77-4c09-b555-d0e9a0f26ce7-1.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/11/e5889eed-8312-408a-b7e3-6787b12773df-1.jpg"
-   ],
+   "photo_urls": [],
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z",
+    "date": "20261224T225335Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "b6edaed19eba",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "5d4bf5c2c93d",
    "photos": [
     "photos/sfspca-60245967-1.jpg",
     "photos/sfspca-60245967-2.jpg",
@@ -2350,308 +2793,11 @@
    ]
   },
   {
-   "uid": "sfspca:62243132",
-   "source": "sfspca",
-   "source_id": "62243132",
-   "species": "dog",
-   "name": null,
-   "url": "https://www.sfspca.org/sfspca-adoption/62243132/",
-   "sex": "Female",
-   "age_text": "1 year 6 months",
-   "age_months": 18,
-   "weight_text": "10 lbs; 6 oz",
-   "weight_lbs": 10.38,
-   "breed": "Chihuahua",
-   "location": null,
-   "story": [
-    "Mitzi is a Chihuahua-mix transferred to us from Fresno with the most adorable ears you ever did see!",
-    "Mitzi is a little environmentally sensitive, and loud noises and reaching hands can make her nervous. However, once she feels comfortable, she is a lap dog through and through! With positive reinforcement and lots of love, she is sure to blossom into a confident city pup!"
-   ],
-   "details": {
-    "Age": "1 year 6 months old",
-    "Sex": "Female",
-    "Weight": "10 lbs; 6 oz",
-    "Breed": "Chihuahua"
-   },
-   "photo_urls": [],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z"
-   },
-   "size": "S",
-   "tags": [],
-   "first_seen": "2026-12-20T21:35:48+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "bc7ef9a5094a",
-   "photos": []
-  },
-  {
-   "uid": "sfspca:43298760",
-   "source": "sfspca",
-   "source_id": "43298760",
-   "species": "dog",
-   "name": "Willow",
-   "url": "https://www.sfspca.org/sfspca-adoption/43298760/",
-   "sex": "Female",
-   "age_text": "8 years 7 months",
-   "age_months": 103,
-   "weight_text": "72 lbs; 12 oz",
-   "weight_lbs": 72.75,
-   "breed": "Shepherd",
-   "location": null,
-   "story": [
-    "Willow is a lovely eight-year-old shepherd with an easy, elegant gait, and sometimes she's up for a jog. She loves to sniff and explore and to say hello to people passing by.",
-    "She's getting used to city life and is growing more willing to explore new sights and sounds. She'll do best with a family that goes slowly with her and offers encouragement, love and tasty treats. Offer her a morsel or two and she might just hold your hand."
-   ],
-   "details": {
-    "Age": "8 years 7 months old",
-    "Sex": "Female",
-    "Weight": "72 lbs; 12 oz",
-    "Breed": "Shepherd"
-   },
-   "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/11/b0e4310d-2f4e-4e99-8342-aea4c315e8e1.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/11/501825bc-0a1a-409e-aad8-abb0652abb3e.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/11/6c56bd8a-dba6-406e-b15f-e8dec7eb3b9c.jpg"
-   ],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z",
-    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
-   },
-   "size": "L",
-   "tags": [],
-   "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "5156905cdcff",
-   "photos": [
-    "photos/sfspca-43298760-1.jpg",
-    "photos/sfspca-43298760-2.jpg",
-    "photos/sfspca-43298760-3.jpg"
-   ]
-  },
-  {
-   "uid": "sfspca:62101314",
-   "source": "sfspca",
-   "source_id": "62101314",
-   "species": "dog",
-   "name": "Odessa",
-   "url": "https://www.sfspca.org/sfspca-adoption/62101314/",
-   "sex": "Female",
-   "age_text": "1 year 1 month",
-   "age_months": 13,
-   "weight_text": "41 lbs; 12 oz",
-   "weight_lbs": 41.75,
-   "breed": "Terrier",
-   "location": null,
-   "story": [
-    "Odessa is a gorgeous one-year-old terrier mix and a city girl at heart. She quickly makes friends, loves sniffing around and is very good at convincing people to share their snacks.",
-    "With her adorable underbite, delightful energy and carefree attitude, she's the life of the party and ready to be your date to everything."
-   ],
-   "details": {
-    "Age": "1 year 1 month old",
-    "Sex": "Female",
-    "Weight": "41 lbs; 12 oz",
-    "Breed": "Terrier"
-   },
-   "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/12/4dcf44d5-3132-4135-8284-eb2deadda7f3-1.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/cd6b7dd3-0107-4d9b-be2d-82a980f3fed4-1.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/830881a7-edae-4459-9848-8a52b6e0d56b-1.jpg"
-   ],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z",
-    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
-   },
-   "size": "M",
-   "tags": [],
-   "first_seen": "2026-12-04T19:00:43+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "6017dc0715f7",
-   "photos": [
-    "photos/sfspca-62101314-1.jpg",
-    "photos/sfspca-62101314-2.jpg",
-    "photos/sfspca-62101314-3.jpg"
-   ]
-  },
-  {
-   "uid": "sfspca:58896994",
-   "source": "sfspca",
-   "source_id": "58896994",
-   "species": "dog",
-   "name": "Coconut",
-   "url": "https://www.sfspca.org/sfspca-adoption/58896994/",
-   "sex": "Female",
-   "age_text": "1 year 7 months",
-   "age_months": 19,
-   "weight_text": "58 lbs",
-   "weight_lbs": 58.0,
-   "breed": "Terrier",
-   "location": null,
-   "story": [
-    "Coconut, also known as Coco, is an adorable year-and-a-half-old pit bull mix who makes everyone she meets smile. She's good with everyone, even kids.",
-    "She adores her people but isn't interested in dog friends. She wants to be the only pet in the house, and she prefers one-on-one walks to the dog park. She'll always play fetch with you, and she'll make you laugh when she misses the ball."
-   ],
-   "details": {
-    "Age": "1 year 7 months old",
-    "Sex": "Female",
-    "Weight": "58 lbs",
-    "Breed": "Terrier"
-   },
-   "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/11/e2f5d3dc-9a38-4875-b124-9241c8d13a0a.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/11/7b40a8ce-af8d-40d2-bd77-5f349d077e8b.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/11/47d1e1aa-1a0c-4bb9-88be-6e9d4e10e796.jpg"
-   ],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z",
-    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
-   },
-   "size": "L",
-   "cat_friendly": "No",
-   "dog_friendly": "No",
-   "kid_friendly": "Yes",
-   "tags": [],
-   "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "fd267cabff1c",
-   "photos": [
-    "photos/sfspca-58896994-1.jpg",
-    "photos/sfspca-58896994-2.jpg",
-    "photos/sfspca-58896994-3.jpg"
-   ]
-  },
-  {
-   "uid": "sfspca:61891428",
-   "source": "sfspca",
-   "source_id": "61891428",
-   "species": "dog",
-   "name": null,
-   "url": "https://www.sfspca.org/sfspca-adoption/61891428/",
-   "sex": "Male",
-   "age_text": "9 months",
-   "age_months": 9,
-   "weight_text": "41 lbs; 14 oz",
-   "weight_lbs": 41.88,
-   "breed": "Shepherd",
-   "location": null,
-   "story": [
-    "Now this? This is a gorgeous canine.",
-    "Zero is an 8-month-old pup who has the energy to prove it. Sweet yet excitable, Zero is ready to find his people. He’s searching for a home who enjoy training a dog, throwing tennis balls, and making lots of friends who also love beautiful dogs named Zero. He’s loved everyone he’s met since being here and playtime is a must when Zero is involved!",
-    "Zero is confident and curious, although he may need a refresher course on polite introductions with other dogs. Regardless, he adores large dogs like himself and always wants to be their BFF!",
-    "Zero’s handsome, friendly, smart, and a total goofball. How many seconds will it take you to fall in love with this guy? I bet you can guess…"
-   ],
-   "details": {
-    "Age": "9 months old",
-    "Sex": "Male",
-    "Weight": "41 lbs; 14 oz",
-    "Breed": "Shepherd"
-   },
-   "photo_urls": [],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z"
-   },
-   "size": "M",
-   "tags": [],
-   "first_seen": "2026-12-10T22:40:52+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "7584daf17872",
-   "photos": []
-  },
-  {
-   "uid": "sfspca:59238673",
-   "source": "sfspca",
-   "source_id": "59238673",
-   "species": "dog",
-   "name": "Juno",
-   "url": "https://www.sfspca.org/sfspca-adoption/59238673/",
-   "sex": "Female",
-   "age_text": "2 years",
-   "age_months": 24,
-   "weight_text": "35 lbs; 8 oz",
-   "weight_lbs": 35.5,
-   "breed": "Shepherd",
-   "location": null,
-   "story": [
-    "She’s jumping for joy; it’s Juno! (Who actually hasn’t been very jumpy since being with us.)",
-    "Juno is a sweet and tenderhearted little lady whose adoration is felt ’round the world. Still building her confidence in new environments, Juno is looking for patient adopters who can go slow with her and understand that sometimes victories are small. She may be nervous when you’re outside; she needs your reassurance and some delicious chicken to feel better.",
-    "When nervous (or just happy to be with you!) Juno will cuddle into your chest for safety. She’s a sweet yet nervous girl who just prefers inside time and all of her scary experiences combined with a wonderful reward that makes them more worthwhile."
-   ],
-   "details": {
-    "Age": "2 years old",
-    "Sex": "Female",
-    "Weight": "35 lbs; 8 oz",
-    "Breed": "Shepherd"
-   },
-   "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2025/08/d4743b7f-1f09-4f17-be41-924ffa50e247.jpg"
-   ],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z"
-   },
-   "size": "M",
-   "tags": [],
-   "first_seen": "2026-12-16T08:32:30+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "7571b1dcb298",
-   "photos": [
-    "photos/sfspca-59238673-1.jpg"
-   ]
-  },
-  {
-   "uid": "sfspca:61909032",
-   "source": "sfspca",
-   "source_id": "61909032",
-   "species": "dog",
-   "name": "Swirl",
-   "url": "https://www.sfspca.org/sfspca-adoption/61909032/",
-   "sex": "Female",
-   "age_text": "2 years 1 month",
-   "age_months": 25,
-   "weight_text": "61 lbs; 11 oz",
-   "weight_lbs": 61.69,
-   "breed": "Catahoula Leopard dog",
-   "location": null,
-   "story": [
-    "Swirl is a two-year-old Catahoula Leopard dog who already knows the sights, sounds and smells of city life. Now she just needs a person to take it all in with.",
-    "She loves sniffing, rolling in the grass, lots of toys and showing off her big smile. She's incredibly enthusiastic about the world, so she may need continued leash training."
-   ],
-   "details": {
-    "Age": "2 years 1 month old",
-    "Sex": "Female",
-    "Weight": "61 lbs; 11 oz",
-    "Breed": "Catahoula Leopard dog"
-   },
-   "photo_urls": [],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z",
-    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
-   },
-   "size": "L",
-   "tags": [],
-   "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "6f58871aa399",
-   "photos": []
-  },
-  {
    "uid": "sfspca:62177149",
    "source": "sfspca",
    "source_id": "62177149",
    "species": "dog",
-   "name": null,
+   "name": "Wow",
    "url": "https://www.sfspca.org/sfspca-adoption/62177149/",
    "sex": "Male",
    "age_text": "2 years",
@@ -2672,358 +2818,71 @@
     "Weight": "13 lbs; 11 oz",
     "Breed": "Terrier"
    },
-   "photo_urls": [],
+   "photo_urls": [
+    "https://www.sfspca.org/wp-content/uploads/2026/12/a2e43987-b766-4437-819f-72a0f03a90f3-1.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/91672ca6-dff1-4902-a47f-905de6f97111-1.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/7560a0c9-2304-4abc-ab63-987e9d8fbbc4-1.jpg"
+   ],
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z"
+    "date": "20261224T225335Z"
    },
    "size": "S",
    "tags": [],
    "first_seen": "2026-12-12T09:33:30+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "899965ccf3f5",
-   "photos": []
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "8c15157da66d",
+   "photos": [
+    "photos/sfspca-62177149-1.jpg",
+    "photos/sfspca-62177149-2.jpg",
+    "photos/sfspca-62177149-3.jpg"
+   ]
   },
   {
-   "uid": "sfspca:62243096",
+   "uid": "sfspca:60808090",
    "source": "sfspca",
-   "source_id": "62243096",
+   "source_id": "60808090",
    "species": "dog",
-   "name": null,
-   "url": "https://www.sfspca.org/sfspca-adoption/62243096/",
-   "sex": "Female",
-   "age_text": "2 months",
-   "age_months": 2,
-   "weight_text": "5 lbs; 14 oz",
-   "weight_lbs": 5.88,
-   "breed": "Chihuahua",
-   "location": null,
-   "story": [
-    "This confident pup is ready to strut their stuff with a new family. They might be a little mischievous, so they’ll be counting on you to teach them what to do instead through patience and love. Puzzle toys, training, and playtime will help keep their mind and body engaged. They’re looking for adopters who will commit to continuing their puppy education and socialization. They can’t wait to meet you!"
-   ],
-   "details": {
-    "Age": "2 months old",
-    "Sex": "Female",
-    "Weight": "5 lbs; 14 oz",
-    "Breed": "Chihuahua"
-   },
-   "photo_urls": [],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z"
-   },
-   "size": "XS",
-   "tags": [],
-   "first_seen": "2026-12-23T22:55:20+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "52efdf0ba43a",
-   "photos": []
-  },
-  {
-   "uid": "sfspca:61627482",
-   "source": "sfspca",
-   "source_id": "61627482",
-   "species": "dog",
-   "name": null,
-   "url": "https://www.sfspca.org/sfspca-adoption/61627482/",
+   "name": "Duke",
+   "url": "https://www.sfspca.org/sfspca-adoption/60808090/",
    "sex": "Male",
-   "age_text": "6 months",
-   "age_months": 6,
-   "weight_text": "16 lbs; 1 oz",
-   "weight_lbs": 16.06,
-   "breed": "Terrier",
+   "age_text": "2 years 8 months",
+   "age_months": 32,
+   "weight_text": "35 lbs; 1 oz",
+   "weight_lbs": 35.06,
+   "breed": "Shepherd",
    "location": null,
    "story": [
-    "You know what pairs well with anything? Butter. Do you know what Butterball’s nickname is?",
-    "Meet Butterball, a baby boy with a perfect personality! Little mister Butter is a sweet, albeit somewhat nervous little fellow who’s figuring out this big, wide world at his own pace. He may take a moment with his nerves, especially if spooky noises come about, but he’s generally quite happy on walkies or at the park.",
-    "Butterball is a gentle guy who loves affection from his people. He’ll put his paws in your lap for love. He’s also made friends with cats in the past, so we believe he’d do well living with them! He’d love to have a friend at home to teach him that being alone isn’t so scary.",
-    "This baby boy is ready for his home."
+    "Duke is a two-year-old shepherd mix with a sweet soul and a bright mind. He's still adjusting to city life and takes in the sights and sounds at his own pace.",
+    "He's smart and loves treats, which makes him great at positive-reinforcement training. He's working on building confidence and learning to settle, and he'll do best with a patient, consistent person."
    ],
    "details": {
-    "Age": "6 months old",
+    "Age": "2 years 8 months old",
     "Sex": "Male",
-    "Weight": "16 lbs; 1 oz",
-    "Breed": "Terrier"
-   },
-   "photo_urls": [],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z"
-   },
-   "size": "S",
-   "tags": [],
-   "first_seen": "2026-12-16T08:32:30+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "c71e697172fb",
-   "photos": []
-  },
-  {
-   "uid": "sfspca:61931385",
-   "source": "sfspca",
-   "source_id": "61931385",
-   "species": "dog",
-   "name": null,
-   "url": "https://www.sfspca.org/sfspca-adoption/61931385/",
-   "sex": "Female",
-   "age_text": "3 years 2 months",
-   "age_months": 38,
-   "weight_text": "32 lbs; 8 oz",
-   "weight_lbs": 32.5,
-   "breed": "Terrier",
-   "location": null,
-   "story": [
-    "Sidney is a darling 3-year-old Terrier mix who came to us from SF Animal Care and Control. This girl is a bundle of personality and fun! Right out of the gate, she is eager to meet you and become your best friend. She adores being with her people whenever possible, so first introductions are the most exciting part of her day!",
-    "When you take Sidney out for a walk, she does well on leash and wants to become pals with anyone who’s interested. She’d be a great dog to accompany you everywhere you go! As she enjoys being with her people, she would like to be the only fur baby in the home to get all the love for herself.",
-    "Finally, once you settle in at home or spend time at a park, she loves to oscillate between being a lap dog, soaking in the love and getting her zoomies out with a good game of fetch."
-   ],
-   "details": {
-    "Age": "3 years 2 months old",
-    "Sex": "Female",
-    "Weight": "32 lbs; 8 oz",
-    "Breed": "Terrier"
-   },
-   "photo_urls": [],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z"
-   },
-   "size": "M",
-   "tags": [],
-   "first_seen": "2026-12-13T04:25:18+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "ec38b59fc8f8",
-   "photos": []
-  },
-  {
-   "uid": "sfspca:61362536",
-   "source": "sfspca",
-   "source_id": "61362536",
-   "species": "dog",
-   "name": "Goose",
-   "url": "https://www.sfspca.org/sfspca-adoption/61362536/",
-   "sex": "Male",
-   "age_text": "2 years 5 months",
-   "age_months": 29,
-   "weight_text": "38 lbs; 9 oz",
-   "weight_lbs": 38.56,
-   "breed": "Terrier",
-   "location": null,
-   "story": [
-    "Goose is a handsome two-year-old pit bull mix and a San Francisco native. He adores cuddles, pets and kisses, and in summer he likes bobbing for treats in a kiddie pool.",
-    "He's very smart, loves training and picks up cues quickly. He can be a bit too eager to greet other dogs and a little wary of new hands reaching for him, but he works through those big feelings fast and shows just how loving he is."
-   ],
-   "details": {
-    "Age": "2 years 5 months old",
-    "Sex": "Male",
-    "Weight": "38 lbs; 9 oz",
-    "Breed": "Terrier"
+    "Weight": "35 lbs; 1 oz",
+    "Breed": "Shepherd"
    },
    "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/11/d02198bd-a47a-4f29-9ecc-ad17a2aa137d.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/11/a753a1e7-58e2-42f9-98ab-818dcee9e4c9.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/11/dde4811f-0fcc-4c4b-bbab-502c42b9d69b.jpg"
+    "https://www.sfspca.org/wp-content/uploads/2026/11/fc175580-cb7a-49cd-832f-5ad3c47be7ac.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/11/cbd5cdf4-ef3f-47cd-9432-2d4e483f463d.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/11/e5fefc96-5d92-4e50-84b9-8e65178581ba.jpg"
    ],
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z",
+    "date": "20261224T225335Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "65f94200a5e3",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "b0ddd97e958f",
    "photos": [
-    "photos/sfspca-61362536-1.jpg",
-    "photos/sfspca-61362536-2.jpg",
-    "photos/sfspca-61362536-3.jpg"
-   ]
-  },
-  {
-   "uid": "sfspca:62219984",
-   "source": "sfspca",
-   "source_id": "62219984",
-   "species": "dog",
-   "name": "Brownie",
-   "url": "https://www.sfspca.org/sfspca-adoption/62219984/",
-   "sex": "Female",
-   "age_text": "8 months",
-   "age_months": 8,
-   "weight_text": "41 lbs; 6 oz",
-   "weight_lbs": 41.38,
-   "breed": "Belgian Malinois",
-   "location": null,
-   "story": [
-    "Do you prefer a middle piece, edge piece, or corner piece? Well, you can have them all with this Brownie!",
-    "Darling Brownie is a sensitive girl who is trying to make sense of shelter life. She seems most comfortable when volunteers speak softly to her in a gentle tone. We’re going as slowly as she needs to go, to build up her confidence and help her feel safe on her own timeline. With each passing moment, she becomes more and more confident!",
-    "Brownie will do best with patient adopters who can continue to go slowly with her as she experiences new people and environments. She’ll reward you with adorable tail wags, lots of playtime, and an affectionate companion.",
-    "Are you ready to grow together? Meet Brownie – she’s the best treat!"
-   ],
-   "details": {
-    "Age": "8 months old",
-    "Sex": "Female",
-    "Weight": "41 lbs; 6 oz",
-    "Breed": "Belgian Malinois"
-   },
-   "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/12/64e488b1-ac1c-42cb-8be0-93a6d8c0b8ea.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/73282c47-d464-4155-b3b1-2a7e12da4966.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/b40bf0d1-ad43-44f2-bbb1-ee64e1dd2987.jpg"
-   ],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z"
-   },
-   "size": "M",
-   "tags": [],
-   "first_seen": "2026-12-17T05:50:26+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "3c4d6e2bcf54",
-   "photos": [
-    "photos/sfspca-62219984-1.jpg",
-    "photos/sfspca-62219984-2.jpg",
-    "photos/sfspca-62219984-3.jpg"
-   ]
-  },
-  {
-   "uid": "sfspca:61111054",
-   "source": "sfspca",
-   "source_id": "61111054",
-   "species": "dog",
-   "name": "Leemore",
-   "url": "https://www.sfspca.org/sfspca-adoption/61111054/",
-   "sex": "Male",
-   "age_text": "1 year",
-   "age_months": 12,
-   "weight_text": "17 lbs; 4 oz",
-   "weight_lbs": 17.25,
-   "breed": "Chihuahua",
-   "location": null,
-   "story": [
-    "Leemore is a dog that will need the magic formula: time, patience, + TLC. Coming from Kings County into the concrete jungle of San Francisco, we ensure Leemore is gaining confidence by letting him learn at his own pace and never forcing him into an interaction, or to walk with us this direction or that direction.",
-    "Leemore says, “Street commotion is scary.” We agree! High-value treats like fresh boiled chicken really help teach him that he can do anything he sets his mind to. Do you have the capacity to care for this sweet wallflower who is yet to bloom? Leemore is ready to open up and show you what a good time he can be!"
-   ],
-   "details": {
-    "Age": "1 year old",
-    "Sex": "Male",
-    "Weight": "17 lbs; 4 oz",
-    "Breed": "Chihuahua"
-   },
-   "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/12/09592994-d3cf-4a12-a7f2-b8fbe892d4df-1.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/896533a5-3f23-41ab-8474-c836e17734c7-1.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/2f9d7de2-931b-4c3f-a8ee-02dd261687de-1.jpg"
-   ],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z"
-   },
-   "size": "S",
-   "tags": [],
-   "first_seen": "2026-12-22T23:05:20+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "b60e0df2fe59",
-   "photos": [
-    "photos/sfspca-61111054-1.jpg",
-    "photos/sfspca-61111054-2.jpg",
-    "photos/sfspca-61111054-3.jpg"
-   ]
-  },
-  {
-   "uid": "sfspca:59901356",
-   "source": "sfspca",
-   "source_id": "59901356",
-   "species": "dog",
-   "name": "Uni",
-   "url": "https://www.sfspca.org/sfspca-adoption/59901356/",
-   "sex": "Male",
-   "age_text": "1 year 2 months",
-   "age_months": 14,
-   "weight_text": "61 lbs; 8 oz",
-   "weight_lbs": 61.5,
-   "breed": "German Shepherd",
-   "location": null,
-   "story": [
-    "Uni is a sweet, wiggly shepherd mix who is consistently friendly, excited and full of energy. He has a real zest for life and is always ready to learn a new skill, especially when there's a treat involved.",
-    "He's working on sit, down and more, picks things up fast thanks to his love of snacks, and is a brilliant walker outside."
-   ],
-   "details": {
-    "Age": "1 year 2 months old",
-    "Sex": "Male",
-    "Weight": "61 lbs; 8 oz",
-    "Breed": "German Shepherd"
-   },
-   "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/07/b849dd02-4eee-450c-8529-1ba559ddd040.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/07/b849dd02-4eee-450c-8529-1ba559ddd040.jpg"
-   ],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z",
-    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
-   },
-   "size": "L",
-   "tags": [],
-   "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "7f9c769364a0",
-   "photos": [
-    "photos/sfspca-59901356-1.jpg",
-    "photos/sfspca-59901356-2.jpg"
-   ]
-  },
-  {
-   "uid": "sfspca:59826568",
-   "source": "sfspca",
-   "source_id": "59826568",
-   "species": "dog",
-   "name": "Mona",
-   "url": "https://www.sfspca.org/sfspca-adoption/59826568/",
-   "sex": "Female",
-   "age_text": "4 years 1 month",
-   "age_months": 49,
-   "weight_text": "50 lbs; 8 oz",
-   "weight_lbs": 50.5,
-   "breed": "Terrier",
-   "location": null,
-   "story": [
-    "Mona is a gentle pit bull who will happily claim every snack in your home. She's a wallflower at first, but after a little time with you she blossoms into a sweet companion who loves to cuddle and walk wherever you go.",
-    "Behind her shy side is a real city-dog heart: she's curious and confident on walks, especially in quieter areas. She'd love to snuggle on the couch and visit parks together, and more consistency in her life will help her shine."
-   ],
-   "details": {
-    "Age": "4 years 1 month old",
-    "Sex": "Female",
-    "Weight": "50 lbs; 8 oz",
-    "Breed": "Terrier"
-   },
-   "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/12/dc16772a-568f-41da-b8bf-dccfa957ef3c-1.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/11e3ac0a-3e96-4396-aea0-7d9169cb1d0c-1.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/07ad7543-c2dd-4140-8f4d-b46054d1965e-1.jpg"
-   ],
-   "capture": {
-    "method": "sfspca.org public adoption API",
-    "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z",
-    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
-   },
-   "size": "L",
-   "tags": [],
-   "first_seen": "2026-12-10T22:40:52+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "20e815adb962",
-   "photos": [
-    "photos/sfspca-59826568-1.jpg",
-    "photos/sfspca-59826568-2.jpg",
-    "photos/sfspca-59826568-3.jpg"
+    "photos/sfspca-60808090-1.jpg",
+    "photos/sfspca-60808090-2.jpg",
+    "photos/sfspca-60808090-3.jpg"
    ]
   },
   {
@@ -3058,13 +2917,13 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z",
+    "date": "20261224T225335Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-14T14:02:16+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "a1ea44477a25",
    "photos": [
     "photos/sfspca-62144167-1.jpg",
@@ -3073,95 +2932,595 @@
    ]
   },
   {
-   "uid": "sfspca:53898881",
+   "uid": "sfspca:61111054",
    "source": "sfspca",
-   "source_id": "53898881",
+   "source_id": "61111054",
    "species": "dog",
-   "name": "Mimi",
-   "url": "https://www.sfspca.org/sfspca-adoption/53898881/",
-   "sex": "Female",
-   "age_text": "3 years 6 months",
-   "age_months": 42,
-   "weight_text": "53 lbs; 12 oz",
-   "weight_lbs": 53.75,
+   "name": null,
+   "url": "https://www.sfspca.org/sfspca-adoption/61111054/",
+   "sex": "Male",
+   "age_text": "1 year",
+   "age_months": 12,
+   "weight_text": "17 lbs; 4 oz",
+   "weight_lbs": 17.25,
+   "breed": "Chihuahua",
+   "location": null,
+   "story": [
+    "Leemore is a dog that will need the magic formula: time, patience, + TLC. Coming from Kings County into the concrete jungle of San Francisco, we ensure Leemore is gaining confidence by letting him learn at his own pace and never forcing him into an interaction, or to walk with us this direction or that direction.",
+    "Leemore says, “Street commotion is scary.” We agree! High-value treats like fresh boiled chicken really help teach him that he can do anything he sets his mind to. Do you have the capacity to care for this sweet wallflower who is yet to bloom? Leemore is ready to open up and show you what a good time he can be!"
+   ],
+   "details": {
+    "Age": "1 year old",
+    "Sex": "Male",
+    "Weight": "17 lbs; 4 oz",
+    "Breed": "Chihuahua"
+   },
+   "photo_urls": [],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z"
+   },
+   "size": "S",
+   "tags": [],
+   "first_seen": "2026-12-22T23:05:20+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "a950a2fb0f97",
+   "photos": []
+  },
+  {
+   "uid": "sfspca:61979021",
+   "source": "sfspca",
+   "source_id": "61979021",
+   "species": "dog",
+   "name": "Tigre",
+   "url": "https://www.sfspca.org/sfspca-adoption/61979021/",
+   "sex": "Male",
+   "age_text": "4 years 1 month",
+   "age_months": 49,
+   "weight_text": "62 lbs; 12 oz",
+   "weight_lbs": 62.75,
    "breed": "Terrier",
    "location": null,
    "story": [
-    "Mimi is a bouncy, playful three-year-old who believes every day should include a game of fetch. She loves her toys, especially squeaky ones, and will bring the ball right back to your feet to keep the game going.",
-    "She knows sit and down, has lovely leash manners and does adorable tippy taps when she's excited. She'd like to be the only pet in the home so all the love and fun goes to her people."
+    "Tigre is a sweet, gentle dog who has been through a lot and never stopped loving people. He has recovered from his earlier injuries and is ready for a fresh start.",
+    "He's in no rush: he loves to sniff, stop and watch the world, and sometimes take a break from walking. He'd love to sit beside you in the park, at an outdoor brunch or in a sunny yard. Treats, belly rubs and patience are all he needs."
    ],
    "details": {
-    "Age": "3 years 6 months old",
-    "Sex": "Female",
-    "Weight": "53 lbs; 12 oz",
+    "Age": "4 years 1 month old",
+    "Sex": "Male",
+    "Weight": "62 lbs; 12 oz",
     "Breed": "Terrier"
    },
    "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/12/0af6a8ec-280a-4b8d-810a-d2726d13663f-1.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/c71e58e1-81a0-4a87-9625-ed4410f7fcd4-1.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/934c0ac0-4938-42a2-9b56-d4dfc9381263-1.jpg"
+    "https://www.sfspca.org/wp-content/uploads/2026/12/c279f0d6-c61c-41b1-bc47-c03cb3435898.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/c279f0d6-c61c-41b1-bc47-c03cb3435898.jpg"
    ],
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z",
+    "date": "20261224T225335Z",
+    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
+   },
+   "size": "L",
+   "tags": [],
+   "first_seen": "2026-12-04T15:51:04+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "a06598ad2d8d",
+   "photos": [
+    "photos/sfspca-61979021-1.jpg",
+    "photos/sfspca-61979021-2.jpg"
+   ]
+  },
+  {
+   "uid": "sfspca:61362536",
+   "source": "sfspca",
+   "source_id": "61362536",
+   "species": "dog",
+   "name": "Goose",
+   "url": "https://www.sfspca.org/sfspca-adoption/61362536/",
+   "sex": "Male",
+   "age_text": "2 years 5 months",
+   "age_months": 29,
+   "weight_text": "38 lbs; 9 oz",
+   "weight_lbs": 38.56,
+   "breed": "Terrier",
+   "location": null,
+   "story": [
+    "Goose is a handsome two-year-old pit bull mix and a San Francisco native. He adores cuddles, pets and kisses, and in summer he likes bobbing for treats in a kiddie pool.",
+    "He's very smart, loves training and picks up cues quickly. He can be a bit too eager to greet other dogs and a little wary of new hands reaching for him, but he works through those big feelings fast and shows just how loving he is."
+   ],
+   "details": {
+    "Age": "2 years 5 months old",
+    "Sex": "Male",
+    "Weight": "38 lbs; 9 oz",
+    "Breed": "Terrier"
+   },
+   "photo_urls": [],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z",
+    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
+   },
+   "size": "M",
+   "tags": [],
+   "first_seen": "2026-12-04T15:51:04+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "9b220224cd97",
+   "photos": []
+  },
+  {
+   "uid": "sfspca:62248515",
+   "source": "sfspca",
+   "source_id": "62248515",
+   "species": "dog",
+   "name": null,
+   "url": "https://www.sfspca.org/sfspca-adoption/62248515/",
+   "sex": "Female",
+   "age_text": "1 year 6 months",
+   "age_months": 18,
+   "weight_text": "11 lbs; 14 oz",
+   "weight_lbs": 11.88,
+   "breed": "Maltese",
+   "location": null,
+   "story": [
+    "It’s time to shred the slopes with Powder!",
+    "And by that, we obviously mean cuddle in bed. Powder is a little lady with a boatload of charm. From her signature underbite to her gentle, wallflower personality, it’s fair to say that this is a lovely dog for any owner.",
+    "Powder came to us from our neighbors at SF Animal Care and Control and while she’s a little shy of new humans at first, she opens up if you give her time and some delicious snacks. Then, she gets affectionate and silly and sweet. Powder needs someone who will go slow and take the little victories before she blossoms!"
+   ],
+   "details": {
+    "Age": "1 year 6 months old",
+    "Sex": "Female",
+    "Weight": "11 lbs; 14 oz",
+    "Breed": "Maltese"
+   },
+   "photo_urls": [],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z"
+   },
+   "size": "S",
+   "tags": [],
+   "first_seen": "2026-12-24T22:52:54+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "0f373199e370",
+   "photos": []
+  },
+  {
+   "uid": "sfspca:59958533",
+   "source": "sfspca",
+   "source_id": "59958533",
+   "species": "dog",
+   "name": "Little Biscuit",
+   "url": "https://www.sfspca.org/sfspca-adoption/59958533/",
+   "sex": "Male",
+   "age_text": "1 year 2 months",
+   "age_months": 14,
+   "weight_text": "60 lbs; 12 oz",
+   "weight_lbs": 60.75,
+   "breed": "Shepherd",
+   "location": null,
+   "story": [
+    "Little Biscuit is a young shepherd mix who's always jumping for joy. He's full of puppy energy and is learning that puzzle toys and other brain games are a great way to burn it off.",
+    "He's building confidence with new people and may not be your best friend right away, but treats and playtime win him over fast. Once he likes you, he loves cuddles and running by your side, gentle or energetic as you need."
+   ],
+   "details": {
+    "Age": "1 year 2 months old",
+    "Sex": "Male",
+    "Weight": "60 lbs; 12 oz",
+    "Breed": "Shepherd"
+   },
+   "photo_urls": [
+    "https://www.sfspca.org/wp-content/uploads/2026/09/05bc411d-2317-4a4a-b654-4792ff25cbf3.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/09/bd9d885f-be25-4bea-95ed-06d3aec0f34e.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/09/42b0e97a-9060-4288-adc3-1e565ba13d55.jpg"
+   ],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z",
+    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
+   },
+   "size": "L",
+   "tags": [],
+   "first_seen": "2026-12-04T15:51:04+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "6fdfac5ba688",
+   "photos": [
+    "photos/sfspca-59958533-1.jpg",
+    "photos/sfspca-59958533-2.jpg",
+    "photos/sfspca-59958533-3.jpg"
+   ]
+  },
+  {
+   "uid": "sfspca:61909032",
+   "source": "sfspca",
+   "source_id": "61909032",
+   "species": "dog",
+   "name": "Swirl",
+   "url": "https://www.sfspca.org/sfspca-adoption/61909032/",
+   "sex": "Female",
+   "age_text": "2 years 1 month",
+   "age_months": 25,
+   "weight_text": "61 lbs; 11 oz",
+   "weight_lbs": 61.69,
+   "breed": "Catahoula Leopard dog",
+   "location": null,
+   "story": [
+    "Swirl is a two-year-old Catahoula Leopard dog who already knows the sights, sounds and smells of city life. Now she just needs a person to take it all in with.",
+    "She loves sniffing, rolling in the grass, lots of toys and showing off her big smile. She's incredibly enthusiastic about the world, so she may need continued leash training."
+   ],
+   "details": {
+    "Age": "2 years 1 month old",
+    "Sex": "Female",
+    "Weight": "61 lbs; 11 oz",
+    "Breed": "Catahoula Leopard dog"
+   },
+   "photo_urls": [],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z",
+    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
+   },
+   "size": "L",
+   "tags": [],
+   "first_seen": "2026-12-04T15:51:04+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "6f58871aa399",
+   "photos": []
+  },
+  {
+   "uid": "sfspca:62258388",
+   "source": "sfspca",
+   "source_id": "62258388",
+   "species": "dog",
+   "name": "Brynn",
+   "url": "https://www.sfspca.org/sfspca-adoption/62258388/",
+   "sex": "Female",
+   "age_text": "10 months",
+   "age_months": 10,
+   "weight_text": "15 lbs; 14 oz",
+   "weight_lbs": 15.88,
+   "breed": "Terrier",
+   "location": null,
+   "story": [
+    "It’s always a great time with Brynn the brindle!",
+    "Little miss Brynn came to us from Fresno Animal Center and she is oh-so excited to be here! It’s been an absolute treat to watch Brynn explore and enjoy the world. From sniffing to playtime to cuddles, Brynn has decided that she likes this life of hers, and now she’s ready to start on her journey with a new family.",
+    "Brynn is known around the shelter for her adorable tail wags, absolute adoration for treats, and enjoyment of being a wee lap dog. She’d love a home where she can continue to enjoy the high life and show you how to enjoy every second, like she does!",
+    "You want a sweetheart with a unique look? Brynn’s your girl!"
+   ],
+   "details": {
+    "Age": "10 months old",
+    "Sex": "Female",
+    "Weight": "15 lbs; 14 oz",
+    "Breed": "Terrier"
+   },
+   "photo_urls": [
+    "https://www.sfspca.org/wp-content/uploads/2026/12/bb037c3b-96b2-40c7-8665-e2fbd1276cdb.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/e53eb9ca-3603-4511-885e-e8a150e6a6b9.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/5d08bb4b-9aff-4694-b982-2d2134729197.jpg"
+   ],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z"
+   },
+   "size": "S",
+   "tags": [],
+   "first_seen": "2026-12-24T22:52:54+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "1ad763cbb773",
+   "photos": [
+    "photos/sfspca-62258388-1.jpg",
+    "photos/sfspca-62258388-2.jpg",
+    "photos/sfspca-62258388-3.jpg"
+   ]
+  },
+  {
+   "uid": "sfspca:58896994",
+   "source": "sfspca",
+   "source_id": "58896994",
+   "species": "dog",
+   "name": "Coconut",
+   "url": "https://www.sfspca.org/sfspca-adoption/58896994/",
+   "sex": "Female",
+   "age_text": "1 year 7 months",
+   "age_months": 19,
+   "weight_text": "58 lbs",
+   "weight_lbs": 58.0,
+   "breed": "Terrier",
+   "location": null,
+   "story": [
+    "Coconut, also known as Coco, is an adorable year-and-a-half-old pit bull mix who makes everyone she meets smile. She's good with everyone, even kids.",
+    "She adores her people but isn't interested in dog friends. She wants to be the only pet in the house, and she prefers one-on-one walks to the dog park. She'll always play fetch with you, and she'll make you laugh when she misses the ball."
+   ],
+   "details": {
+    "Age": "1 year 7 months old",
+    "Sex": "Female",
+    "Weight": "58 lbs",
+    "Breed": "Terrier"
+   },
+   "photo_urls": [
+    "https://www.sfspca.org/wp-content/uploads/2026/11/e2f5d3dc-9a38-4875-b124-9241c8d13a0a.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/11/e2f5d3dc-9a38-4875-b124-9241c8d13a0a.jpg"
+   ],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "L",
    "cat_friendly": "No",
    "dog_friendly": "No",
+   "kid_friendly": "Yes",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "916d368c7b53",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "e0523ea20fd6",
    "photos": [
-    "photos/sfspca-53898881-1.jpg",
-    "photos/sfspca-53898881-2.jpg",
-    "photos/sfspca-53898881-3.jpg"
+    "photos/sfspca-58896994-1.jpg",
+    "photos/sfspca-58896994-2.jpg"
    ]
   },
   {
-   "uid": "sfspca:62243083",
+   "uid": "sfspca:62243088",
    "source": "sfspca",
-   "source_id": "62243083",
+   "source_id": "62243088",
    "species": "dog",
-   "name": "Cupid",
-   "url": "https://www.sfspca.org/sfspca-adoption/62243083/",
+   "name": null,
+   "url": "https://www.sfspca.org/sfspca-adoption/62243088/",
    "sex": "Female",
    "age_text": "2 months",
    "age_months": 2,
-   "weight_text": "5 lbs; 4 oz",
-   "weight_lbs": 5.25,
+   "weight_text": "5 lbs; 8 oz",
+   "weight_lbs": 5.5,
    "breed": "Chihuahua",
    "location": null,
    "story": [
-    "This curious pup is ready to explore what the world has to offer. They might chew or eat weird things as they learn what to do instead, so they’ll be counting on you to teach them through patience and puppy love. They’re looking for adopters who will commit to continuing their puppy education and socialization. They can’t wait to meet you!"
+    "This confident pup is ready to strut their stuff with a new family. They might be a little mischievous, so they’ll be counting on you to teach them what to do instead through patience and love. Puzzle toys, training, and playtime will help keep their mind and body engaged. They’re looking for adopters who will commit to continuing their puppy education and socialization. They can’t wait to meet you!"
    ],
    "details": {
     "Age": "2 months old",
     "Sex": "Female",
-    "Weight": "5 lbs; 4 oz",
+    "Weight": "5 lbs; 8 oz",
     "Breed": "Chihuahua"
    },
+   "photo_urls": [],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z"
+   },
+   "size": "XS",
+   "tags": [],
+   "first_seen": "2026-12-22T23:05:20+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "49fb92790be3",
+   "photos": []
+  },
+  {
+   "uid": "sfspca:59826568",
+   "source": "sfspca",
+   "source_id": "59826568",
+   "species": "dog",
+   "name": "Mona",
+   "url": "https://www.sfspca.org/sfspca-adoption/59826568/",
+   "sex": "Female",
+   "age_text": "4 years 1 month",
+   "age_months": 49,
+   "weight_text": "50 lbs; 8 oz",
+   "weight_lbs": 50.5,
+   "breed": "Terrier",
+   "location": null,
+   "story": [
+    "Mona is a gentle pit bull who will happily claim every snack in your home. She's a wallflower at first, but after a little time with you she blossoms into a sweet companion who loves to cuddle and walk wherever you go.",
+    "Behind her shy side is a real city-dog heart: she's curious and confident on walks, especially in quieter areas. She'd love to snuggle on the couch and visit parks together, and more consistency in her life will help her shine."
+   ],
+   "details": {
+    "Age": "4 years 1 month old",
+    "Sex": "Female",
+    "Weight": "50 lbs; 8 oz",
+    "Breed": "Terrier"
+   },
    "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/12/a72cae4c-aafc-4595-ae45-53f7d7e54fac.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/256a176c-18a5-4c70-aa40-b6f73ad76d49.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/12/fbab316d-70f8-4b47-9197-1474b38e24db.jpg"
+    "https://www.sfspca.org/wp-content/uploads/2026/09/11e3ac0a-3e96-4396-aea0-7d9169cb1d0c.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/09/07ad7543-c2dd-4140-8f4d-b46054d1965e.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/09/1ba49ceb-7f16-4d58-a018-5a13db38f39e.jpg"
    ],
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z"
+    "date": "20261224T225335Z",
+    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
-   "size": "XS",
+   "size": "L",
    "tags": [],
-   "first_seen": "2026-12-23T22:55:20+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "ce48be2f145e",
+   "first_seen": "2026-12-10T22:40:52+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "60f070dad8a5",
    "photos": [
-    "photos/sfspca-62243083-1.jpg",
-    "photos/sfspca-62243083-2.jpg",
-    "photos/sfspca-62243083-3.jpg"
+    "photos/sfspca-59826568-1.jpg",
+    "photos/sfspca-59826568-2.jpg",
+    "photos/sfspca-59826568-3.jpg"
+   ]
+  },
+  {
+   "uid": "sfspca:62243132",
+   "source": "sfspca",
+   "source_id": "62243132",
+   "species": "dog",
+   "name": "Mitzi",
+   "url": "https://www.sfspca.org/sfspca-adoption/62243132/",
+   "sex": "Female",
+   "age_text": "1 year 6 months",
+   "age_months": 18,
+   "weight_text": "10 lbs; 6 oz",
+   "weight_lbs": 10.38,
+   "breed": "Chihuahua",
+   "location": null,
+   "story": [
+    "Mitzi is a Chihuahua-mix transferred to us from Fresno with the most adorable ears you ever did see!",
+    "Mitzi is a little environmentally sensitive, and loud noises and reaching hands can make her nervous. However, once she feels comfortable, she is a lap dog through and through! With positive reinforcement and lots of love, she is sure to blossom into a confident city pup!"
+   ],
+   "details": {
+    "Age": "1 year 6 months old",
+    "Sex": "Female",
+    "Weight": "10 lbs; 6 oz",
+    "Breed": "Chihuahua"
+   },
+   "photo_urls": [
+    "https://www.sfspca.org/wp-content/uploads/2026/12/628351a3-dccd-46cf-b2a1-0516041144d2.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/5e93a9eb-cab2-4cc4-9893-93129c7a3bb3.jpg"
+   ],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z"
+   },
+   "size": "S",
+   "tags": [],
+   "first_seen": "2026-12-20T21:35:48+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "d715672407a6",
+   "photos": [
+    "photos/sfspca-62243132-1.jpg",
+    "photos/sfspca-62243132-2.jpg"
+   ]
+  },
+  {
+   "uid": "sfspca:60078189",
+   "source": "sfspca",
+   "source_id": "60078189",
+   "species": "dog",
+   "name": null,
+   "url": "https://www.sfspca.org/sfspca-adoption/60078189/",
+   "sex": "Female",
+   "age_text": "1 year 1 month",
+   "age_months": 13,
+   "weight_text": "45 lbs; 6 oz",
+   "weight_lbs": 45.38,
+   "breed": "Rottweiler",
+   "location": null,
+   "story": [
+    "Oh, ye of little faith… let’s get you some more Faith!",
+    "Say hello to the wiggle queen a.k.a. Faith. Faith is a darling little lady figuring out her place in this world. Faith is quite nervous with new people and may take her time to make your acquaintance. Once she trusts you though, she blossoms into the goofball she was meant to be. She’s all wiggles, smiles, and play!",
+    "Faith is a smart girl. Despite her eager nature and her bunny rabbit-esque behavior, she has great impulse control and listens well to her people and the cues they give her. She adores her friends and all it takes is a few treats to earn her trust.",
+    "Do you like to watch a dog bloom? Faith is the perfect girl for you!"
+   ],
+   "details": {
+    "Age": "1 year 1 month old",
+    "Sex": "Female",
+    "Weight": "45 lbs; 6 oz",
+    "Breed": "Rottweiler"
+   },
+   "photo_urls": [],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z"
+   },
+   "size": "M",
+   "tags": [],
+   "first_seen": "2026-12-16T08:32:30+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "2c37db49a0f8",
+   "photos": []
+  },
+  {
+   "uid": "sfspca:43298760",
+   "source": "sfspca",
+   "source_id": "43298760",
+   "species": "dog",
+   "name": "Willow",
+   "url": "https://www.sfspca.org/sfspca-adoption/43298760/",
+   "sex": "Female",
+   "age_text": "8 years 7 months",
+   "age_months": 103,
+   "weight_text": "72 lbs; 12 oz",
+   "weight_lbs": 72.75,
+   "breed": "Shepherd",
+   "location": null,
+   "story": [
+    "Willow is a lovely eight-year-old shepherd with an easy, elegant gait, and sometimes she's up for a jog. She loves to sniff and explore and to say hello to people passing by.",
+    "She's getting used to city life and is growing more willing to explore new sights and sounds. She'll do best with a family that goes slowly with her and offers encouragement, love and tasty treats. Offer her a morsel or two and she might just hold your hand."
+   ],
+   "details": {
+    "Age": "8 years 7 months old",
+    "Sex": "Female",
+    "Weight": "72 lbs; 12 oz",
+    "Breed": "Shepherd"
+   },
+   "photo_urls": [
+    "https://www.sfspca.org/wp-content/uploads/2026/11/b0e4310d-2f4e-4e99-8342-aea4c315e8e1.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/11/501825bc-0a1a-409e-aad8-abb0652abb3e.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/11/6c56bd8a-dba6-406e-b15f-e8dec7eb3b9c.jpg"
+   ],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z",
+    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
+   },
+   "size": "L",
+   "tags": [],
+   "first_seen": "2026-12-04T15:51:04+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "5156905cdcff",
+   "photos": [
+    "photos/sfspca-43298760-1.jpg",
+    "photos/sfspca-43298760-2.jpg",
+    "photos/sfspca-43298760-3.jpg"
+   ]
+  },
+  {
+   "uid": "sfspca:61627482",
+   "source": "sfspca",
+   "source_id": "61627482",
+   "species": "dog",
+   "name": "Butterball",
+   "url": "https://www.sfspca.org/sfspca-adoption/61627482/",
+   "sex": "Male",
+   "age_text": "6 months",
+   "age_months": 6,
+   "weight_text": "16 lbs; 1 oz",
+   "weight_lbs": 16.06,
+   "breed": "Terrier",
+   "location": null,
+   "story": [
+    "You know what pairs well with anything? Butter. Do you know what Butterball’s nickname is?",
+    "Meet Butterball, a baby boy with a perfect personality! Little mister Butter is a sweet, albeit somewhat nervous little fellow who’s figuring out this big, wide world at his own pace. He may take a moment with his nerves, especially if spooky noises come about, but he’s generally quite happy on walkies or at the park.",
+    "Butterball is a gentle guy who loves affection from his people. He’ll put his paws in your lap for love. He’s also made friends with cats in the past, so we believe he’d do well living with them! He’d love to have a friend at home to teach him that being alone isn’t so scary.",
+    "This baby boy is ready for his home."
+   ],
+   "details": {
+    "Age": "6 months old",
+    "Sex": "Male",
+    "Weight": "16 lbs; 1 oz",
+    "Breed": "Terrier"
+   },
+   "photo_urls": [
+    "https://www.sfspca.org/wp-content/uploads/2026/12/557cd73f-f6ce-4547-bb34-cc9eda5861b3.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/4aadc65f-7190-4152-a9cb-d928cb8b0336.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/3ca39e20-eec6-424b-9c71-ce19685f547b.jpg"
+   ],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z"
+   },
+   "size": "S",
+   "tags": [],
+   "first_seen": "2026-12-16T08:32:30+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "c756344df589",
+   "photos": [
+    "photos/sfspca-61627482-1.jpg",
+    "photos/sfspca-61627482-2.jpg",
+    "photos/sfspca-61627482-3.jpg"
    ]
   },
   {
@@ -3199,18 +3558,456 @@
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z"
+    "date": "20261224T225335Z"
    },
    "size": "M",
    "tags": [],
    "first_seen": "2026-12-22T23:05:20+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
    "record_hash": "2d51af7b0de9",
    "photos": [
     "photos/sfspca-62124274-1.jpg",
     "photos/sfspca-62124274-2.jpg",
     "photos/sfspca-62124274-3.jpg"
    ]
+  },
+  {
+   "uid": "sfspca:59033813",
+   "source": "sfspca",
+   "source_id": "59033813",
+   "species": "dog",
+   "name": "Charlotte",
+   "url": "https://www.sfspca.org/sfspca-adoption/59033813/",
+   "sex": "Female",
+   "age_text": "1 year 7 months",
+   "age_months": 19,
+   "weight_text": "65 lbs",
+   "weight_lbs": 65.0,
+   "breed": "Doberman Pinscher",
+   "location": null,
+   "story": [
+    "Charlotte is a year-and-a-half-old Doberman mix from right here in San Francisco. She can be timid at first, but she warms up quickly.",
+    "Out and about, she's the talk of the town: she prances, she dances, and her smile is sure to melt your heart."
+   ],
+   "details": {
+    "Age": "1 year 7 months old",
+    "Sex": "Female",
+    "Weight": "65 lbs",
+    "Breed": "Doberman Pinscher"
+   },
+   "photo_urls": [],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z",
+    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
+   },
+   "size": "L",
+   "tags": [],
+   "first_seen": "2026-12-04T15:51:04+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "d1a6b002db83",
+   "photos": [
+    "photos/sfspca-59033813-1.jpg",
+    "photos/sfspca-59033813-2.jpg",
+    "photos/sfspca-59033813-3.jpg"
+   ]
+  },
+  {
+   "uid": "sfspca:62219984",
+   "source": "sfspca",
+   "source_id": "62219984",
+   "species": "dog",
+   "name": "Brownie",
+   "url": "https://www.sfspca.org/sfspca-adoption/62219984/",
+   "sex": "Female",
+   "age_text": "8 months",
+   "age_months": 8,
+   "weight_text": "41 lbs; 6 oz",
+   "weight_lbs": 41.38,
+   "breed": "Belgian Malinois",
+   "location": null,
+   "story": [
+    "Do you prefer a middle piece, edge piece, or corner piece? Well, you can have them all with this Brownie!",
+    "Darling Brownie is a sensitive girl who is trying to make sense of shelter life. She seems most comfortable when volunteers speak softly to her in a gentle tone. We’re going as slowly as she needs to go, to build up her confidence and help her feel safe on her own timeline. With each passing moment, she becomes more and more confident!",
+    "Brownie will do best with patient adopters who can continue to go slowly with her as she experiences new people and environments. She’ll reward you with adorable tail wags, lots of playtime, and an affectionate companion.",
+    "Are you ready to grow together? Meet Brownie – she’s the best treat!"
+   ],
+   "details": {
+    "Age": "8 months old",
+    "Sex": "Female",
+    "Weight": "41 lbs; 6 oz",
+    "Breed": "Belgian Malinois"
+   },
+   "photo_urls": [
+    "https://www.sfspca.org/wp-content/uploads/2026/12/64e488b1-ac1c-42cb-8be0-93a6d8c0b8ea.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/73282c47-d464-4155-b3b1-2a7e12da4966.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/b40bf0d1-ad43-44f2-bbb1-ee64e1dd2987.jpg"
+   ],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z"
+   },
+   "size": "M",
+   "tags": [],
+   "first_seen": "2026-12-17T05:50:26+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "3c4d6e2bcf54",
+   "photos": [
+    "photos/sfspca-62219984-1.jpg",
+    "photos/sfspca-62219984-2.jpg",
+    "photos/sfspca-62219984-3.jpg"
+   ]
+  },
+  {
+   "uid": "sfspca:61865808",
+   "source": "sfspca",
+   "source_id": "61865808",
+   "species": "dog",
+   "name": "Aspen",
+   "url": "https://www.sfspca.org/sfspca-adoption/61865808/",
+   "sex": "Female",
+   "age_text": "1 year 2 months",
+   "age_months": 14,
+   "weight_text": "49 lbs; 9 oz",
+   "weight_lbs": 49.56,
+   "breed": "Siberian Husky",
+   "location": null,
+   "story": [
+    "Aspen is a striking husky mix with heterochromatic eyes and an enthusiastic, adventurous spirit. She's always ready for a hike or a trip to the beach.",
+    "Her curiosity extends to her stomach: she has a history of eating soft and plush toys, which makes her sick, so she needs hard toys only. Keeping her engaged on walks helps, and out and about she's confident, sniffing everything and practicing her cues."
+   ],
+   "details": {
+    "Age": "1 year 2 months old",
+    "Sex": "Female",
+    "Weight": "49 lbs; 9 oz",
+    "Breed": "Siberian Husky"
+   },
+   "photo_urls": [
+    "https://www.sfspca.org/wp-content/uploads/2026/12/f72a1f79-8cc2-47b7-888b-84d3e427d356-1.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/82ab2b73-6b80-4bcb-8bc8-17e426316809-1.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/a62fb6ef-2e9c-4b2c-96a0-caf558cd8d85-1.jpg"
+   ],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z",
+    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
+   },
+   "size": "M",
+   "tags": [],
+   "first_seen": "2026-12-04T15:51:04+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "b3421522615b",
+   "photos": [
+    "photos/sfspca-61865808-1.jpg",
+    "photos/sfspca-61865808-2.jpg",
+    "photos/sfspca-61865808-3.jpg"
+   ]
+  },
+  {
+   "uid": "sfspca:61931385",
+   "source": "sfspca",
+   "source_id": "61931385",
+   "species": "dog",
+   "name": "Sidney",
+   "url": "https://www.sfspca.org/sfspca-adoption/61931385/",
+   "sex": "Female",
+   "age_text": "3 years 2 months",
+   "age_months": 38,
+   "weight_text": "32 lbs; 8 oz",
+   "weight_lbs": 32.5,
+   "breed": "Terrier",
+   "location": null,
+   "story": [
+    "Sidney is a darling 3-year-old Terrier mix who came to us from SF Animal Care and Control. This girl is a bundle of personality and fun! Right out of the gate, she is eager to meet you and become your best friend. She adores being with her people whenever possible, so first introductions are the most exciting part of her day!",
+    "When you take Sidney out for a walk, she does well on leash and wants to become pals with anyone who’s interested. She’d be a great dog to accompany you everywhere you go! As she enjoys being with her people, she would like to be the only fur baby in the home to get all the love for herself.",
+    "Finally, once you settle in at home or spend time at a park, she loves to oscillate between being a lap dog, soaking in the love and getting her zoomies out with a good game of fetch."
+   ],
+   "details": {
+    "Age": "3 years 2 months old",
+    "Sex": "Female",
+    "Weight": "32 lbs; 8 oz",
+    "Breed": "Terrier"
+   },
+   "photo_urls": [
+    "https://www.sfspca.org/wp-content/uploads/2026/12/d33d1a9e-472a-4829-9064-565b54db6b4a.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/f797fe1d-84c1-4733-a309-1d227f32c56c.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/cf4aa9ba-fbb6-47dd-b3a2-5035dc3d89be-1.jpg"
+   ],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z"
+   },
+   "size": "M",
+   "tags": [],
+   "first_seen": "2026-12-13T04:25:18+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "37f3eb1a3d6b",
+   "photos": [
+    "photos/sfspca-61931385-1.jpg",
+    "photos/sfspca-61931385-2.jpg",
+    "photos/sfspca-61931385-3.jpg"
+   ]
+  },
+  {
+   "uid": "sfspca:53898881",
+   "source": "sfspca",
+   "source_id": "53898881",
+   "species": "dog",
+   "name": "Mimi",
+   "url": "https://www.sfspca.org/sfspca-adoption/53898881/",
+   "sex": "Female",
+   "age_text": "3 years 6 months",
+   "age_months": 42,
+   "weight_text": "53 lbs; 12 oz",
+   "weight_lbs": 53.75,
+   "breed": "Terrier",
+   "location": null,
+   "story": [
+    "Mimi is a bouncy, playful three-year-old who believes every day should include a game of fetch. She loves her toys, especially squeaky ones, and will bring the ball right back to your feet to keep the game going.",
+    "She knows sit and down, has lovely leash manners and does adorable tippy taps when she's excited. She'd like to be the only pet in the home so all the love and fun goes to her people."
+   ],
+   "details": {
+    "Age": "3 years 6 months old",
+    "Sex": "Female",
+    "Weight": "53 lbs; 12 oz",
+    "Breed": "Terrier"
+   },
+   "photo_urls": [
+    "https://www.sfspca.org/wp-content/uploads/2026/12/0af6a8ec-280a-4b8d-810a-d2726d13663f-1.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/c71e58e1-81a0-4a87-9625-ed4410f7fcd4-1.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/934c0ac0-4938-42a2-9b56-d4dfc9381263-1.jpg"
+   ],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z",
+    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
+   },
+   "size": "L",
+   "cat_friendly": "No",
+   "dog_friendly": "No",
+   "tags": [],
+   "first_seen": "2026-12-04T15:51:04+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "916d368c7b53",
+   "photos": [
+    "photos/sfspca-53898881-1.jpg",
+    "photos/sfspca-53898881-2.jpg",
+    "photos/sfspca-53898881-3.jpg"
+   ]
+  },
+  {
+   "uid": "sfspca:59755434",
+   "source": "sfspca",
+   "source_id": "59755434",
+   "species": "dog",
+   "name": "Maggie",
+   "url": "https://www.sfspca.org/sfspca-adoption/59755434/",
+   "sex": "Female",
+   "age_text": "1 year 6 months",
+   "age_months": 18,
+   "weight_text": "51 lbs; 9 oz",
+   "weight_lbs": 51.56,
+   "breed": "Terrier",
+   "location": null,
+   "story": [
+    "Meet Maggie. This little lass has a sweet and bubbly personality. Full of life, Maggie jumps into every situation with joy and a big smile on her face!",
+    "Any young adult dog can tell you that they think it’s very fun to jump, skip, and hop, but Maggie’s learning how to approach people and dogs in a calmer way — way to go, Maggie! She’s picked up so many skills already and she’s ready to learn even more.",
+    "At 1.5 years, Maggie is still learning how to be the best dog she can be! Socialization, enrichments, and toys are great ways to help her use her mind."
+   ],
+   "details": {
+    "Age": "1 year 6 months old",
+    "Sex": "Female",
+    "Weight": "51 lbs; 9 oz",
+    "Breed": "Terrier"
+   },
+   "photo_urls": [
+    "https://www.sfspca.org/wp-content/uploads/2026/12/7327b7b3-567c-4c2b-8629-1a166c23e8f2-1.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/8bc2aa92-1023-42b8-9350-866b15ee4ef3-1.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/32491684-ffd5-4363-911f-976f3053247c-1.jpg"
+   ],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z"
+   },
+   "size": "L",
+   "tags": [],
+   "first_seen": "2026-12-09T11:19:26+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "67705de43ead",
+   "photos": [
+    "photos/sfspca-59755434-1.jpg",
+    "photos/sfspca-59755434-2.jpg",
+    "photos/sfspca-59755434-3.jpg"
+   ]
+  },
+  {
+   "uid": "sfspca:59238673",
+   "source": "sfspca",
+   "source_id": "59238673",
+   "species": "dog",
+   "name": "Juno",
+   "url": "https://www.sfspca.org/sfspca-adoption/59238673/",
+   "sex": "Female",
+   "age_text": "2 years",
+   "age_months": 24,
+   "weight_text": "35 lbs; 8 oz",
+   "weight_lbs": 35.5,
+   "breed": "Shepherd",
+   "location": null,
+   "story": [
+    "She’s jumping for joy; it’s Juno! (Who actually hasn’t been very jumpy since being with us.)",
+    "Juno is a sweet and tenderhearted little lady whose adoration is felt ’round the world. Still building her confidence in new environments, Juno is looking for patient adopters who can go slow with her and understand that sometimes victories are small. She may be nervous when you’re outside; she needs your reassurance and some delicious chicken to feel better.",
+    "When nervous (or just happy to be with you!) Juno will cuddle into your chest for safety. She’s a sweet yet nervous girl who just prefers inside time and all of her scary experiences combined with a wonderful reward that makes them more worthwhile."
+   ],
+   "details": {
+    "Age": "2 years old",
+    "Sex": "Female",
+    "Weight": "35 lbs; 8 oz",
+    "Breed": "Shepherd"
+   },
+   "photo_urls": [
+    "https://www.sfspca.org/wp-content/uploads/2025/08/d4743b7f-1f09-4f17-be41-924ffa50e247.jpg"
+   ],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z"
+   },
+   "size": "M",
+   "tags": [],
+   "first_seen": "2026-12-16T08:32:30+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "7571b1dcb298",
+   "photos": [
+    "photos/sfspca-59238673-1.jpg"
+   ]
+  },
+  {
+   "uid": "sfspca:61891428",
+   "source": "sfspca",
+   "source_id": "61891428",
+   "species": "dog",
+   "name": "Zero",
+   "url": "https://www.sfspca.org/sfspca-adoption/61891428/",
+   "sex": "Male",
+   "age_text": "9 months",
+   "age_months": 9,
+   "weight_text": "41 lbs; 14 oz",
+   "weight_lbs": 41.88,
+   "breed": "Shepherd",
+   "location": null,
+   "story": [
+    "Now this? This is a gorgeous canine.",
+    "Zero is an 8-month-old pup who has the energy to prove it. Sweet yet excitable, Zero is ready to find his people. He’s searching for a home who enjoy training a dog, throwing tennis balls, and making lots of friends who also love beautiful dogs named Zero. He’s loved everyone he’s met since being here and playtime is a must when Zero is involved!",
+    "Zero is confident and curious, although he may need a refresher course on polite introductions with other dogs. Regardless, he adores large dogs like himself and always wants to be their BFF!",
+    "Zero’s handsome, friendly, smart, and a total goofball. How many seconds will it take you to fall in love with this guy? I bet you can guess…"
+   ],
+   "details": {
+    "Age": "9 months old",
+    "Sex": "Male",
+    "Weight": "41 lbs; 14 oz",
+    "Breed": "Shepherd"
+   },
+   "photo_urls": [
+    "https://www.sfspca.org/wp-content/uploads/2026/12/3511ca23-aa64-452c-a459-eb521124db25-1.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/5d141f15-0a9d-4d8b-92e9-da8f60452b81-1.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/7d4f39e5-4ea9-4037-a3c4-c656a75cc3d6-1.jpg"
+   ],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z"
+   },
+   "size": "M",
+   "tags": [],
+   "first_seen": "2026-12-10T22:40:52+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "fcecb0f61bb9",
+   "photos": [
+    "photos/sfspca-61891428-1.jpg",
+    "photos/sfspca-61891428-2.jpg",
+    "photos/sfspca-61891428-3.jpg"
+   ]
+  },
+  {
+   "uid": "sfspca:62101314",
+   "source": "sfspca",
+   "source_id": "62101314",
+   "species": "dog",
+   "name": "Odessa",
+   "url": "https://www.sfspca.org/sfspca-adoption/62101314/",
+   "sex": "Female",
+   "age_text": "1 year 1 month",
+   "age_months": 13,
+   "weight_text": "41 lbs; 12 oz",
+   "weight_lbs": 41.75,
+   "breed": "Terrier",
+   "location": null,
+   "story": [
+    "Odessa is a gorgeous one-year-old terrier mix and a city girl at heart. She quickly makes friends, loves sniffing around and is very good at convincing people to share their snacks.",
+    "With her adorable underbite, delightful energy and carefree attitude, she's the life of the party and ready to be your date to everything."
+   ],
+   "details": {
+    "Age": "1 year 1 month old",
+    "Sex": "Female",
+    "Weight": "41 lbs; 12 oz",
+    "Breed": "Terrier"
+   },
+   "photo_urls": [],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z",
+    "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
+   },
+   "size": "M",
+   "tags": [],
+   "first_seen": "2026-12-04T19:00:43+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "fd1aaa7eb174",
+   "photos": []
+  },
+  {
+   "uid": "sfspca:62243096",
+   "source": "sfspca",
+   "source_id": "62243096",
+   "species": "dog",
+   "name": null,
+   "url": "https://www.sfspca.org/sfspca-adoption/62243096/",
+   "sex": "Female",
+   "age_text": "2 months",
+   "age_months": 2,
+   "weight_text": "5 lbs; 14 oz",
+   "weight_lbs": 5.88,
+   "breed": "Chihuahua",
+   "location": null,
+   "story": [
+    "This confident pup is ready to strut their stuff with a new family. They might be a little mischievous, so they’ll be counting on you to teach them what to do instead through patience and love. Puzzle toys, training, and playtime will help keep their mind and body engaged. They’re looking for adopters who will commit to continuing their puppy education and socialization. They can’t wait to meet you!"
+   ],
+   "details": {
+    "Age": "2 months old",
+    "Sex": "Female",
+    "Weight": "5 lbs; 14 oz",
+    "Breed": "Chihuahua"
+   },
+   "photo_urls": [],
+   "capture": {
+    "method": "sfspca.org public adoption API",
+    "file": "data/sfspca_live/dogs.json",
+    "date": "20261224T225335Z"
+   },
+   "size": "XS",
+   "tags": [],
+   "first_seen": "2026-12-23T22:55:20+00:00",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "52efdf0ba43a",
+   "photos": []
   },
   {
    "uid": "sfspca:61879926",
@@ -3236,18 +4033,22 @@
     "Weight": "50 lbs; 4 oz",
     "Breed": "Bulldog"
    },
-   "photo_urls": [],
+   "photo_urls": [
+    "https://www.sfspca.org/wp-content/uploads/2026/11/5d746501-f98e-4787-adce-df39c93ffd79.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/11/90c07bdb-5a26-432c-b635-fb0aca762571.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/11/37cad4c6-6be7-493b-b350-741e131da351.jpg"
+   ],
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z",
+    "date": "20261224T225335Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "b0ba2b5d9abd",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "c786de8ecc3a",
    "photos": [
     "photos/sfspca-61879926-1.jpg",
     "photos/sfspca-61879926-2.jpg",
@@ -3255,93 +4056,94 @@
    ]
   },
   {
-   "uid": "sfspca:60808090",
+   "uid": "sfspca:57762816",
    "source": "sfspca",
-   "source_id": "60808090",
+   "source_id": "57762816",
    "species": "dog",
-   "name": "Duke",
-   "url": "https://www.sfspca.org/sfspca-adoption/60808090/",
+   "name": "Theo",
+   "url": "https://www.sfspca.org/sfspca-adoption/57762816/",
    "sex": "Male",
-   "age_text": "2 years 8 months",
-   "age_months": 32,
-   "weight_text": "35 lbs; 1 oz",
-   "weight_lbs": 35.06,
-   "breed": "Shepherd",
+   "age_text": "2 years 1 month",
+   "age_months": 25,
+   "weight_text": "69 lbs; 11 oz",
+   "weight_lbs": 69.69,
+   "breed": "Terrier",
    "location": null,
    "story": [
-    "Duke is a two-year-old shepherd mix with a sweet soul and a bright mind. He's still adjusting to city life and takes in the sights and sounds at his own pace.",
-    "He's smart and loves treats, which makes him great at positive-reinforcement training. He's working on building confidence and learning to settle, and he'll do best with a patient, consistent person."
+    "Theo is a sweet, sensitive two-year-old pit bull mix from Merced. He loves a good sniff outside, time with his people and leaning in for affection. Once he's comfortable, his playful side comes out with happy jumps and goofy bursts of energy.",
+    "He's an attentive walking buddy who checks in with his person, and he has enjoyed playing with other dogs whose play style matches his. Once he feels at home, he seeks out laps, hugs and plenty of attention."
    ],
    "details": {
-    "Age": "2 years 8 months old",
+    "Age": "2 years 1 month old",
     "Sex": "Male",
-    "Weight": "35 lbs; 1 oz",
-    "Breed": "Shepherd"
+    "Weight": "69 lbs; 11 oz",
+    "Breed": "Terrier"
    },
    "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/11/fc175580-cb7a-49cd-832f-5ad3c47be7ac.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/11/cbd5cdf4-ef3f-47cd-9432-2d4e483f463d.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/11/e5fefc96-5d92-4e50-84b9-8e65178581ba.jpg"
+    "https://www.sfspca.org/wp-content/uploads/2026/12/03c8ce9f-4ecd-4df7-add2-edef938bbd5b.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/71ce7ea4-90f1-4d54-a0f8-65f90c3ee759.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/12/52b4aec3-304b-43f3-ac6a-b9c13ac5a365.jpg"
    ],
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z",
+    "date": "20261224T225335Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
-   "size": "M",
+   "size": "L",
+   "dog_friendly": "Yes",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "b0ddd97e958f",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "f7e59168560f",
    "photos": [
-    "photos/sfspca-60808090-1.jpg",
-    "photos/sfspca-60808090-2.jpg",
-    "photos/sfspca-60808090-3.jpg"
+    "photos/sfspca-57762816-1.jpg",
+    "photos/sfspca-57762816-2.jpg",
+    "photos/sfspca-57762816-3.jpg"
    ]
   },
   {
-   "uid": "sfspca:59958533",
+   "uid": "sfspca:59901356",
    "source": "sfspca",
-   "source_id": "59958533",
+   "source_id": "59901356",
    "species": "dog",
-   "name": "Little Biscuit",
-   "url": "https://www.sfspca.org/sfspca-adoption/59958533/",
+   "name": "Uni",
+   "url": "https://www.sfspca.org/sfspca-adoption/59901356/",
    "sex": "Male",
    "age_text": "1 year 2 months",
    "age_months": 14,
-   "weight_text": "60 lbs; 12 oz",
-   "weight_lbs": 60.75,
-   "breed": "Shepherd",
+   "weight_text": "61 lbs; 8 oz",
+   "weight_lbs": 61.5,
+   "breed": "German Shepherd",
    "location": null,
    "story": [
-    "Little Biscuit is a young shepherd mix who's always jumping for joy. He's full of puppy energy and is learning that puzzle toys and other brain games are a great way to burn it off.",
-    "He's building confidence with new people and may not be your best friend right away, but treats and playtime win him over fast. Once he likes you, he loves cuddles and running by your side, gentle or energetic as you need."
+    "Uni is a sweet, wiggly shepherd mix who is consistently friendly, excited and full of energy. He has a real zest for life and is always ready to learn a new skill, especially when there's a treat involved.",
+    "He's working on sit, down and more, picks things up fast thanks to his love of snacks, and is a brilliant walker outside."
    ],
    "details": {
     "Age": "1 year 2 months old",
     "Sex": "Male",
-    "Weight": "60 lbs; 12 oz",
-    "Breed": "Shepherd"
+    "Weight": "61 lbs; 8 oz",
+    "Breed": "German Shepherd"
    },
    "photo_urls": [
-    "https://www.sfspca.org/wp-content/uploads/2026/09/05bc411d-2317-4a4a-b654-4792ff25cbf3.jpg",
-    "https://www.sfspca.org/wp-content/uploads/2026/09/05bc411d-2317-4a4a-b654-4792ff25cbf3.jpg"
+    "https://www.sfspca.org/wp-content/uploads/2026/07/b849dd02-4eee-450c-8529-1ba559ddd040.jpg",
+    "https://www.sfspca.org/wp-content/uploads/2026/07/b849dd02-4eee-450c-8529-1ba559ddd040.jpg"
    ],
    "capture": {
     "method": "sfspca.org public adoption API",
     "file": "data/sfspca_live/dogs.json",
-    "date": "20261224T135144Z",
+    "date": "20261224T225335Z",
     "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
    },
    "size": "L",
    "tags": [],
    "first_seen": "2026-12-04T15:51:04+00:00",
-   "last_seen": "2026-12-24T13:51:17+00:00",
-   "record_hash": "e8feed9a3175",
+   "last_seen": "2026-12-24T22:52:54+00:00",
+   "record_hash": "7f9c769364a0",
    "photos": [
-    "photos/sfspca-59958533-1.jpg",
-    "photos/sfspca-59958533-2.jpg"
+    "photos/sfspca-59901356-1.jpg",
+    "photos/sfspca-59901356-2.jpg"
    ]
   }
  ]

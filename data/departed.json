@@ -8824,5 +8824,87 @@
   "last_seen": "2026-12-23T22:55:20+00:00",
   "record_hash": "db45e333e35f",
   "departed_seen": "2026-12-24T06:01:49+00:00"
+ },
+ {
+  "uid": "sfspca:62208641",
+  "source": "sfspca",
+  "source_id": "62208641",
+  "species": "dog",
+  "name": "Lilypad",
+  "url": "https://www.sfspca.org/sfspca-adoption/62208641/",
+  "sex": "Female",
+  "age_text": "1 year 6 months",
+  "age_months": 18,
+  "weight_text": "34 lbs; 1 oz",
+  "weight_lbs": 34.06,
+  "breed": "Shepherd",
+  "location": null,
+  "story": [
+   "Meet the resident tripod, Lilypad!",
+   "Lilypad is a recent amputee, but you wouldn’t know it based on her can-do personality. She’s friendly and eager to make new people’s acquaintance. She’ll always run up to say hello and then lean into you for pets. She wants to make as much contact as possible with you and will always throw in some kisses for good measure. Adorable!",
+   "Lilypad is getting better and better on her three legs every day. She’s ready to teach you how to fall in love with a little German Shepherd girlie."
+  ],
+  "details": {
+   "Age": "1 year 6 months old",
+   "Sex": "Female",
+   "Weight": "34 lbs; 1 oz",
+   "Breed": "Shepherd"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/12/572203df-0cf7-4962-af03-e10a8fb24e9c.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/4bebf622-dea0-4fee-bb5f-cc9b71741b53.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/4a745cd9-d14a-469d-8c6a-184cfbce380f.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261224T135144Z"
+  },
+  "size": "M",
+  "tags": [],
+  "first_seen": "2026-12-15T13:56:09+00:00",
+  "last_seen": "2026-12-24T13:51:17+00:00",
+  "record_hash": "ef229477a2e6",
+  "departed_seen": "2026-12-24T22:52:54+00:00"
+ },
+ {
+  "uid": "sfspca:62243083",
+  "source": "sfspca",
+  "source_id": "62243083",
+  "species": "dog",
+  "name": "Cupid",
+  "url": "https://www.sfspca.org/sfspca-adoption/62243083/",
+  "sex": "Female",
+  "age_text": "2 months",
+  "age_months": 2,
+  "weight_text": "5 lbs; 4 oz",
+  "weight_lbs": 5.25,
+  "breed": "Chihuahua",
+  "location": null,
+  "story": [
+   "This curious pup is ready to explore what the world has to offer. They might chew or eat weird things as they learn what to do instead, so they’ll be counting on you to teach them through patience and puppy love. They’re looking for adopters who will commit to continuing their puppy education and socialization. They can’t wait to meet you!"
+  ],
+  "details": {
+   "Age": "2 months old",
+   "Sex": "Female",
+   "Weight": "5 lbs; 4 oz",
+   "Breed": "Chihuahua"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/12/a72cae4c-aafc-4595-ae45-53f7d7e54fac.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/256a176c-18a5-4c70-aa40-b6f73ad76d49.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/fbab316d-70f8-4b47-9197-1474b38e24db.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261224T135144Z"
+  },
+  "size": "XS",
+  "tags": [],
+  "first_seen": "2026-12-23T22:55:20+00:00",
+  "last_seen": "2026-12-24T13:51:17+00:00",
+  "record_hash": "ce48be2f145e",
+  "departed_seen": "2026-12-24T22:52:54+00:00"
  }
 ]
