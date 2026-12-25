@@ -8906,5 +8906,61 @@
   "last_seen": "2026-12-24T13:51:17+00:00",
   "record_hash": "ce48be2f145e",
   "departed_seen": "2026-12-24T22:52:54+00:00"
+ },
+ {
+  "uid": "muttville:jinx-14655",
+  "source": "muttville",
+  "source_id": "jinx-14655",
+  "species": "dog",
+  "name": "Jinx",
+  "url": "https://muttville.org/mutt/jinx-14655",
+  "sex": "Male",
+  "age_text": "Est. 8 yrs",
+  "age_months": 96,
+  "weight_text": "18 lbs (small)",
+  "weight_lbs": 18.0,
+  "size": "S",
+  "breed": "Terrier",
+  "location": null,
+  "status": "Available",
+  "cat_friendly": "Yes",
+  "tags": [],
+  "story": [
+   "Bad luck? Not with Jinx around! This scruffy little sweetheart has the cutest face and the kind of charm that’s impossible to resist. He’s a quiet, shy guy at first, but bring out the treats and watch him start to come around! Jinx gets along just fine with other dogs and has a gentle, easygoing nature that makes him such a special little guy. Now he’s ready for a little Halloween magic of his own: a home where he can feel safe, build his confidence, and show the world just how much sweetness is hiding behind that precious face. Who knew getting Jinxed could be such a good thing?",
+   "Here’s some notes from his foster :",
+   "Jinx is a special, sweet boy who is blossoming more and more each day! When he first arrived at Muttville, he was a little nervous and preferred to take in the world from a comfortable distance. It’s been so lovely watching his confidence grow! Jinx enjoys gentle pets and spending time with his people, and these days, you’ll often find him following me around or putting his front paws in my lap to ask for some affection. He’s even started discovering his playful side, joining in on a few play sessions and chase games! I think having other social, confident dogs around has been wonderful for him and helped show him just how fun the world can be.",
+   "Jinx has been an absolute breeze to introduce to our pack of four resident dogs. He occasionally joins in with them but is generally happy to do his own thing and peacefully coexist with his canine companions. Having come from the Central Valley, city life was a whole new experience for Jinx and initially a little intimidating. He’s made wonderful progress, though, and is becoming much more confident enjoying walks and exploring the world around him. He also loves having the freedom to wander out into the backyard, find a sunny spot, and enjoy some independent sunbathing. Jinx would make a wonderful companion for someone who appreciates a gentle, easygoing pup who is happy to share in life’s little moments, whether that’s a leisurely walk, a little playtime, or simply keeping you company on a sunny afternoon. He’s a lovely boy with so much sweetness to share!"
+  ],
+  "details": {
+   "Breed": "Terrier",
+   "Sex": "Male",
+   "Weight": "18 lbs (small)",
+   "Est. age": "8 yrs",
+   "Status": "Available",
+   "Cat friendly": "Yes"
+  },
+  "listing_card_text": "Jinx",
+  "meta": {
+   "og_title": "Jinx",
+   "description": "Terrier | Male | 18 lbs (small) | Status: Available. Bad luck? Not with Jinx around! This scruffy little sweetheart has the cutest face and the kind of charm that’s impossible to resist. He’s a quiet, shy guy at first, but bring out the treats and watch him start to come around! Jinx gets along just fine with..."
+  },
+  "photo_urls": [
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100005-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100011-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100010-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100008-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100004-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100001-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100002-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100006-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100007-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100009-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100012-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/2/0/116203-100013-lg.jpg"
+  ],
+  "first_seen": "2026-12-24T22:52:54+00:00",
+  "last_seen": "2026-12-24T22:52:54+00:00",
+  "record_hash": "9d157a2eb5af",
+  "departed_seen": "2026-12-25T05:58:30+00:00"
  }
 ]
