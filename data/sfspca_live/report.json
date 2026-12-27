@@ -1,8 +1,8 @@
 {
- "retrieved": "20261227T131502Z",
+ "retrieved": "20261227T221612Z",
  "source": "live API",
- "expected_roster_count": 26,
- "records": 26,
- "complete_profiles": 26,
+ "expected_roster_count": 30,
+ "records": 30,
+ "complete_profiles": 30,
  "failed_profiles": 0
 }
