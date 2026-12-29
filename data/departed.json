@@ -10151,5 +10151,70 @@
   "last_seen": "2026-12-28T22:27:03+00:00",
   "record_hash": "e43b866a38f5",
   "departed_seen": "2026-12-29T07:04:46+00:00"
+ },
+ {
+  "uid": "muttville:kris-kringle-14840",
+  "source": "muttville",
+  "source_id": "kris-kringle-14840",
+  "species": "dog",
+  "name": "Kris Kringle",
+  "url": "https://muttville.org/mutt/kris-kringle-14840",
+  "sex": "Male",
+  "age_text": "Est. 10 yrs",
+  "age_months": 120,
+  "weight_text": "18 lbs (small)",
+  "weight_lbs": 18.0,
+  "size": "S",
+  "breed": "Poodle, miniature/maltese",
+  "location": null,
+  "status": "Available",
+  "cat_friendly": "Yes",
+  "tags": [],
+  "story": [
+   "Who is that coming down your chimney this holiday this season? Is it Santa Claus? No, it’s Kris Kringle – a marvelous Maltipoo! Well, his fur is such a charming shade of white, so you may prefer that he not come home covered in soot, but he does come bearing gifts! A cuddly companion who will snuggle next to you and keep you warm on the sofa this winter? Check! A treat consuming machine who will eat all of those pesky leftovers? Absolutely! All the love and positivity his tiny frame can contain? Of course! And all in one adorable, dog-shaped package! Don’t run around looking for presents this holiday season – give yourself the gift of Kris Kringle and consider your shopping done!",
+   "Here’s some notes from his foster :",
+   "Meet Kris Kringle! Your new professional cuddle buddy.",
+   "Kris Kringle may not be able to see you, but trust us, he’ll find his way straight into your heart (and probably onto your lap).",
+   "This adorable little lovebug is happiest when he’s snuggled up next to his favorite human. Whether you’re watching TV, working from home, or just relaxing, Kris believes personal space is highly overrated. He’s a certified lap dog and full-time cuddle enthusiast!",
+   "Don’t let his blindness fool you — he loves getting out for brisk walks, sniffing all the interesting smells, and exploring the world one nose adventure at a time. He’s also mostly potty trained and has a wonderfully calm, easygoing demeanor.",
+   "Kris isn’t looking for much: a cozy place to nap, someone to love, and a lap that’s available for cuddles. In return, he’ll give you endless affection, companionship, and a very adorable shadow who follows you everywhere.",
+   "If you’re looking for a low-key best friend with a big heart and absolutely no concept of personal space, Kris Kringle is your guy!"
+  ],
+  "details": {
+   "Breed": "Poodle, miniature/maltese",
+   "Sex": "Male",
+   "Weight": "18 lbs (small)",
+   "Est. age": "10 yrs",
+   "Status": "Available",
+   "Cat friendly": "Yes"
+  },
+  "listing_card_text": "Kris Kringle",
+  "meta": {
+   "og_title": "Kris Kringle",
+   "description": "Poodle, miniature/maltese | Male | 18 lbs (small) | Status: Available. Who is that coming down your chimney this holiday this season?  Is it Santa Claus?  No, it’s Kris Kringle – a marvelous Maltipoo!  Well, his fur is such a charming shade of white, so you may prefer that he not come home covered in soot, but..."
+  },
+  "photo_urls": [
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116384-100006-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116384-100001-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116384-100002-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116384-100003-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116384-100004-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116384-100005-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116384-100007-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116384-100008-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116384-100009-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116384-100010-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116384-100011-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116384-100012-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116384-100013-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116384-100014-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116384-100015-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116384-100016-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/8/116384-100017-lg.jpg"
+  ],
+  "first_seen": "2026-12-17T22:03:35+00:00",
+  "last_seen": "2026-12-29T07:04:46+00:00",
+  "record_hash": "bf5cb2d5bf7e",
+  "departed_seen": "2026-12-29T19:56:46+00:00"
  }
 ]
