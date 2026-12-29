@@ -10113,5 +10113,43 @@
   "last_seen": "2026-12-27T22:15:34+00:00",
   "record_hash": "0f373199e370",
   "departed_seen": "2026-12-28T06:28:39+00:00"
+ },
+ {
+  "uid": "sfspca:62268307",
+  "source": "sfspca",
+  "source_id": "62268307",
+  "species": "dog",
+  "name": null,
+  "url": "https://www.sfspca.org/sfspca-adoption/62268307/",
+  "sex": "Male",
+  "age_text": "3 years",
+  "age_months": 36,
+  "weight_text": "35 lbs; 4 oz",
+  "weight_lbs": 35.25,
+  "breed": "Whippet",
+  "location": null,
+  "story": [
+   "Meet Pete, a three-year-old Whippet mix from our neighbors at SF Animal Care and Control!",
+   "Pete is a bit of a slow burn type of guy. He may be a little nervous at first, but from what we’ve seen, he warms up pretty quickly and loves a good snuggle sesh! Pete also enjoys long walks where he can sniff all of the good smells — a “sniffari” if you will!",
+   "If you’re looking for a sweet, bashful pup, Pete is your guy!"
+  ],
+  "details": {
+   "Age": "3 years old",
+   "Sex": "Male",
+   "Weight": "35 lbs; 4 oz",
+   "Breed": "Whippet"
+  },
+  "photo_urls": [],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261228T222738Z"
+  },
+  "size": "M",
+  "tags": [],
+  "first_seen": "2026-12-28T06:28:39+00:00",
+  "last_seen": "2026-12-28T22:27:03+00:00",
+  "record_hash": "e43b866a38f5",
+  "departed_seen": "2026-12-29T07:04:46+00:00"
  }
 ]
