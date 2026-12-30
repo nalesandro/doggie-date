@@ -10584,5 +10584,181 @@
   "last_seen": "2026-12-29T19:56:46+00:00",
   "record_hash": "fae1ec78a5cb",
   "departed_seen": "2026-12-30T06:23:03+00:00"
+ },
+ {
+  "uid": "muttville:secret-santa-14853",
+  "source": "muttville",
+  "source_id": "secret-santa-14853",
+  "species": "dog",
+  "name": "Secret Santa",
+  "url": "https://muttville.org/mutt/secret-santa-14853",
+  "sex": "Male",
+  "age_text": "Est. 7 yrs",
+  "age_months": 84,
+  "weight_text": "12 lbs (small)",
+  "weight_lbs": 12.0,
+  "size": "S",
+  "breed": "Poodle/mix",
+  "location": null,
+  "status": "Available",
+  "cat_friendly": "Unknown",
+  "tags": [],
+  "story": [
+   "Your Secret Santa has arrived! This scruffy little teddy bear is the sweetest gift you could ask for! Secret Santa is a total sweetheart who loves being loved, soaking up affection, and especially being held. With his adorable scruffy look and precious curly tail, he’s basically a walking Christmas wish come true. He also does well with other dogs, so he’s bringing plenty of good cheer to the crew. All he wants for Christmas is a home where he can be loved right back!"
+  ],
+  "details": {
+   "Breed": "Poodle/mix",
+   "Sex": "Male",
+   "Weight": "12 lbs (small)",
+   "Est. age": "7 yrs",
+   "Status": "Available",
+   "Cat friendly": "Unknown"
+  },
+  "listing_card_text": "Secret Santa",
+  "meta": {
+   "og_title": "Secret Santa",
+   "description": "Poodle/mix | Male | 12 lbs (small) | Status: Available. Your Secret Santa has arrived! This scruffy little teddy bear is the sweetest gift you could ask for! Secret Santa is a total sweetheart who loves being loved, soaking up affection, and especially being held. With his adorable scruffy look and precious..."
+  },
+  "photo_urls": [
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116395-100007-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116395-100001-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116395-100002-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116395-100003-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116395-100004-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116395-100005-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116395-100006-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116395-100008-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116395-100009-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116395-100010-lg.jpg"
+  ],
+  "first_seen": "2026-12-30T06:23:03+00:00",
+  "last_seen": "2026-12-30T06:23:03+00:00",
+  "record_hash": "1bb54e1739e7",
+  "departed_seen": "2026-12-30T23:31:26+00:00"
+ },
+ {
+  "uid": "sfspca:60078189",
+  "source": "sfspca",
+  "source_id": "60078189",
+  "species": "dog",
+  "name": "Faith",
+  "url": "https://www.sfspca.org/sfspca-adoption/60078189/",
+  "sex": "Female",
+  "age_text": "1 year 1 month",
+  "age_months": 13,
+  "weight_text": "45 lbs; 6 oz",
+  "weight_lbs": 45.38,
+  "breed": "Shepherd",
+  "location": null,
+  "story": [
+   "Oh, ye of little faith… let’s get you some more Faith!",
+   "Say hello to the wiggle queen a.k.a. Faith. Faith is a darling little lady figuring out her place in this world. Faith is quite nervous with new people and may take her time to make your acquaintance. Once she trusts you though, she blossoms into the goofball she was meant to be. She’s all wiggles, smiles, and play!",
+   "Faith is a smart girl. Despite her eager nature and her bunny rabbit-esque behavior, she has great impulse control and listens well to her people and the cues they give her. She adores her friends and all it takes is a few treats to earn her trust.",
+   "Do you like to watch a dog bloom? Faith is the perfect girl for you!"
+  ],
+  "details": {
+   "Age": "1 year 1 month old",
+   "Sex": "Female",
+   "Weight": "45 lbs; 6 oz",
+   "Breed": "Shepherd"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/12/03d47701-a3c2-4af8-8f3b-4c9091da9351.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/561da916-9ead-4dae-9ed9-eefb424eb87f.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/c836e4b9-4248-4b0e-a8af-4b14a8b0deb7.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261230T062337Z"
+  },
+  "size": "M",
+  "tags": [],
+  "first_seen": "2026-12-16T08:32:30+00:00",
+  "last_seen": "2026-12-30T06:23:03+00:00",
+  "record_hash": "f2cf12aa455e",
+  "departed_seen": "2026-12-30T23:31:26+00:00"
+ },
+ {
+  "uid": "sfspca:60808090",
+  "source": "sfspca",
+  "source_id": "60808090",
+  "species": "dog",
+  "name": "Duke",
+  "url": "https://www.sfspca.org/sfspca-adoption/60808090/",
+  "sex": "Male",
+  "age_text": "2 years 8 months",
+  "age_months": 32,
+  "weight_text": "35 lbs; 1 oz",
+  "weight_lbs": 35.06,
+  "breed": "Shepherd",
+  "location": null,
+  "story": [
+   "Duke is a two-year-old shepherd mix with a sweet soul and a bright mind. He's still adjusting to city life and takes in the sights and sounds at his own pace.",
+   "He's smart and loves treats, which makes him great at positive-reinforcement training. He's working on building confidence and learning to settle, and he'll do best with a patient, consistent person."
+  ],
+  "details": {
+   "Age": "2 years 8 months old",
+   "Sex": "Male",
+   "Weight": "35 lbs; 1 oz",
+   "Breed": "Shepherd"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/11/fc175580-cb7a-49cd-832f-5ad3c47be7ac.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/11/fc175580-cb7a-49cd-832f-5ad3c47be7ac.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261230T062337Z",
+   "bio_file": "data/manual/sfspca_bios_2026-12-04.csv"
+  },
+  "size": "M",
+  "tags": [],
+  "first_seen": "2026-12-04T15:51:04+00:00",
+  "last_seen": "2026-12-30T06:23:03+00:00",
+  "record_hash": "ae010cdd42eb",
+  "departed_seen": "2026-12-30T23:31:26+00:00"
+ },
+ {
+  "uid": "sfspca:62269013",
+  "source": "sfspca",
+  "source_id": "62269013",
+  "species": "dog",
+  "name": "Huggable",
+  "url": "https://www.sfspca.org/sfspca-adoption/62269013/",
+  "sex": "Male",
+  "age_text": "1 year",
+  "age_months": 12,
+  "weight_text": "27 lbs; 4 oz",
+  "weight_lbs": 27.25,
+  "breed": "Terrier",
+  "location": null,
+  "story": [
+   "Meet Huggable, a 1-year-old Jack Russel Terrier mix from Tulare County whose name pretty much sums him up!",
+   "Since he’s new to the big city, Huggable is a bit of a conflicted guy, and will need adopters that can move at his pace, especially when it comes to building up his leash walking skills. That being said, when he’s comfortable, he is just about the sweetest boy ever and if you have an open lap, it belongs to Huggable!"
+  ],
+  "details": {
+   "Age": "1 year old",
+   "Sex": "Male",
+   "Weight": "27 lbs; 4 oz",
+   "Breed": "Terrier"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/12/effbbc35-13e8-4a03-8e4d-760860959cf9.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/f72a81ae-d4aa-4759-a80e-0928327fdfbd.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/4dc9b1d1-968b-44ff-bab8-438fae0a2f91.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261230T062337Z"
+  },
+  "size": "M",
+  "tags": [],
+  "first_seen": "2026-12-28T06:28:39+00:00",
+  "last_seen": "2026-12-30T06:23:03+00:00",
+  "record_hash": "19442f1ddd9a",
+  "departed_seen": "2026-12-30T23:31:26+00:00"
  }
 ]
