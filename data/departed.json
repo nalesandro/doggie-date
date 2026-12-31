@@ -10760,5 +10760,330 @@
   "last_seen": "2026-12-30T06:23:03+00:00",
   "record_hash": "19442f1ddd9a",
   "departed_seen": "2026-12-30T23:31:26+00:00"
+ },
+ {
+  "uid": "sfspca:61627482",
+  "source": "sfspca",
+  "source_id": "61627482",
+  "species": "dog",
+  "name": "Butterball",
+  "url": "https://www.sfspca.org/sfspca-adoption/61627482/",
+  "sex": "Male",
+  "age_text": "6 months",
+  "age_months": 6,
+  "weight_text": "16 lbs; 1 oz",
+  "weight_lbs": 16.06,
+  "breed": "Terrier",
+  "location": null,
+  "story": [
+   "You know what pairs well with anything? Butter. Do you know what Butterball’s nickname is?",
+   "Meet Butterball, a baby boy with a perfect personality! Little mister Butter is a sweet, albeit somewhat nervous little fellow who’s figuring out this big, wide world at his own pace. He may take a moment with his nerves, especially if spooky noises come about, but he’s generally quite happy on walkies or at the park.",
+   "Butterball is a gentle guy who loves affection from his people. He’ll put his paws in your lap for love. He’s also made friends with cats in the past, so we believe he’d do well living with them! He’d love to have a friend at home to teach him that being alone isn’t so scary.",
+   "This baby boy is ready for his home."
+  ],
+  "details": {
+   "Age": "6 months old",
+   "Sex": "Male",
+   "Weight": "16 lbs; 1 oz",
+   "Breed": "Terrier"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/12/557cd73f-f6ce-4547-bb34-cc9eda5861b3.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/4aadc65f-7190-4152-a9cb-d928cb8b0336.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/3ca39e20-eec6-424b-9c71-ce19685f547b.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261230T233159Z"
+  },
+  "size": "S",
+  "tags": [],
+  "first_seen": "2026-12-16T08:32:30+00:00",
+  "last_seen": "2026-12-30T23:31:26+00:00",
+  "record_hash": "c756344df589",
+  "departed_seen": "2026-12-31T06:18:37+00:00"
+ },
+ {
+  "uid": "sfspca:62269016",
+  "source": "sfspca",
+  "source_id": "62269016",
+  "species": "dog",
+  "name": null,
+  "url": "https://www.sfspca.org/sfspca-adoption/62269016/",
+  "sex": "Male",
+  "age_text": "6 months",
+  "age_months": 6,
+  "weight_text": "35 lbs; 12 oz",
+  "weight_lbs": 35.75,
+  "breed": "Bulldog",
+  "location": null,
+  "story": [
+   "Meet Jameson, the most handsome Bulldog-mix transferred to us from Tulare County!",
+   "Though we don’t know a whole lot about this guy, we have already seen that at his young age, Jameson is a wonderfully pup. So far, we’ve seen great leash skills, a friendly personality and a calm demeanor (not to say his puppy energy won’t emerge eventually!) He may be a little nervous to pass through thresholds and doorways, but with a little encouragement and a steady flow of treats, he’ll be on the move again!",
+   "If you like Whiskey (or even if you don’t!), you’re sure to like Jameson!"
+  ],
+  "details": {
+   "Age": "6 months old",
+   "Sex": "Male",
+   "Weight": "35 lbs; 12 oz",
+   "Breed": "Bulldog"
+  },
+  "photo_urls": [],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261230T233159Z"
+  },
+  "size": "M",
+  "tags": [],
+  "first_seen": "2026-12-27T22:15:34+00:00",
+  "last_seen": "2026-12-30T23:31:26+00:00",
+  "record_hash": "f330713e070f",
+  "departed_seen": "2026-12-31T06:18:37+00:00"
+ },
+ {
+  "uid": "sfspca:62269012",
+  "source": "sfspca",
+  "source_id": "62269012",
+  "species": "dog",
+  "name": "Kissy",
+  "url": "https://www.sfspca.org/sfspca-adoption/62269012/",
+  "sex": "Male",
+  "age_text": "10 months",
+  "age_months": 10,
+  "weight_text": "19 lbs; 3 oz",
+  "weight_lbs": 19.19,
+  "breed": "Terrier",
+  "location": null,
+  "story": [
+   "Would you like a little smooch? Then you oughtta meet Kissy!",
+   "Kissy is a little fellow who came to us from Tulare County Animal Services. He’s used to quiet living and hasn’t quite figured out city life, but we can absolutely see him becoming a dog who likes to admire the street from their perch atop the couch.",
+   "Kissy is new to leash and, seemingly, new people so we’re going slow with him and letting him choose when to say hello. He adores treats which has been instrumental in building his confidence and we think it’ll continue to help at home.",
+   "Kissy’s a good boy who just needs time and patience to feel safe. Then, who knows, he may even give you a little Kissy!"
+  ],
+  "details": {
+   "Age": "10 months old",
+   "Sex": "Male",
+   "Weight": "19 lbs; 3 oz",
+   "Breed": "Terrier"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/12/20704ac2-8a6c-4e5a-b656-cb9272335431.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/c694907a-4a1f-4bc2-9f12-eabccbf53eda.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261230T233159Z"
+  },
+  "size": "S",
+  "tags": [],
+  "first_seen": "2026-12-28T22:27:03+00:00",
+  "last_seen": "2026-12-30T23:31:26+00:00",
+  "record_hash": "1298e7521df1",
+  "departed_seen": "2026-12-31T06:18:37+00:00"
+ },
+ {
+  "uid": "sfspca:62137151",
+  "source": "sfspca",
+  "source_id": "62137151",
+  "species": "dog",
+  "name": "Valentine",
+  "url": "https://www.sfspca.org/sfspca-adoption/62137151/",
+  "sex": "Male",
+  "age_text": "2 months",
+  "age_months": 2,
+  "weight_text": "14 lbs; 14 oz",
+  "weight_lbs": 14.88,
+  "breed": "Terrier",
+  "location": null,
+  "story": [
+   "This confident pup is ready to strut their stuff with a new family. They might be a little mischievous, so they’ll be counting on you to teach them what to do instead through patience and love. Puzzle toys, training, and playtime will help keep their mind and body engaged. They’re looking for adopters who will commit to continuing their puppy education and socialization. They can’t wait to meet you!"
+  ],
+  "details": {
+   "Age": "2 months old",
+   "Sex": "Male",
+   "Weight": "14 lbs; 14 oz",
+   "Breed": "Terrier"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/12/851dc196-9806-4286-bae4-1b76fa89a673.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/eedbf214-7453-479e-9087-cc2c430ce867.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261230T233159Z"
+  },
+  "size": "S",
+  "tags": [],
+  "first_seen": "2026-12-30T06:23:03+00:00",
+  "last_seen": "2026-12-30T23:31:26+00:00",
+  "record_hash": "f88644558efb",
+  "departed_seen": "2026-12-31T06:18:37+00:00"
+ },
+ {
+  "uid": "sfspca:62124274",
+  "source": "sfspca",
+  "source_id": "62124274",
+  "species": "dog",
+  "name": null,
+  "url": "https://www.sfspca.org/sfspca-adoption/62124274/",
+  "sex": "Female",
+  "age_text": "5 years 1 month",
+  "age_months": 61,
+  "weight_text": "21 lbs; 9 oz",
+  "weight_lbs": 21.56,
+  "breed": "Bulldog",
+  "location": null,
+  "story": [
+   "Heffalump. Heffalump. That’s what she is all right. A Heffalump.",
+   "Little miss Heffalump is not a thing of fiction like her storied counterpart! This darling little lady came to us from our neighbors at SF Animal Care and Control, so you can bet that city life feels easy peasy to her.",
+   "Heffalump has three modes that she can oscillate between: exploration mode, playtime mode, and bedtime mode. She’s curious and enjoys exploration mode when she’s out on a walk or exploring a new friend’s home. She experiences playtime mode for short spurts throughout the day where she also enjoys enrichment. Bedtime mode is alllll of the rest of the time, when she takes her cozy little naps.",
+   "Heffalump wants a home with a warm spot to cuddle in, some fun toys to toss, and much to sniff! She enjoys enrichment and being adorable.",
+   "Do you need some Winnie the Pooh-style whimsy in your life? Adopt Heffalump!"
+  ],
+  "details": {
+   "Age": "5 years 1 month old",
+   "Sex": "Female",
+   "Weight": "21 lbs; 9 oz",
+   "Breed": "Bulldog"
+  },
+  "photo_urls": [],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261230T233159Z"
+  },
+  "size": "M",
+  "tags": [],
+  "first_seen": "2026-12-22T23:05:20+00:00",
+  "last_seen": "2026-12-30T23:31:26+00:00",
+  "record_hash": "b5a9ee1fdfd4",
+  "departed_seen": "2026-12-31T06:18:37+00:00"
+ },
+ {
+  "uid": "sfspca:62257079",
+  "source": "sfspca",
+  "source_id": "62257079",
+  "species": "dog",
+  "name": "Dweezil",
+  "url": "https://www.sfspca.org/sfspca-adoption/62257079/",
+  "sex": "Male",
+  "age_text": "8 months",
+  "age_months": 8,
+  "weight_text": "36 lbs; 6 oz",
+  "weight_lbs": 36.38,
+  "breed": "Welsh Corgi",
+  "location": null,
+  "story": [
+   "Meet Dweezil, an adorable Corgi-mix transferred to us from SF Animal Care and Control!",
+   "Dweezil has been a little conflicted here at the shelter. He can be a little environmentally sensitive to street noise and sudden movement. However, he loves going on walks, playing with his doggie friends and even jumping into laps! He’s on the lookout for a patient adopter that can cater to his need to go slow – the world can be scary!"
+  ],
+  "details": {
+   "Age": "8 months old",
+   "Sex": "Male",
+   "Weight": "36 lbs; 6 oz",
+   "Breed": "Welsh Corgi"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/12/dc9d228a-8a68-49a4-9b40-cee1e6a5a9ef.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/90eabce8-8d0d-4a91-b854-06a2321a3b9b.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/e06095ec-79bd-4984-bb6f-010e490c2376.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261230T233159Z"
+  },
+  "size": "M",
+  "tags": [],
+  "first_seen": "2026-12-27T22:15:34+00:00",
+  "last_seen": "2026-12-30T23:31:26+00:00",
+  "record_hash": "ca5f3007c1a6",
+  "departed_seen": "2026-12-31T06:18:37+00:00"
+ },
+ {
+  "uid": "sfspca:62268307",
+  "source": "sfspca",
+  "source_id": "62268307",
+  "species": "dog",
+  "name": "Pete",
+  "url": "https://www.sfspca.org/sfspca-adoption/62268307/",
+  "sex": "Male",
+  "age_text": "3 years",
+  "age_months": 36,
+  "weight_text": "35 lbs; 4 oz",
+  "weight_lbs": 35.25,
+  "breed": "Whippet",
+  "location": null,
+  "story": [
+   "Meet Pete, a three-year-old Whippet mix from our neighbors at SF Animal Care and Control!",
+   "Pete is a bit of a slow burn type of guy. He may be a little nervous at first, but from what we’ve seen, he warms up pretty quickly and loves a good snuggle sesh! Pete also enjoys long walks where he can sniff all of the good smells — a “sniffari” if you will!",
+   "If you’re looking for a sweet, bashful pup, Pete is your guy!"
+  ],
+  "details": {
+   "Age": "3 years old",
+   "Sex": "Male",
+   "Weight": "35 lbs; 4 oz",
+   "Breed": "Whippet"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/12/f2fd6219-ee04-43d2-b6c5-c3daed2d9126-1.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/27523027-fc53-44af-bbb7-c58962ca1b38-1.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261230T233159Z"
+  },
+  "size": "M",
+  "tags": [],
+  "first_seen": "2026-12-30T06:23:03+00:00",
+  "last_seen": "2026-12-30T23:31:26+00:00",
+  "record_hash": "898c296571b5",
+  "departed_seen": "2026-12-31T06:18:37+00:00"
+ },
+ {
+  "uid": "sfspca:61111054",
+  "source": "sfspca",
+  "source_id": "61111054",
+  "species": "dog",
+  "name": "Leemore",
+  "url": "https://www.sfspca.org/sfspca-adoption/61111054/",
+  "sex": "Male",
+  "age_text": "1 year",
+  "age_months": 12,
+  "weight_text": "17 lbs; 4 oz",
+  "weight_lbs": 17.25,
+  "breed": "Chihuahua",
+  "location": null,
+  "story": [
+   "Leemore is a dog that will need the magic formula: time, patience, + TLC. Coming from Kings County into the concrete jungle of San Francisco, we ensure Leemore is gaining confidence by letting him learn at his own pace and never forcing him into an interaction, or to walk with us this direction or that direction.",
+   "Leemore says, “Street commotion is scary.” We agree! High-value treats like fresh boiled chicken really help teach him that he can do anything he sets his mind to. Do you have the capacity to care for this sweet wallflower who is yet to bloom? Leemore is ready to open up and show you what a good time he can be!"
+  ],
+  "details": {
+   "Age": "1 year old",
+   "Sex": "Male",
+   "Weight": "17 lbs; 4 oz",
+   "Breed": "Chihuahua"
+  },
+  "photo_urls": [
+   "https://www.sfspca.org/wp-content/uploads/2026/12/09592994-d3cf-4a12-a7f2-b8fbe892d4df-1.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/896533a5-3f23-41ab-8474-c836e17734c7-1.jpg",
+   "https://www.sfspca.org/wp-content/uploads/2026/12/2f9d7de2-931b-4c3f-a8ee-02dd261687de-1.jpg"
+  ],
+  "capture": {
+   "method": "sfspca.org public adoption API",
+   "file": "data/sfspca_live/dogs.json",
+   "date": "20261230T233159Z"
+  },
+  "size": "S",
+  "tags": [],
+  "first_seen": "2026-12-22T23:05:20+00:00",
+  "last_seen": "2026-12-30T23:31:26+00:00",
+  "record_hash": "b60e0df2fe59",
+  "departed_seen": "2026-12-31T06:18:37+00:00"
  }
 ]
