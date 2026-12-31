@@ -11085,5 +11085,63 @@
   "last_seen": "2026-12-30T23:31:26+00:00",
   "record_hash": "b60e0df2fe59",
   "departed_seen": "2026-12-31T06:18:37+00:00"
+ },
+ {
+  "uid": "muttville:polar-bear-14850",
+  "source": "muttville",
+  "source_id": "polar-bear-14850",
+  "species": "dog",
+  "name": "Polar Bear",
+  "url": "https://muttville.org/mutt/polar-bear-14850",
+  "sex": "Male",
+  "age_text": "Est. 10 yrs",
+  "age_months": 120,
+  "weight_text": "10 lbs (small)",
+  "weight_lbs": 10.0,
+  "size": "S",
+  "breed": "Spaniel",
+  "location": null,
+  "status": "Available",
+  "cat_friendly": "Unknown",
+  "tags": [],
+  "story": [
+   "Polar Bear is bringing a whole lot of charm to the winter season! This handsome Spaniel mix has a wonderfully fluffy coat, an irresistibly cute face, and a personality that’s just as warm as a cozy fireside afternoon. He’s the kind of fellow who makes you want to bundle up, head out for a stroll, and enjoy a little winter magic together. With good looks that could melt an iceberg and charm that’s impossible to resist, Polar Bear is ready to leave the cold behind and find a warm place to call home!"
+  ],
+  "details": {
+   "Breed": "Spaniel",
+   "Sex": "Male",
+   "Weight": "10 lbs (small)",
+   "Est. age": "10 yrs",
+   "Status": "Available",
+   "Cat friendly": "Unknown"
+  },
+  "listing_card_text": "Polar Bear",
+  "meta": {
+   "og_title": "Polar Bear",
+   "description": "Spaniel | Male | 10 lbs (small) | Status: Available. Polar Bear is bringing a whole lot of charm to the winter season! This handsome Spaniel mix has a wonderfully fluffy coat, an irresistibly cute face, and a personality that's just as warm as a cozy fireside afternoon. He's the kind of fellow who makes you..."
+  },
+  "photo_urls": [
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116393-100005-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116393-100009-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116393-100003-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116393-100001-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116393-100002-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116393-100004-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116393-100006-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116393-100007-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116393-100008-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116393-100010-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116393-100011-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116393-100012-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116393-100013-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116393-100014-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116393-100015-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116393-100016-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/3/9/116393-100017-lg.jpg"
+  ],
+  "first_seen": "2026-12-29T19:56:46+00:00",
+  "last_seen": "2026-12-31T06:18:37+00:00",
+  "record_hash": "c88567594e7f",
+  "departed_seen": "2026-12-31T19:49:57+00:00"
  }
 ]
