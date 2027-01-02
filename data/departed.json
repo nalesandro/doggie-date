@@ -11672,5 +11672,51 @@
   "last_seen": "2026-12-31T19:49:57+00:00",
   "record_hash": "4611f88cd223",
   "departed_seen": "2027-01-01T06:52:25+00:00"
+ },
+ {
+  "uid": "muttville:galaxy-14921",
+  "source": "muttville",
+  "source_id": "galaxy-14921",
+  "species": "dog",
+  "name": "Galaxy",
+  "url": "https://muttville.org/mutt/galaxy-14921",
+  "sex": "Female",
+  "age_text": "Est. 7 yrs",
+  "age_months": 84,
+  "weight_text": "8 lbs (small)",
+  "weight_lbs": 8.0,
+  "size": "S",
+  "breed": "Terrier, yorkshire, yorkie/mix",
+  "location": null,
+  "status": "Available",
+  "cat_friendly": "Unknown",
+  "tags": [],
+  "story": [
+   "Galaxy is giving tiny stuffed animal who somehow rolled out of bed and decided to take over the universe! This little scruffy creature has the most adorable permanent bedhead and a personality that’s just as irresistible as her looks. She’s a curious little lady who wants to be in everyone’s business, make friends with absolutely everyone, and, of course, collect all the yummy treats along the way. Dogs, humans, new friends of any kind… Galaxy is here for it all! She’s a total sweetheart who loves attention and has plenty of love to give. Come meet Galaxy and let this little star find her forever place in your universe!"
+  ],
+  "details": {
+   "Breed": "Terrier, yorkshire, yorkie/mix",
+   "Sex": "Female",
+   "Weight": "8 lbs (small)",
+   "Est. age": "7 yrs",
+   "Status": "Available",
+   "Cat friendly": "Unknown"
+  },
+  "listing_card_text": "Galaxy",
+  "meta": {
+   "og_title": "Galaxy",
+   "description": "Terrier, yorkshire, yorkie/mix | Female | 8 lbs (small) | Status: Available. Galaxy is giving tiny stuffed animal who somehow rolled out of bed and decided to take over the universe! This little scruffy creature has the most adorable permanent bedhead and a personality that's just as irresistible as her looks...."
+  },
+  "photo_urls": [
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/6/116464-100001-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/6/116464-100002-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/6/116464-100003-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/6/116464-100004-lg.jpg",
+   "https://muttville-media.sfo2.digitaloceanspaces.com/images/mutts/116/4/6/116464-100005-lg.jpg"
+  ],
+  "first_seen": "2027-01-01T06:52:25+00:00",
+  "last_seen": "2027-01-01T19:51:02+00:00",
+  "record_hash": "c1e0d6c1c20c",
+  "departed_seen": "2027-01-02T06:09:39+00:00"
  }
 ]
